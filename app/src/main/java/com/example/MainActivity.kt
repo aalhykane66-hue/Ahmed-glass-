@@ -1,0 +1,615 @@
+package com.example
+
+import android.os.Bundle
+import androidx.activity.ComponentActivity
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.activity.viewModels
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.safeDrawing
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Build
+import androidx.compose.material.icons.filled.Layers
+import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.filled.Storage
+import androidx.compose.material.icons.outlined.Build
+import androidx.compose.material.icons.outlined.Layers
+import androidx.compose.material.icons.outlined.Search
+import androidx.compose.material.icons.outlined.Storage
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.NavigationBar
+import androidx.compose.material3.NavigationBarItem
+import androidx.compose.material3.NavigationBarItemDefaults
+import androidx.compose.material3.NavigationRail
+import androidx.compose.material3.NavigationRailItem
+import androidx.compose.material3.NavigationRailItemDefaults
+import androidx.compose.material3.Scaffold
+import androidx.compose.material3.SnackbarHost
+import androidx.compose.material3.SnackbarHostState
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.unit.LayoutDirection
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.navigation.compose.NavHost
+import androidx.navigation.compose.composable
+import androidx.navigation.compose.currentBackStackEntryAsState
+import androidx.navigation.compose.rememberNavController
+import com.example.data.local.CompatibilityGroupEntity
+import com.example.data.local.PhoneModelEntity
+import com.example.data.transfer.ImportFormat
+import com.example.ui.components.BackupPreviewDialog
+import com.example.ui.components.ConfirmDeleteDialog
+import com.example.ui.components.GroupEditorDialog
+import com.example.ui.components.ImportPreviewDialog
+import com.example.ui.components.PhoneEditorDialog
+import com.example.ui.screens.CompatibilityDetailPane
+import com.example.ui.screens.DataManagementScreen
+import com.example.ui.screens.GroupPhonesDetailPane
+import com.example.ui.screens.ManagementScreen
+import com.example.ui.screens.ReverseSearchScreen
+import com.example.ui.screens.SearchScreen
+import com.example.ui.screens.SplashScreen
+import com.example.ui.theme.AhmedGlassTheme
+import com.example.ui.theme.GlassBgDeep
+import com.example.ui.theme.GlassBgSurface
+import com.example.ui.theme.GlassBlueContainer
+import com.example.ui.theme.GlassBluePrimary
+import com.example.ui.theme.GlassTextPrimary
+import com.example.ui.theme.GlassTextSecondary
+import com.example.ui.viewmodel.MainViewModel
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
+
+private object AppRoutes {
+    const val SPLASH = "splash"
+    const val SEARCH = "search"
+    const val PHONE_DETAIL = "phone_detail"
+    const val REVERSE_SEARCH = "reverse_search"
+    const val GROUP_DETAIL = "group_detail"
+    const val MANAGE = "manage"
+    const val DATA = "data"
+}
+
+private data class TopLevelDestination(
+    val route: String,
+    val label: String,
+    val selectedIcon: ImageVector,
+    val unselectedIcon: ImageVector,
+    val testTag: String
+)
+
+class MainActivity : ComponentActivity() {
+
+    private val viewModel: MainViewModel by viewModels {
+        val app = application as AhmedGlassApplication
+        MainViewModel.Factory(app.repository, app.dataTransferManager)
+    }
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+        enableEdgeToEdge()
+        setContent {
+            CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl) {
+                AhmedGlassTheme {
+                    AhmedGlassApp(viewModel = viewModel)
+                }
+            }
+        }
+    }
+}
+
+@Composable
+fun AhmedGlassApp(viewModel: MainViewModel) {
+    val context = LocalContext.current
+    val navController = rememberNavController()
+    val snackbarHostState = remember { SnackbarHostState() }
+
+    val stats by viewModel.stats.collectAsStateWithLifecycle()
+    val brands by viewModel.brands.collectAsStateWithLifecycle()
+    val searchQuery by viewModel.searchQuery.collectAsStateWithLifecycle()
+    val searchFilter by viewModel.searchFilter.collectAsStateWithLifecycle()
+    val searchResults by viewModel.searchResults.collectAsStateWithLifecycle()
+    val groupSearchQuery by viewModel.groupSearchQuery.collectAsStateWithLifecycle()
+    val groupResults by viewModel.groupResults.collectAsStateWithLifecycle()
+    val allGroupsForPicker by viewModel.allGroupsForPicker.collectAsStateWithLifecycle()
+    val manageQuery by viewModel.manageQuery.collectAsStateWithLifecycle()
+    val manageBrandFilter by viewModel.manageBrandFilter.collectAsStateWithLifecycle()
+    val manageVerificationFilter by viewModel.manageVerificationFilter.collectAsStateWithLifecycle()
+    val managePhones by viewModel.managePhones.collectAsStateWithLifecycle()
+    val selectedPhoneDetail by viewModel.selectedPhoneDetail.collectAsStateWithLifecycle()
+    val compatibleSiblings by viewModel.compatibleSiblings.collectAsStateWithLifecycle()
+    val selectedGroupDetail by viewModel.selectedGroupDetail.collectAsStateWithLifecycle()
+    val selectedGroupPhones by viewModel.selectedGroupPhones.collectAsStateWithLifecycle()
+    val importPreview by viewModel.importPreview.collectAsStateWithLifecycle()
+    val backupPreview by viewModel.backupPreview.collectAsStateWithLifecycle()
+    val isBusy by viewModel.isBusy.collectAsStateWithLifecycle()
+
+    var showPhoneEditor by remember { mutableStateOf(false) }
+    var editingPhone by remember { mutableStateOf<PhoneModelEntity?>(null) }
+    var preselectedGroupIdForNewPhone by remember { mutableStateOf<Long?>(null) }
+
+    var showGroupEditor by remember { mutableStateOf(false) }
+    var editingGroup by remember { mutableStateOf<CompatibilityGroupEntity?>(null) }
+
+    var deletingPhone by remember { mutableStateOf<PhoneModelEntity?>(null) }
+    var deletingGroup by remember { mutableStateOf<CompatibilityGroupEntity?>(null) }
+    var showClearDemoConfirm by remember { mutableStateOf(false) }
+
+    LaunchedEffect(Unit) {
+        viewModel.messages.collect { message ->
+            snackbarHostState.showSnackbar(message)
+        }
+    }
+
+    val importCsvLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.OpenDocument()
+    ) { uri ->
+        uri?.let { viewModel.inspectImportFile(context.contentResolver, it, ImportFormat.CSV) }
+    }
+
+    val importJsonLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.OpenDocument()
+    ) { uri ->
+        uri?.let { viewModel.inspectImportFile(context.contentResolver, it, ImportFormat.JSON) }
+    }
+
+    val exportCsvLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.CreateDocument("text/csv")
+    ) { uri ->
+        uri?.let { viewModel.exportCsv(context.contentResolver, it) }
+    }
+
+    val exportJsonLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.CreateDocument("application/json")
+    ) { uri ->
+        uri?.let { viewModel.exportJson(context.contentResolver, it) }
+    }
+
+    val createBackupLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.CreateDocument("application/json")
+    ) { uri ->
+        uri?.let { viewModel.exportFullBackup(context.contentResolver, it) }
+    }
+
+    val restoreBackupLauncher = rememberLauncherForActivityResult(
+        contract = ActivityResultContracts.OpenDocument()
+    ) { uri ->
+        uri?.let { viewModel.inspectBackupFile(context.contentResolver, it) }
+    }
+
+    val destinations = remember {
+        listOf(
+            TopLevelDestination(
+                route = AppRoutes.SEARCH,
+                label = "البحث",
+                selectedIcon = Icons.Filled.Search,
+                unselectedIcon = Icons.Outlined.Search,
+                testTag = "nav_search"
+            ),
+            TopLevelDestination(
+                route = AppRoutes.REVERSE_SEARCH,
+                label = "المجموعات",
+                selectedIcon = Icons.Filled.Layers,
+                unselectedIcon = Icons.Outlined.Layers,
+                testTag = "nav_groups"
+            ),
+            TopLevelDestination(
+                route = AppRoutes.MANAGE,
+                label = "الإدارة",
+                selectedIcon = Icons.Filled.Build,
+                unselectedIcon = Icons.Outlined.Build,
+                testTag = "nav_manage"
+            ),
+            TopLevelDestination(
+                route = AppRoutes.DATA,
+                label = "البيانات",
+                selectedIcon = Icons.Filled.Storage,
+                unselectedIcon = Icons.Outlined.Storage,
+                testTag = "nav_data"
+            )
+        )
+    }
+
+    val backStackEntry by navController.currentBackStackEntryAsState()
+    val currentRoute = backStackEntry?.destination?.route
+    val showNavigationChrome = currentRoute != null && currentRoute != AppRoutes.SPLASH
+
+    fun navigateTopLevel(route: String) {
+        navController.navigate(route) {
+            popUpTo(AppRoutes.SEARCH) { saveState = true }
+            launchSingleTop = true
+            restoreState = true
+        }
+    }
+
+    fun openPhoneEditor(phone: PhoneModelEntity?, defaultGroupId: Long? = phone?.groupId) {
+        editingPhone = phone
+        preselectedGroupIdForNewPhone = defaultGroupId
+        showPhoneEditor = true
+    }
+
+    fun openGroupEditor(group: CompatibilityGroupEntity?) {
+        editingGroup = group
+        showGroupEditor = true
+    }
+
+    BoxWithConstraints(modifier = Modifier.fillMaxSize()) {
+        val useNavRail = maxWidth >= 600.dp
+
+        Scaffold(
+            modifier = Modifier.fillMaxSize(),
+            containerColor = GlassBgDeep,
+            contentWindowInsets = WindowInsets.safeDrawing,
+            snackbarHost = { SnackbarHost(hostState = snackbarHostState) },
+            bottomBar = {
+                if (showNavigationChrome && !useNavRail) {
+                    NavigationBar(
+                        containerColor = GlassBgSurface
+                    ) {
+                        destinations.forEach { dest ->
+                            val selected = currentRoute == dest.route ||
+                                (dest.route == AppRoutes.SEARCH && currentRoute == AppRoutes.PHONE_DETAIL) ||
+                                (dest.route == AppRoutes.REVERSE_SEARCH && currentRoute == AppRoutes.GROUP_DETAIL)
+                            NavigationBarItem(
+                                selected = selected,
+                                onClick = { navigateTopLevel(dest.route) },
+                                icon = {
+                                    Icon(
+                                        imageVector = if (selected) dest.selectedIcon else dest.unselectedIcon,
+                                        contentDescription = dest.label
+                                    )
+                                },
+                                label = { Text(dest.label, style = MaterialTheme.typography.labelSmall) },
+                                colors = NavigationBarItemDefaults.colors(
+                                    selectedIconColor = GlassBluePrimary,
+                                    selectedTextColor = GlassBluePrimary,
+                                    indicatorColor = GlassBlueContainer,
+                                    unselectedIconColor = GlassTextSecondary,
+                                    unselectedTextColor = GlassTextSecondary
+                                ),
+                                modifier = Modifier.testTag(dest.testTag)
+                            )
+                        }
+                    }
+                }
+            }
+        ) { innerPadding ->
+            Row(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .padding(innerPadding)
+            ) {
+                if (showNavigationChrome && useNavRail) {
+                    NavigationRail(
+                        containerColor = GlassBgSurface,
+                        modifier = Modifier.fillMaxHeight()
+                    ) {
+                        destinations.forEach { dest ->
+                            val selected = currentRoute == dest.route ||
+                                (dest.route == AppRoutes.SEARCH && currentRoute == AppRoutes.PHONE_DETAIL) ||
+                                (dest.route == AppRoutes.REVERSE_SEARCH && currentRoute == AppRoutes.GROUP_DETAIL)
+                            NavigationRailItem(
+                                selected = selected,
+                                onClick = { navigateTopLevel(dest.route) },
+                                icon = {
+                                    Icon(
+                                        imageVector = if (selected) dest.selectedIcon else dest.unselectedIcon,
+                                        contentDescription = dest.label
+                                    )
+                                },
+                                label = { Text(dest.label, style = MaterialTheme.typography.labelSmall) },
+                                colors = NavigationRailItemDefaults.colors(
+                                    selectedIconColor = GlassBluePrimary,
+                                    selectedTextColor = GlassBluePrimary,
+                                    indicatorColor = GlassBlueContainer,
+                                    unselectedIconColor = GlassTextSecondary,
+                                    unselectedTextColor = GlassTextSecondary
+                                ),
+                                modifier = Modifier
+                                    .padding(vertical = 4.dp)
+                                    .testTag(dest.testTag)
+                            )
+                        }
+                    }
+                }
+
+                NavHost(
+                    navController = navController,
+                    startDestination = AppRoutes.SPLASH,
+                    modifier = Modifier.weight(1f)
+                ) {
+                    composable(AppRoutes.SPLASH) {
+                        SplashScreen(
+                            onFinished = {
+                                navController.navigate(AppRoutes.SEARCH) {
+                                    popUpTo(AppRoutes.SPLASH) { inclusive = true }
+                                }
+                            }
+                        )
+                    }
+
+                    composable(AppRoutes.SEARCH) {
+                        SearchScreen(
+                            query = searchQuery,
+                            filter = searchFilter,
+                            stats = stats,
+                            results = searchResults,
+                            selectedPhoneDetail = selectedPhoneDetail,
+                            compatibleSiblings = compatibleSiblings,
+                            onQueryChange = viewModel::onSearchQueryChange,
+                            onFilterChange = viewModel::onSearchFilterChange,
+                            onPhoneClick = { phoneId, isTwoPane ->
+                                viewModel.selectPhone(phoneId)
+                                if (!isTwoPane) {
+                                    navController.navigate(AppRoutes.PHONE_DETAIL)
+                                }
+                            },
+                            onQuickAddPhone = { openPhoneEditor(null, null) },
+                            onEditPhone = { phone -> openPhoneEditor(phone) },
+                            onToggleVerification = viewModel::togglePhoneVerification,
+                            onOpenGroup = { groupId ->
+                                viewModel.selectGroup(groupId)
+                                navController.navigate(AppRoutes.GROUP_DETAIL)
+                            },
+                            onGoToDataTab = { navigateTopLevel(AppRoutes.DATA) }
+                        )
+                    }
+
+                    composable(AppRoutes.PHONE_DETAIL) {
+                        CompatibilityDetailPane(
+                            detail = selectedPhoneDetail,
+                            compatiblePhones = compatibleSiblings,
+                            showBackButton = true,
+                            onBack = { navController.popBackStack() },
+                            onEditPhone = { phone -> openPhoneEditor(phone) },
+                            onToggleVerification = viewModel::togglePhoneVerification,
+                            onSelectCompatiblePhone = { id -> viewModel.selectPhone(id) },
+                            onOpenGroup = { groupId ->
+                                viewModel.selectGroup(groupId)
+                                navController.navigate(AppRoutes.GROUP_DETAIL)
+                            }
+                        )
+                    }
+
+                    composable(AppRoutes.REVERSE_SEARCH) {
+                        ReverseSearchScreen(
+                            query = groupSearchQuery,
+                            groups = groupResults,
+                            selectedGroup = selectedGroupDetail,
+                            groupPhones = selectedGroupPhones,
+                            onQueryChange = viewModel::onGroupSearchQueryChange,
+                            onSelectGroup = { groupId, isTwoPane ->
+                                viewModel.selectGroup(groupId)
+                                if (!isTwoPane) {
+                                    navController.navigate(AppRoutes.GROUP_DETAIL)
+                                }
+                            },
+                            onCreateGroup = { openGroupEditor(null) },
+                            onEditGroup = { group -> openGroupEditor(group) },
+                            onAddPhoneToGroup = { groupId -> openPhoneEditor(null, groupId) },
+                            onSelectPhone = { phoneId ->
+                                viewModel.selectPhone(phoneId)
+                                navController.navigate(AppRoutes.PHONE_DETAIL)
+                            }
+                        )
+                    }
+
+                    composable(AppRoutes.GROUP_DETAIL) {
+                        GroupPhonesDetailPane(
+                            group = selectedGroupDetail,
+                            phones = selectedGroupPhones,
+                            showBackButton = true,
+                            onBack = { navController.popBackStack() },
+                            onEditGroup = { group -> openGroupEditor(group) },
+                            onAddPhoneToGroup = { groupId -> openPhoneEditor(null, groupId) },
+                            onSelectPhone = { phoneId ->
+                                viewModel.selectPhone(phoneId)
+                                navController.navigate(AppRoutes.PHONE_DETAIL)
+                            }
+                        )
+                    }
+
+                    composable(AppRoutes.MANAGE) {
+                        ManagementScreen(
+                            manageQuery = manageQuery,
+                            brandFilter = manageBrandFilter,
+                            verificationFilter = manageVerificationFilter,
+                            brands = brands,
+                            phones = managePhones,
+                            groupQuery = groupSearchQuery,
+                            groups = groupResults,
+                            onManageQueryChange = viewModel::onManageQueryChange,
+                            onBrandFilterChange = viewModel::onManageBrandFilterChange,
+                            onVerificationFilterChange = viewModel::onManageVerificationFilterChange,
+                            onGroupQueryChange = viewModel::onGroupSearchQueryChange,
+                            onAddPhone = { openPhoneEditor(null, null) },
+                            onEditPhone = { phone -> openPhoneEditor(phone) },
+                            onDeletePhone = { phone -> deletingPhone = phone },
+                            onOpenPhoneDetail = { phoneId ->
+                                viewModel.selectPhone(phoneId)
+                                navController.navigate(AppRoutes.PHONE_DETAIL)
+                            },
+                            onAddGroup = { openGroupEditor(null) },
+                            onEditGroup = { group -> openGroupEditor(group) },
+                            onDeleteGroup = { group -> deletingGroup = group },
+                            onOpenGroupDetail = { groupId ->
+                                viewModel.selectGroup(groupId)
+                                navController.navigate(AppRoutes.GROUP_DETAIL)
+                            }
+                        )
+                    }
+
+                    composable(AppRoutes.DATA) {
+                        val stamp = SimpleDateFormat("yyyyMMdd_HHmm", Locale.US).format(Date())
+                        DataManagementScreen(
+                            stats = stats,
+                            isBusy = isBusy,
+                            onImportCsv = {
+                                importCsvLauncher.launch(arrayOf("text/*", "text/csv", "application/csv", "*/*"))
+                            },
+                            onImportJson = {
+                                importJsonLauncher.launch(arrayOf("application/json", "text/*", "*/*"))
+                            },
+                            onExportCsv = {
+                                exportCsvLauncher.launch("ahmed_glass_models_$stamp.csv")
+                            },
+                            onExportJson = {
+                                exportJsonLauncher.launch("ahmed_glass_models_$stamp.json")
+                            },
+                            onCreateBackup = {
+                                createBackupLauncher.launch("ahmed_glass_backup_$stamp.json")
+                            },
+                            onRestoreBackup = {
+                                restoreBackupLauncher.launch(arrayOf("application/json", "text/*", "*/*"))
+                            },
+                            onClearDemoData = { showClearDemoConfirm = true },
+                            onRestoreDemoData = viewModel::restoreDemoData
+                        )
+                    }
+                }
+            }
+        }
+    }
+
+    if (showPhoneEditor) {
+        PhoneEditorDialog(
+            initialPhone = editingPhone,
+            initialGroupId = preselectedGroupIdForNewPhone,
+            existingBrands = brands,
+            availableGroups = allGroupsForPicker,
+            onCheckDuplicatePhone = viewModel::checkDuplicatePhone,
+            onCheckDuplicateGroup = viewModel::checkDuplicateGroup,
+            onCreateInlineGroup = { code, name, size, dim, shape, notes, onCreated ->
+                viewModel.saveGroup(
+                    existingId = null,
+                    code = code,
+                    name = name,
+                    screenSizeInch = size,
+                    dimensionsMm = dim,
+                    glassShape = shape,
+                    notes = notes,
+                    onSuccess = onCreated
+                )
+            },
+            onSave = { brand, modelName, aliases, groupId, isVerified, note ->
+                viewModel.savePhone(
+                    existingId = editingPhone?.id,
+                    brand = brand,
+                    modelName = modelName,
+                    aliases = aliases,
+                    groupId = groupId,
+                    isVerified = isVerified,
+                    verificationNote = note
+                ) {
+                    showPhoneEditor = false
+                    editingPhone = null
+                }
+            },
+            onDismiss = {
+                showPhoneEditor = false
+                editingPhone = null
+            }
+        )
+    }
+
+    if (showGroupEditor) {
+        GroupEditorDialog(
+            initialGroup = editingGroup,
+            onCheckDuplicateCode = viewModel::checkDuplicateGroup,
+            onSave = { code, name, size, dim, shape, notes ->
+                viewModel.saveGroup(
+                    existingId = editingGroup?.id,
+                    code = code,
+                    name = name,
+                    screenSizeInch = size,
+                    dimensionsMm = dim,
+                    glassShape = shape,
+                    notes = notes
+                ) {
+                    showGroupEditor = false
+                    editingGroup = null
+                }
+            },
+            onDismiss = {
+                showGroupEditor = false
+                editingGroup = null
+            }
+        )
+    }
+
+    deletingPhone?.let { phone ->
+        ConfirmDeleteDialog(
+            title = "حذف موديل الهاتف",
+            message = "هل تريد بالتأكيد حذف «${phone.brand} ${phone.modelName}»؟ لا يمكن التراجع عن هذه العملية.",
+            onConfirm = {
+                viewModel.deletePhone(phone.id) {
+                    deletingPhone = null
+                }
+            },
+            onDismiss = { deletingPhone = null }
+        )
+    }
+
+    deletingGroup?.let { group ->
+        ConfirmDeleteDialog(
+            title = "حذف مجموعة التوافق",
+            message = "سيتم حذف المجموعة «${group.code} — ${group.name}» وفك ارتباط الهواتف المرتبطة بها دون حذف الهواتف نفسها. هل تريد المتابعة؟",
+            onConfirm = {
+                viewModel.deleteGroupSafely(group.id) {
+                    deletingGroup = null
+                }
+            },
+            onDismiss = { deletingGroup = null }
+        )
+    }
+
+    if (showClearDemoConfirm) {
+        ConfirmDeleteDialog(
+            title = "حذف البيانات التجريبية",
+            message = "سيتم حذف جميع الموديلات والمجموعات التجريبية فقط، مع الإبقاء على كل بيانات المحل التي أضفتها أو استوردتها.",
+            confirmText = "حذف التجريبي",
+            onConfirm = {
+                viewModel.clearDemoData()
+                showClearDemoConfirm = false
+            },
+            onDismiss = { showClearDemoConfirm = false }
+        )
+    }
+
+    importPreview?.let { preview ->
+        ImportPreviewDialog(
+            preview = preview,
+            onConfirm = viewModel::confirmImport,
+            onDismiss = viewModel::dismissImportPreview
+        )
+    }
+
+    backupPreview?.let { preview ->
+        BackupPreviewDialog(
+            preview = preview,
+            onConfirmRestore = viewModel::confirmRestoreBackup,
+            onDismiss = viewModel::dismissBackupPreview
+        )
+    }
+}

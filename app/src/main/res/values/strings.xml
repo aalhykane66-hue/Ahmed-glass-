@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Ahmed Glass</string>
+    <string name="brand_title">AHMED GLASS</string>
+    <string name="brand_subtitle_ar">أحمد جلاس • دليل توافق الاسكرينات</string>
+    <string name="offline_badge">يعمل بدون إنترنت 100%</string>
+    <string name="nav_search">البحث</string>
+    <string name="nav_groups">المجموعات</string>
+    <string name="nav_manage">الإدارة</string>
+    <string name="nav_data">البيانات</string>
+    <string name="cd_app_logo">شعار تطبيق أحمد جلاس</string>
+    <string name="cd_clear_search">مسح البحث</string>
+    <string name="cd_back">رجوع</string>
+    <string name="cd_add_model">إضافة موديل جديد</string>
+    <string name="cd_add_group">إضافة مجموعة توافق جديدة</string>
+    <string name="cd_edit">تعديل</string>
+    <string name="cd_delete">حذف</string>
+</resources>

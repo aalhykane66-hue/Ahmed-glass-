@@ -1,0 +1,6 @@
+{
+  "name": "Ahmed Glass",
+  "description": "تطبيق أحمد جلاس لتحديد توافق اسكرينات الهواتف الذكية والعمل بدون إنترنت",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
