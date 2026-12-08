@@ -1,5 +1,4 @@
-
-name: AHMED GLASS Screen Database Builder
+name: AHMED GLASS Global Screen Database Builder
 
 on:
   workflow_dispatch:
@@ -9,24 +8,33 @@ permissions:
 
 jobs:
   build:
+    name: Build AHMED GLASS Database
     runs-on: ubuntu-latest
     timeout-minutes: 90
 
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          persist-credentials: true
 
       - name: Download smartphone source
         run: |
-          git clone --depth 1 https://github.com/GetTechAPI/TechAPI.git /tmp/TechAPI
+          git clone --depth 1 \
+            https://github.com/GetTechAPI/TechAPI.git \
+            /tmp/TechAPI
+
           test -d /tmp/TechAPI/data/smartphone
 
-      - name: Generate screen database
+      - name: Generate optimized database
         run: |
           python - <<'PY'
-          import os, json, math, re
+          import json
+          import math
+          import re
           from pathlib import Path
           from datetime import datetime, timezone
+          from collections import defaultdict
 
           ROOT = Path("/tmp/TechAPI/data/smartphone")
           OUTPUT = Path("database/screen_dimensions_estimated.json")
@@ -37,15 +45,18 @@ jobs:
                   for k, v in obj.items():
                       if k.lower() in keys and v not in (None, ""):
                           return v
+
                   for v in obj.values():
                       result = find_value(v, keys)
                       if result is not None:
                           return result
+
               elif isinstance(obj, list):
                   for v in obj:
                       result = find_value(v, keys)
                       if result is not None:
                           return result
+
               return None
 
           def parse_resolution(value):
@@ -54,53 +65,92 @@ jobs:
                       return int(value[0]), int(value[1])
                   except Exception:
                       return None
+
               if isinstance(value, dict):
-                  value = str(value.get("width", "")) + "x" + str(value.get("height", ""))
-              m = re.search(r"(\d{3,5})\s*[xX×]\s*(\d{3,5})", str(value or ""))
-              return (int(m.group(1)), int(m.group(2))) if m else None
+                  value = (
+                      str(value.get("width", "")) + "x" +
+                      str(value.get("height", ""))
+                  )
+
+              match = re.search(
+                  r"(\d{3,5})\s*[xX×]\s*(\d{3,5})",
+                  str(value or "")
+              )
+
+              if match:
+                  return int(match.group(1)), int(match.group(2))
+
+              return None
 
           models = {}
           scanned = 0
           skipped = 0
 
+          print("Starting smartphone source scan...")
+
           for path in ROOT.rglob("*.json"):
               scanned += 1
+
               try:
-                  data = json.loads(path.read_text(encoding="utf-8"))
-                  display = data.get("display", {}) if isinstance(data, dict) else {}
+                  data = json.loads(
+                      path.read_text(encoding="utf-8")
+                  )
+
+                  if not isinstance(data, dict):
+                      skipped += 1
+                      continue
+
+                  display = data.get("display", {})
+
+                  if not isinstance(display, dict):
+                      display = {}
 
                   diagonal = find_value(display, {
-                      "size_inch", "diagonal_inch", "screen_size_inch",
-                      "diagonal", "screen_size"
+                      "size_inch",
+                      "diagonal_inch",
+                      "screen_size_inch",
+                      "diagonal",
+                      "screen_size"
                   })
+
                   resolution = find_value(display, {
-                      "resolution", "resolution_px", "pixel_resolution"
+                      "resolution",
+                      "resolution_px",
+                      "pixel_resolution"
                   })
 
                   if diagonal is None:
                       diagonal = find_value(data, {
-                          "display_size_inch", "screen_size_inch"
+                          "display_size_inch",
+                          "screen_size_inch"
                       })
 
                   if resolution is None:
                       resolution = find_value(data, {
-                          "display_resolution", "screen_resolution"
+                          "display_resolution",
+                          "screen_resolution"
                       })
 
                   try:
-                      diagonal = float(str(diagonal).replace('"', '').strip())
+                      diagonal = float(
+                          str(diagonal).replace('"', '').strip()
+                      )
+
                       if diagonal > 30:
                           diagonal /= 10
+
                   except Exception:
                       skipped += 1
                       continue
 
                   pixels = parse_resolution(resolution)
+
                   if not pixels or diagonal <= 0:
                       skipped += 1
                       continue
 
                   px_w, px_h = pixels
+
                   if px_w <= 0 or px_h <= 0:
                       skipped += 1
                       continue
@@ -139,100 +189,204 @@ jobs:
                       )
                   }
 
-              except Exception:
+                  if scanned % 1000 == 0:
+                      print("Scanned files:", scanned)
+
+              except Exception as error:
                   skipped += 1
 
           records = list(models.values())
 
           if not records:
               raise SystemExit(
-                  "No usable records. Check the source JSON schema."
+                  "ERROR: No usable smartphone records found."
               )
 
-          # Find matches using both dimensions independently.
-          groups = []
+          print("SOURCE SCAN COMPLETE")
+          print("Unique models:", len(records))
+          print("Skipped files:", skipped)
+
+          # Fast two-dimensional spatial index.
+          # Only nearby dimension buckets are checked.
+
+          buckets = defaultdict(list)
+          neighbors = [[] for _ in records]
+
+          print("Building compatibility index...")
+
           for i, first in enumerate(records):
-              members = [first]
 
-              for j, second in enumerate(records):
-                  if i == j:
-                      continue
+              h_cell = math.floor(
+                  first["height_mm"] / TOLERANCE
+              )
 
-                  dh = abs(first["height_mm"] - second["height_mm"])
-                  dw = abs(first["width_mm"] - second["width_mm"])
+              w_cell = math.floor(
+                  first["width_mm"] / TOLERANCE
+              )
 
-                  if dh <= TOLERANCE and dw <= TOLERANCE:
-                      members.append(second)
+              for dh_cell in (-1, 0, 1):
+                  for dw_cell in (-1, 0, 1):
 
-              if len(members) > 1:
-                  groups.append({
-                      "code": "MATCH-" + str(i + 1),
-                      "name": "Estimated screen size matches",
-                      "dimensions_mm": (
-                          str(first["height_mm"]) + " x " +
-                          str(first["width_mm"])
-                      ),
-                      "models": [
-                          m["brand"] + " " + m["model_name"]
-                          for m in members
-                      ],
-                      "notes": (
-                          "Estimated active display only. "
-                          "Not confirmed outer glass compatibility."
+                      cell = (
+                          h_cell + dh_cell,
+                          w_cell + dw_cell
                       )
-                  })
+
+                      for j in buckets[cell]:
+
+                          second = records[j]
+
+                          dh = abs(
+                              first["height_mm"] -
+                              second["height_mm"]
+                          )
+
+                          dw = abs(
+                              first["width_mm"] -
+                              second["width_mm"]
+                          )
+
+                          if (
+                              dh <= TOLERANCE and
+                              dw <= TOLERANCE
+                          ):
+                              neighbors[i].append(j)
+                              neighbors[j].append(i)
+
+              buckets[(h_cell, w_cell)].append(i)
+
+              if (i + 1) % 1000 == 0:
+                  print(
+                      "Indexed:",
+                      i + 1,
+                      "/",
+                      len(records)
+                  )
+
+          # Create compatibility groups.
+
+          groups = []
+
+          for i, first in enumerate(records):
+
+              if not neighbors[i]:
+                  continue
+
+              member_indices = [i] + sorted(neighbors[i])
+
+              members = [
+                  records[j] for j in member_indices
+              ]
+
+              groups.append({
+                  "code": "MATCH-" + str(i + 1),
+                  "name": "Estimated screen size matches",
+                  "dimensions_mm": (
+                      str(first["height_mm"]) + " x " +
+                      str(first["width_mm"])
+                  ),
+                  "models": [
+                      m["brand"] + " " + m["model_name"]
+                      for m in members
+                  ],
+                  "notes": (
+                      "Each listed model is within 1.5 mm "
+                      "of the main model in both dimensions. "
+                      "Estimated active display only; "
+                      "not confirmed outer glass compatibility."
+                  )
+              })
+
+          print("COMPATIBILITY INDEX COMPLETE")
+          print("Match groups:", len(groups))
+
+          # Build final database.
 
           database = {
               "database_name": "AHMED GLASS",
               "schema_version": 2,
-              "generated_at": datetime.now(timezone.utc).isoformat(),
+              "generated_at": datetime.now(
+                  timezone.utc
+              ).isoformat(),
+
               "source": "GetTechAPI/TechAPI",
-              "source_url": "https://github.com/GetTechAPI/TechAPI",
+              "source_url": (
+                  "https://github.com/GetTechAPI/TechAPI"
+              ),
+
               "measurement_method": (
                   "Display diagonal and pixel aspect ratio"
               ),
+
               "measurement_type": "estimated_active_display",
+
               "tolerance_mm_per_dimension": 1.5,
+
               "important_warning": (
-                  "These estimates describe the active display rectangle, "
-                  "not the outer cover glass. They are not confirmed "
-                  "screen protector fit measurements."
+                  "These estimates describe the active display "
+                  "rectangle, not the outer cover glass. "
+                  "They are not confirmed screen protector "
+                  "fit measurements."
               ),
+
               "statistics": {
                   "source_files": scanned,
                   "models": len(records),
                   "skipped": skipped,
                   "match_groups": len(groups)
               },
+
               "groups": groups,
               "models": records
           }
 
-          OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+          OUTPUT.parent.mkdir(
+              parents=True,
+              exist_ok=True
+          )
+
           OUTPUT.write_text(
-              json.dumps(database, ensure_ascii=False, separators=(",", ":")),
+              json.dumps(
+                  database,
+                  ensure_ascii=False,
+                  separators=(",", ":")
+              ),
               encoding="utf-8"
           )
 
-          check = json.loads(OUTPUT.read_text(encoding="utf-8"))
+          # Verify generated JSON.
+
+          check = json.loads(
+              OUTPUT.read_text(encoding="utf-8")
+          )
+
           assert check["models"]
           assert check["tolerance_mm_per_dimension"] == 1.5
+          assert len(check["models"]) == len(records)
 
-          print("DATABASE CREATED")
-          print(json.dumps(check["statistics"]))
+          print("DATABASE CREATED SUCCESSFULLY")
+          print(
+              json.dumps(
+                  check["statistics"],
+                  ensure_ascii=False
+              )
+          )
           PY
 
-      - name: Upload JSON
+      - name: Upload database artifact
         uses: actions/upload-artifact@v4
         with:
           name: AHMED-GLASS-JSON
           path: database/screen_dimensions_estimated.json
           retention-days: 90
 
-      - name: Save new database
+      - name: Save database to repository
         run: |
           git config user.name "AHMED GLASS Bot"
           git config user.email "actions@github.com"
+
           git add database/screen_dimensions_estimated.json
-          git commit -m "Create estimated screen dimensions database" || true
+
+          git commit -m "Build AHMED GLASS screen database" || true
+
           git push origin HEAD:main
