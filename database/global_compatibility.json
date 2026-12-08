@@ -1,0 +1,33 @@
+{
+  "groups": [
+    {
+      "code": "BODY-17380-7860",
+      "name": "مجموعة أبعاد متطابقة - تحتاج تحقق الواقي",
+      "dimensions_mm": "173.80 x 78.60",
+      "notes": "المصدر: Mobiles Cross-Compatibility Charts. تشابه أبعاد الجسم لا يثبت وحده توافق واقي الشاشة."
+    }
+  ],
+  "models": [
+    {
+      "brand": "Wiko",
+      "model_name": "Power U10",
+      "group_code": "BODY-17380-7860",
+      "is_verified": false,
+      "verification_note": "تطابق أبعاد الجسم حسب المصدر، توافق الواقي غير مؤكد."
+    },
+    {
+      "brand": "Wiko",
+      "model_name": "Power U20",
+      "group_code": "BODY-17380-7860",
+      "is_verified": false,
+      "verification_note": "تطابق أبعاد الجسم حسب المصدر، توافق الواقي غير مؤكد."
+    },
+    {
+      "brand": "Wiko",
+      "model_name": "Power U30",
+      "group_code": "BODY-17380-7860",
+      "is_verified": false,
+      "verification_note": "تطابق أبعاد الجسم حسب المصدر، توافق الواقي غير مؤكد."
+    }
+  ]
+}
