@@ -1,33 +1,33 @@
+
 package com.example.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-// Deep Midnight & Sapphire Glass Palette
-val GlassBgDeep = Color(0xFF060D1A)
-val GlassBgSurface = Color(0xFF0B1628)
-val GlassCardLow = Color(0xFF101F38)
-val GlassCardHigh = Color(0xFF16294A)
-val GlassCardHighest = Color(0xFF1E365E)
+// Soft light blue and white palette
+val GlassBgDeep = Color(0xFFF5F9FD)
+val GlassBgSurface = Color(0xFFFFFFFF)
+val GlassCardLow = Color(0xFFEAF4FC)
+val GlassCardHigh = Color(0xFFDCEEFF)
+val GlassCardHighest = Color(0xFFCBE4FA)
 
-val GlassBluePrimary = Color(0xFF38BDF8)
-val GlassBlueOnPrimary = Color(0xFF03233A)
-val GlassBlueContainer = Color(0xFF0D3A66)
-val GlassBlueOnContainer = Color(0xFFBAE6FD)
+val GlassBluePrimary = Color(0xFF3989CC)
+val GlassBlueOnPrimary = Color(0xFFFFFFFF)
+val GlassBlueContainer = Color(0xFFDCEEFF)
+val GlassBlueOnContainer = Color(0xFF183247)
 
-val GlassElectricBlue = Color(0xFF2563EB)
-val GlassCyanGlow = Color(0xFF22D3EE)
+val GlassElectricBlue = Color(0xFF2878B8)
+val GlassCyanGlow = Color(0xFF58A9D8)
 
-val GlassTextPrimary = Color(0xFFF1F5F9)
-val GlassTextSecondary = Color(0xFF94A3B8)
-val GlassOutline = Color(0xFF253D63)
-val GlassOutlineSubtle = Color(0xFF192B4A)
+val GlassTextPrimary = Color(0xFF183247)
+val GlassTextSecondary = Color(0xFF61798B)
+val GlassOutline = Color(0xFFB8D2E5)
+val GlassOutlineSubtle = Color(0xFFDCE8F1)
 
-// Semantic Status Colors
-val VerifiedGreen = Color(0xFF10B981)
-val VerifiedGreenBg = Color(0xFF064E3B)
-val UnverifiedAmber = Color(0xFFF59E0B)
-val UnverifiedAmberBg = Color(0xFF451A03)
-val UnassignedRed = Color(0xFFF87171)
-val UnassignedRedBg = Color(0xFF450A0A)
-val DemoPurple = Color(0xFFA78BFA)
-val DemoPurpleBg = Color(0xFF2E1065)
+val VerifiedGreen = Color(0xFF16845B)
+val VerifiedGreenBg = Color(0xFFE2F5EC)
+val UnverifiedAmber = Color(0xFF9A6500)
+val UnverifiedAmberBg = Color(0xFFFFF3D6)
+val UnassignedRed = Color(0xFFC43D45)
+val UnassignedRedBg = Color(0xFFFFE8E9)
+val DemoPurple = Color(0xFF7651B5)
+val DemoPurpleBg = Color(0xFFF0EAFE)
