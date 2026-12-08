@@ -11,127 +11,216 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout
+      - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          persist-credentials: true
 
-      - name: Download source
+      - name: Download source charts
+        run: |
+          git clone --depth 1 https://github.com/AL5hafii/mobiles-compatibility-charts.git /tmp/mobile-charts
+          test -d /tmp/mobile-charts/charts
+
+      - name: Generate global database
         run: |
           python - <<'PY'
-          import urllib.request
-          url = "https://github.com/AL5hafii/mobiles-compatibility-charts/archive/refs/heads/main.zip"
-          urllib.request.urlretrieve(url, "/tmp/source.zip")
-          import zipfile
-          with zipfile.ZipFile("/tmp/source.zip") as z:
-              z.extractall("/tmp/source")
-          PY
-
-      - name: Generate database
-        run: |
-          python - <<'PY'
-          import os, glob, re, json
+          import os
+          import re
+          import json
+          import glob
           from datetime import datetime, timezone
 
-          roots = glob.glob("/tmp/source/*/charts")
-          if not roots:
-              raise SystemExit("ERROR: source charts folder not found")
+          files = sorted(glob.glob(
+              "/tmp/mobile-charts/charts/**/*.txt",
+              recursive=True
+          ))
+
+          if not files:
+              raise SystemExit("No source charts found")
 
           groups = []
-          models = []
-          seen = set()
+          records = {}
+          total_rows = 0
 
-          for path in glob.glob(roots[0] + "/**/*", recursive=True):
-              if not os.path.isfile(path):
-                  continue
+          def parse_line(line):
+              m = re.match(
+                  r"^\s*(.*?)\s+(\d+\.\d{2})\s*[xX×]\s*(\d+\.\d{2})\s*$",
+                  line.strip()
+              )
+              if not m:
+                  return None
 
-              try:
-                  content = open(path, encoding="utf-8-sig").read()
-              except Exception:
-                  continue
+              parts = m.group(1).strip().split(maxsplit=1)
+              if len(parts) != 2:
+                  return None
 
-              rows = []
-              for line in content.splitlines():
-                  m = re.match(
-                      r"^\s*(.*?)\s+(\d+(?:\.\d+)?)\s*[xX×]\s*(\d+(?:\.\d+)?)\s*$",
-                      line
-                  )
-                  if not m:
+              return {
+                  "brand": parts[0],
+                  "model_name": parts[1],
+                  "height": float(m.group(2)),
+                  "width": float(m.group(3))
+              }
+
+          for path in files:
+              filename = os.path.basename(path)
+
+              with open(path, encoding="utf-8-sig") as f:
+                  content = f.read().strip()
+
+              blocks = re.split(r"\n\s*\n", content)
+
+              for block_no, block in enumerate(blocks, 1):
+                  rows = [
+                      r for r in
+                      (parse_line(line) for line in block.splitlines())
+                      if r
+                  ]
+
+                  if not rows:
                       continue
 
-                  name = m.group(1).strip()
-                  parts = name.split(maxsplit=1)
-                  if len(parts) != 2:
-                      continue
+                  total_rows += len(rows)
 
-                  rows.append({
-                      "brand": parts[0],
-                      "model_name": parts[1],
-                      "height_mm": float(m.group(2)),
-                      "width_mm": float(m.group(3))
-                  })
+                  sizes = {
+                      (r["height"], r["width"])
+                      for r in rows
+                  }
 
-              if not rows:
-                  continue
+                  group_code = ""
 
-              by_size = {}
-              for row in rows:
-                  key = (row["height_mm"], row["width_mm"])
-                  by_size.setdefault(key, []).append(row)
+                  if len(rows) >= 2 and len(sizes) == 1:
+                      h, w = next(iter(sizes))
+                      group_code = f"{filename}:{block_no}"
 
-              for size, entries in by_size.items():
-                  if len(entries) < 2:
-                      continue
-
-                  code = os.path.basename(path) + "-" + str(len(groups)+1)
-                  groups.append({
-                      "code": code,
-                      "dimensions_mm": list(size),
-                      "compatibility_level": "candidate",
-                      "is_verified": False,
-                      "notes": "Body dimensions only; screen glass fit is not confirmed."
-                  })
-
-                  for row in entries:
-                      key = (row["brand"].casefold(), row["model_name"].casefold())
-                      if key in seen:
-                          continue
-                      seen.add(key)
-                      models.append({
-                          **row,
-                          "group_code": code,
-                          "is_verified": False
+                      groups.append({
+                          "code": group_code,
+                          "name": "Exact body-size candidate",
+                          "dimensions_mm": f"{h:.2f} x {w:.2f}",
+                          "notes": (
+                              "Identical external body dimensions "
+                              "in source chart. Actual screen protector "
+                              "fit is not independently verified."
+                          )
                       })
 
-          if not models:
-              raise SystemExit(
-                  "ERROR: no models parsed. Source format needs review; no empty database published."
-              )
+                  for r in rows:
+                      key = (
+                          r["brand"].casefold(),
+                          r["model_name"].casefold()
+                      )
 
-          data = {
+                      record = {
+                          "brand": r["brand"],
+                          "model_name": r["model_name"],
+                          "aliases": "",
+                          "group_code": group_code,
+                          "group_name": (
+                              "Exact body-size candidate"
+                              if group_code else
+                              "Unverified / no exact group"
+                          ),
+                          "dimensions_mm": (
+                              f'{r["height"]:.2f} x {r["width"]:.2f}'
+                          ),
+                          "is_verified": False,
+                          "verification_note": (
+                              "Body dimensions only. Glass fit, "
+                              "curvature and cutouts need verification."
+                          )
+                      }
+
+                      old = records.get(key)
+
+                      if old is None or (
+                          not old["group_code"] and group_code
+                      ):
+                          records[key] = record
+
+          models = sorted(
+              records.values(),
+              key=lambda x: (
+                  x["brand"].casefold(),
+                  x["model_name"].casefold()
+              )
+          )
+
+          if not models:
+              raise SystemExit("No models parsed")
+
+          database = {
               "database_name": "AHMED GLASS",
               "schema_version": 1,
-              "generated_at": datetime.now(timezone.utc).isoformat(),
+              "generated_at": datetime.now(
+                  timezone.utc
+              ).isoformat(),
               "source": "AL5hafii/mobiles-compatibility-charts",
-              "source_license": "MIT",
+              "source_url": (
+                  "https://github.com/AL5hafii/"
+                  "mobiles-compatibility-charts"
+              ),
+              "source_note": (
+                  "Body-size comparison, not independent "
+                  "verification of screen protector fit."
+              ),
               "statistics": {
-                  "groups": len(groups),
-                  "models": len(models)
+                  "source_chart_files": len(files),
+                  "source_rows_read": total_rows,
+                  "unique_models": len(models),
+                  "exact_size_groups": len(groups)
               },
               "groups": groups,
               "models": models
           }
 
           os.makedirs("database", exist_ok=True)
-          with open("database/global_compatibility.json", "w", encoding="utf-8") as f:
-              json.dump(data, f, ensure_ascii=False, indent=2)
 
-          print("TOTAL GROUPS:", len(groups))
-          print("TOTAL MODELS:", len(models))
+          with open(
+              "database/global_compatibility.json",
+              "w",
+              encoding="utf-8"
+          ) as f:
+              json.dump(
+                  database,
+                  f,
+                  ensure_ascii=False,
+                  separators=(",", ":")
+              )
+
+          print("MODELS:", len(models))
+          print("GROUPS:", len(groups))
+          print("SOURCE FILES:", len(files))
+          PY
+
+      - name: Validate JSON
+        run: |
+          python - <<'PY'
+          import json
+
+          with open(
+              "database/global_compatibility.json",
+              encoding="utf-8"
+          ) as f:
+              data = json.load(f)
+
+          assert data["models"]
+          assert isinstance(data["groups"], list)
+
+          for model in data["models"]:
+              assert model["brand"]
+              assert model["model_name"]
+              assert model["is_verified"] is False
+
+          print("DATABASE VALIDATED")
+          print(data["statistics"])
           PY
 
       - name: Save database
         run: |
           git config user.name "AHMED GLASS Bot"
           git config user.email "actions@github.com"
+
           git add database/global_compatibility.json
+
           git commit -m "Build global compatibility database" || echo "No changes"
+
           git push origin HEAD:main
