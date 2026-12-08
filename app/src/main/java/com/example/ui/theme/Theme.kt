@@ -1,14 +1,15 @@
+
 package com.example.ui.theme
 
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Shapes
-import androidx.compose.material3.darkColorScheme
+import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 
-private val AhmedGlassColorScheme = darkColorScheme(
+private val AhmedGlassColorScheme = lightColorScheme(
     primary = GlassBluePrimary,
     onPrimary = GlassBlueOnPrimary,
     primaryContainer = GlassBlueContainer,
@@ -18,14 +19,14 @@ private val AhmedGlassColorScheme = darkColorScheme(
     secondaryContainer = GlassCardHigh,
     onSecondaryContainer = GlassTextPrimary,
     tertiary = GlassCyanGlow,
-    onTertiary = GlassBlueOnPrimary,
+    onTertiary = Color.White,
     background = GlassBgDeep,
     onBackground = GlassTextPrimary,
     surface = GlassBgSurface,
     onSurface = GlassTextPrimary,
     surfaceVariant = GlassCardLow,
     onSurfaceVariant = GlassTextSecondary,
-    surfaceContainerLowest = GlassBgDeep,
+    surfaceContainerLowest = Color.White,
     surfaceContainerLow = GlassBgSurface,
     surfaceContainer = GlassCardLow,
     surfaceContainerHigh = GlassCardHigh,
@@ -33,9 +34,9 @@ private val AhmedGlassColorScheme = darkColorScheme(
     outline = GlassOutline,
     outlineVariant = GlassOutlineSubtle,
     error = UnassignedRed,
-    onError = Color(0xFF450A0A),
+    onError = Color.White,
     errorContainer = UnassignedRedBg,
-    onErrorContainer = Color(0xFFFECACA)
+    onErrorContainer = UnassignedRed
 )
 
 private val AhmedGlassShapes = Shapes(
