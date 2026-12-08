@@ -1,0 +1,137 @@
+name: AHMED GLASS Global Database Builder
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download source
+        run: |
+          python - <<'PY'
+          import urllib.request
+          url = "https://github.com/AL5hafii/mobiles-compatibility-charts/archive/refs/heads/main.zip"
+          urllib.request.urlretrieve(url, "/tmp/source.zip")
+          import zipfile
+          with zipfile.ZipFile("/tmp/source.zip") as z:
+              z.extractall("/tmp/source")
+          PY
+
+      - name: Generate database
+        run: |
+          python - <<'PY'
+          import os, glob, re, json
+          from datetime import datetime, timezone
+
+          roots = glob.glob("/tmp/source/*/charts")
+          if not roots:
+              raise SystemExit("ERROR: source charts folder not found")
+
+          groups = []
+          models = []
+          seen = set()
+
+          for path in glob.glob(roots[0] + "/**/*", recursive=True):
+              if not os.path.isfile(path):
+                  continue
+
+              try:
+                  content = open(path, encoding="utf-8-sig").read()
+              except Exception:
+                  continue
+
+              rows = []
+              for line in content.splitlines():
+                  m = re.match(
+                      r"^\s*(.*?)\s+(\d+(?:\.\d+)?)\s*[xX×]\s*(\d+(?:\.\d+)?)\s*$",
+                      line
+                  )
+                  if not m:
+                      continue
+
+                  name = m.group(1).strip()
+                  parts = name.split(maxsplit=1)
+                  if len(parts) != 2:
+                      continue
+
+                  rows.append({
+                      "brand": parts[0],
+                      "model_name": parts[1],
+                      "height_mm": float(m.group(2)),
+                      "width_mm": float(m.group(3))
+                  })
+
+              if not rows:
+                  continue
+
+              by_size = {}
+              for row in rows:
+                  key = (row["height_mm"], row["width_mm"])
+                  by_size.setdefault(key, []).append(row)
+
+              for size, entries in by_size.items():
+                  if len(entries) < 2:
+                      continue
+
+                  code = os.path.basename(path) + "-" + str(len(groups)+1)
+                  groups.append({
+                      "code": code,
+                      "dimensions_mm": list(size),
+                      "compatibility_level": "candidate",
+                      "is_verified": False,
+                      "notes": "Body dimensions only; screen glass fit is not confirmed."
+                  })
+
+                  for row in entries:
+                      key = (row["brand"].casefold(), row["model_name"].casefold())
+                      if key in seen:
+                          continue
+                      seen.add(key)
+                      models.append({
+                          **row,
+                          "group_code": code,
+                          "is_verified": False
+                      })
+
+          if not models:
+              raise SystemExit(
+                  "ERROR: no models parsed. Source format needs review; no empty database published."
+              )
+
+          data = {
+              "database_name": "AHMED GLASS",
+              "schema_version": 1,
+              "generated_at": datetime.now(timezone.utc).isoformat(),
+              "source": "AL5hafii/mobiles-compatibility-charts",
+              "source_license": "MIT",
+              "statistics": {
+                  "groups": len(groups),
+                  "models": len(models)
+              },
+              "groups": groups,
+              "models": models
+          }
+
+          os.makedirs("database", exist_ok=True)
+          with open("database/global_compatibility.json", "w", encoding="utf-8") as f:
+              json.dump(data, f, ensure_ascii=False, indent=2)
+
+          print("TOTAL GROUPS:", len(groups))
+          print("TOTAL MODELS:", len(models))
+          PY
+
+      - name: Save database
+        run: |
+          git config user.name "AHMED GLASS Bot"
+          git config user.email "actions@github.com"
+          git add database/global_compatibility.json
+          git commit -m "Build global compatibility database" || echo "No changes"
+          git push origin HEAD:main
