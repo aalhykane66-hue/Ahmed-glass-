@@ -1,0 +1,177 @@
+name: Build AHMED GLASS Global Database
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-database:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Download compatibility charts
+        run: |
+          python - <<'PY'
+          import urllib.request
+          urllib.request.urlretrieve(
+            "https://github.com/AL5hafii/mobiles-compatibility-charts/archive/refs/heads/main.zip",
+            "/tmp/charts.zip"
+          )
+          import zipfile
+          with zipfile.ZipFile("/tmp/charts.zip") as z:
+              z.extractall("/tmp/source")
+          PY
+
+      - name: Build global JSON
+        run: |
+          python - <<'PY'
+          import os, re, json, glob
+          from datetime import datetime, timezone
+
+          root = glob.glob(
+              "/tmp/source/*/charts"
+          )[0]
+
+          groups = []
+          models = []
+          seen = set()
+
+          for path in sorted(glob.glob(root + "/*.txt")):
+              filename = os.path.basename(path)
+              chart = filename[:-4]
+
+              with open(path, encoding="utf-8-sig") as f:
+                  content = f.read()
+
+              blocks = re.split(r"\n\s*\n", content.strip())
+
+              for index, block in enumerate(blocks, 1):
+                  rows = []
+
+                  for line in block.splitlines():
+                      match = re.match(
+                          r"^\s*(.*?)\s+(\d{3}\.\d{2})\s+X\s+(\d{2}\.\d{2})\s*$",
+                          line.strip(),
+                          re.I
+                      )
+
+                      if not match:
+                          continue
+
+                      full_name = match.group(1).strip()
+                      height = float(match.group(2))
+                      width = float(match.group(3))
+
+                      parts = full_name.split(maxsplit=1)
+                      if len(parts) != 2:
+                          continue
+
+                      brand, model = parts
+                      rows.append({
+                          "brand": brand,
+                          "model_name": model,
+                          "height_mm": height,
+                          "width_mm": width
+                      })
+
+                  if not rows:
+                      continue
+
+                  exact = len({
+                      (r["height_mm"], r["width_mm"])
+                      for r in rows
+                  }) == 1
+
+                  code = f"{chart}-{index}"
+
+                  groups.append({
+                      "code": code,
+                      "name": "Exact body dimensions" if exact else "Similar size range",
+                      "dimensions_mm": (
+                          f'{rows[0]["height_mm"]} x {rows[0]["width_mm"]}'
+                          if exact else None
+                      ),
+                      "compatibility_level": (
+                          "candidate" if exact else "unverified"
+                      ),
+                      "is_verified": False,
+                      "notes": (
+                          "Matching external body dimensions only. "
+                          "Screen protector fit requires physical verification."
+                      ),
+                      "source_chart": filename
+                  })
+
+                  for row in rows:
+                      key = (
+                          row["brand"].casefold(),
+                          row["model_name"].casefold()
+                      )
+
+                      if key in seen:
+                          continue
+
+                      seen.add(key)
+
+                      models.append({
+                          **row,
+                          "group_code": code,
+                          "is_verified": False,
+                          "verification_note": (
+                              "Body dimensions source only; "
+                              "glass compatibility not confirmed."
+                          )
+                      })
+
+          data = {
+              "database_name": "AHMED GLASS",
+              "schema_version": 1,
+              "generated_at": datetime.now(
+                  timezone.utc
+              ).isoformat(),
+              "source": "AL5hafii/mobiles-compatibility-charts",
+              "source_license": "MIT",
+              "source_url": (
+                  "https://github.com/AL5hafii/"
+                  "mobiles-compatibility-charts"
+              ),
+              "statistics": {
+                  "groups": len(groups),
+                  "models": len(models)
+              },
+              "groups": groups,
+              "models": models
+          }
+
+          os.makedirs("database", exist_ok=True)
+
+          with open(
+              "database/global_compatibility.json",
+              "w",
+              encoding="utf-8"
+          ) as f:
+              json.dump(data, f, ensure_ascii=False, indent=2)
+
+          print("Groups:", len(groups))
+          print("Models:", len(models))
+          print("Database generated successfully.")
+          PY
+
+      - name: Preserve source license
+        run: |
+          cp /tmp/source/*/LICENSE database/SOURCE_LICENSE_MIT.txt
+
+      - name: Commit database
+        run: |
+          git config user.name "AHMED GLASS Bot"
+          git config user.email "actions@github.com"
+          git add database/global_compatibility.json database/SOURCE_LICENSE_MIT.txt
+          git commit -m "Build global phone compatibility database" || echo "No changes"
+          git push origin HEAD:main
