@@ -1,10 +1,10 @@
-
-name: Build Ahmed Glass APK
+name: Build AHMED GLASS Release APK
 
 on:
   workflow_dispatch:
-  push:
-    branches: [ "main" ]
+
+permissions:
+  contents: read
 
 jobs:
   build:
@@ -23,25 +23,32 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Generate debug signing key
+      - name: Restore release signing key
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
         run: |
-          keytool -genkeypair -v \
-            -keystore debug.keystore \
-            -storepass android \
-            -alias androiddebugkey \
-            -keypass android \
-            -keyalg RSA \
-            -keysize 2048 \
-            -validity 10000 \
-            -dname "CN=Android Debug,O=Android,C=US"
+          if [ -z "$KEYSTORE_BASE64" ]; then
+            echo "Missing KEYSTORE_BASE64"
+            exit 1
+          fi
+          echo "$KEYSTORE_BASE64" | base64 --decode > "$GITHUB_WORKSPACE/AHMED_GLASS_release.p12"
 
-      - name: Build APK
+      - name: Build signed release APK
+        env:
+          KEYSTORE_PATH: AHMED_GLASS_release.p12
+          STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
+          if [ -z "$STORE_PASSWORD" ] || [ -z "$KEY_PASSWORD" ]; then
+            echo "Missing signing passwords"
+            exit 1
+          fi
           chmod +x gradlew
-          ./gradlew assembleDebug
+          ./gradlew --no-daemon assembleRelease
 
-      - name: Upload APK
+      - name: Upload release APK
         uses: actions/upload-artifact@v4
         with:
-          name: Ahmed-Glass-APK
-          path: app/build/outputs/apk/debug/*.apk
+          name: AHMED-GLASS-Release-APK
+          path: app/build/outputs/apk/release/*.apk
+          if-no-files-found: error
