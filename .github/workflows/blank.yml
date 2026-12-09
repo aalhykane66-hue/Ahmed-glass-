@@ -1,4 +1,4 @@
-name: Build AHMED GLASS Release APK
+name: AHMED GLASS Release Builder
 
 on:
   workflow_dispatch:
@@ -7,14 +7,14 @@ permissions:
   contents: read
 
 jobs:
-  build:
+  release:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout
+      - name: Download Project
         uses: actions/checkout@v4
 
-      - name: Setup Java
+      - name: Install Java
         uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -23,32 +23,24 @@ jobs:
       - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Restore release signing key
+      - name: Prepare Signing Key
         env:
-          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          SIGNING_KEY: ${{ secrets.KEYSTORE_BASE64 }}
         run: |
-          if [ -z "$KEYSTORE_BASE64" ]; then
-            echo "Missing KEYSTORE_BASE64"
-            exit 1
-          fi
-          echo "$KEYSTORE_BASE64" | base64 --decode > "$GITHUB_WORKSPACE/AHMED_GLASS_release.p12"
+          echo "$SIGNING_KEY" | base64 --decode > AHMED_GLASS_release.p12
 
-      - name: Build signed release APK
+      - name: Build Application
         env:
           KEYSTORE_PATH: AHMED_GLASS_release.p12
           STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
-          if [ -z "$STORE_PASSWORD" ] || [ -z "$KEY_PASSWORD" ]; then
-            echo "Missing signing passwords"
-            exit 1
-          fi
           chmod +x gradlew
           ./gradlew --no-daemon assembleRelease
 
-      - name: Upload release APK
+      - name: Save APK
         uses: actions/upload-artifact@v4
         with:
-          name: AHMED-GLASS-Release-APK
+          name: AHMED-GLASS-APK
           path: app/build/outputs/apk/release/*.apk
           if-no-files-found: error
