@@ -7,6 +7,7 @@ const parts = fs.readdirSync(dataDir)
   .filter(name => /^seed-part-\d{2}\.txt$/.test(name))
   .sort();
 if (parts.length !== 9) throw new Error(`Expected 9 catalog segments, found ${parts.length}.`);
+console.log(`Found ${parts.length} catalog segments.`);
 const seedText = parts.map(name => fs.readFileSync(path.join(dataDir, name), 'utf8')).join('');
 const seed = JSON.parse(seedText);
 const serviceAccountPath = process.env.GOOGLE_APPLICATION_CREDENTIALS;
