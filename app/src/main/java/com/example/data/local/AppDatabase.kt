@@ -1,5 +1,7 @@
 package com.example.data.local
 
+import com.example.BuildConfig
+
 import android.content.Context
 import androidx.room.Database
 import androidx.room.Room
@@ -56,8 +58,10 @@ abstract class AppDatabase : RoomDatabase() {
                         CoroutineScope(Dispatchers.IO).launch {
                             val dao = dbInstance.glassCompatibilityDao()
                             val now = System.currentTimeMillis()
-                            dao.insertGroupsReplace(DemoDataset.createDemoGroups(now))
-                            dao.insertPhonesReplace(DemoDataset.createDemoPhones(now))
+                            if (BuildConfig.ADMIN_MODE) {
+                                dao.insertGroupsReplace(DemoDataset.createDemoGroups(now))
+                                dao.insertPhonesReplace(DemoDataset.createDemoPhones(now))
+                            }
                         }
                     }
                 })
