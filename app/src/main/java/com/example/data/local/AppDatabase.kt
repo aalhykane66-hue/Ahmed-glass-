@@ -9,6 +9,7 @@ import androidx.sqlite.db.SupportSQLiteDatabase
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import com.example.BuildConfig
 
 @Database(
     entities = [CompatibilityGroupEntity::class, PhoneModelEntity::class],
@@ -53,11 +54,13 @@ abstract class AppDatabase : RoomDatabase() {
                 .addCallback(object : Callback() {
                     override fun onCreate(db: SupportSQLiteDatabase) {
                         super.onCreate(db)
-                        CoroutineScope(Dispatchers.IO).launch {
-                            val dao = dbInstance.glassCompatibilityDao()
-                            val now = System.currentTimeMillis()
-                            dao.insertGroupsReplace(DemoDataset.createDemoGroups(now))
-                            dao.insertPhonesReplace(DemoDataset.createDemoPhones(now))
+                        if (BuildConfig.ADMIN_MODE) {
+                            CoroutineScope(Dispatchers.IO).launch {
+                                val dao = dbInstance.glassCompatibilityDao()
+                                val now = System.currentTimeMillis()
+                                dao.insertGroupsReplace(DemoDataset.createDemoGroups(now))
+                                dao.insertPhonesReplace(DemoDataset.createDemoPhones(now))
+                            }
                         }
                     }
                 })
