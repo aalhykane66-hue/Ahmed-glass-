@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "21124918766",
+    "project_id": "ahmed-glass-4b3d2",
+    "storage_bucket": "ahmed-glass-4b3d2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:21124918766:android:c54e24115515d4767ff2ff",
+        "android_client_info": {
+          "package_name": "com.aistudio.ahmedglass.qwkxmr"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFK1oVcZO39Uv10AbEsy0tLwZR3x-hMUw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
