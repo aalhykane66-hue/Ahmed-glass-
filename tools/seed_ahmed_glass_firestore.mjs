@@ -4,7 +4,7 @@ import admin from 'firebase-admin';
 
 const dataDir = 'data';
 const parts = fs.readdirSync(dataDir)
-  .filter(name => /^seed-part-\\d{2}\\.txt$/.test(name))
+  .filter(name => /^seed-part-\d{2}\.txt$/.test(name))
   .sort();
 if (parts.length !== 9) throw new Error(`Expected 9 catalog segments, found ${parts.length}.`);
 const seedText = parts.map(name => fs.readFileSync(path.join(dataDir, name), 'utf8')).join('');
