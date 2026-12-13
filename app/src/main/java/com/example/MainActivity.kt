@@ -110,8 +110,10 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        lifecycleScope.launch {
-            (application as AhmedGlassApplication).remoteDatabaseSyncManager.syncIfAvailable()
+        if (!BuildConfig.ADMIN_MODE) {
+            lifecycleScope.launch {
+                (application as AhmedGlassApplication).remoteDatabaseSyncManager.syncIfAvailable()
+            }
         }
         enableEdgeToEdge()
         setContent {
