@@ -9,7 +9,9 @@
   },
   "database": {
     "format": "ahmed_glass_export",
-    "url": "https://raw.githubusercontent.com/aalhykane66-hue/Ahmed-glass-/main/database/ahmed_glass_models.json",
+    "compression": "gzip",
+    "original_filename": "ahmed_glass_models_20261213_1839.json",
+    "url": "https://raw.githubusercontent.com/aalhykane66-hue/Ahmed-glass-/central-updates-foundation/database/ahmed_glass_models.json.gz",
     "expected_minimum_models": 502,
     "expected_minimum_groups": 45
   },
