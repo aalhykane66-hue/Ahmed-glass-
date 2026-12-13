@@ -37,7 +37,7 @@ jobs:
 
       - name: Build signed APK
         env:
-          KEYSTORE_PATH: AHMED_GLASS_release.p12
+          KEYSTORE_PATH: app/AHMED_GLASS_release.p12
           STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
@@ -47,11 +47,11 @@ jobs:
             exit 1
           fi
           chmod +x gradlew
-          ./gradlew --no-daemon assembleRelease
+          ./gradlew --no-daemon assembleCustomerRelease assembleAdminRelease
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: AHMED-GLASS-APK
+          name: AHMED-GLASS-APKS
           path: app/build/outputs/apk/release/*.apk
           if-no-files-found: error
