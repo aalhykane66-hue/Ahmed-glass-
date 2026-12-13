@@ -31,7 +31,7 @@ android {
         applicationId = "com.aistudio.ahmedglass.qwkxmr"
         minSdk = 24
         targetSdk = 36
-        versionCode = 1
+        versionCode = providers.gradleProperty("versionCode").orNull?.toInt() ?: 1
         versionName = "1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
