@@ -15,8 +15,10 @@ class AhmedGlassApplication : Application() {
 
     override fun onCreate() {
         super.onCreate()
-        if (!BuildConfig.ADMIN_MODE) {
-            CoroutineScope(SupervisorJob() + Dispatchers.IO).launch {
+        CoroutineScope(SupervisorJob() + Dispatchers.IO).launch {
+            val isFirstAdminInstall = BuildConfig.ADMIN_MODE &&
+                database.glassCompatibilityDao().getAllPhonesOnce().isEmpty()
+            if (!BuildConfig.ADMIN_MODE || isFirstAdminInstall) {
                 SharedDatabaseSync(this@AhmedGlassApplication, database).refresh()
             }
         }
