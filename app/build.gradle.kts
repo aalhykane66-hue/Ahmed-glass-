@@ -33,12 +33,6 @@ android {
             storeType = "PKCS12"
         }
 
-        create("debugConfig") {
-            storeFile = file("${rootDir}/debug.keystore")
-            storePassword = "android"
-            keyAlias = "androiddebugkey"
-            keyPassword = "android"
-        }
     }
 
     buildTypes {
@@ -53,7 +47,6 @@ android {
         }
 
         debug {
-            signingConfig = signingConfigs.getByName("debugConfig")
         }
     }
 
