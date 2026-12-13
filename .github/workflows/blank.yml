@@ -2,6 +2,9 @@ name: AHMED GLASS Release Builder
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - central-updates-foundation
 
 permissions:
   contents: read
