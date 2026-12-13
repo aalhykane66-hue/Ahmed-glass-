@@ -206,7 +206,7 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
     }
 
     val destinations = remember {
-        listOf(
+        val allDestinations = listOf(
             TopLevelDestination(
                 route = AppRoutes.SEARCH,
                 label = "البحث",
@@ -236,6 +236,7 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                 testTag = "nav_data"
             )
         )
+        if (BuildConfig.ADMIN_MODE) allDestinations else allDestinations.take(2)
     }
 
     val backStackEntry by navController.currentBackStackEntryAsState()
