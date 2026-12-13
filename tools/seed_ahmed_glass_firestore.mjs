@@ -1,12 +1,16 @@
 import fs from 'node:fs';
+import path from 'node:path';
 import admin from 'firebase-admin';
 
-const seedPath = 'data/AHMED_GLASS_Firebase_Seed.json';
+const dataDir = 'data';
+const parts = fs.readdirSync(dataDir)
+  .filter(name => /^seed-part-\\d{2}\\.txt$/.test(name))
+  .sort();
+if (parts.length !== 9) throw new Error(`Expected 9 catalog segments, found ${parts.length}.`);
+const seedText = parts.map(name => fs.readFileSync(path.join(dataDir, name), 'utf8')).join('');
+const seed = JSON.parse(seedText);
 const serviceAccountPath = process.env.GOOGLE_APPLICATION_CREDENTIALS;
 if (!serviceAccountPath) throw new Error('Missing Firebase service account credentials.');
-if (!fs.existsSync(seedPath)) throw new Error('Missing data/AHMED_GLASS_Firebase_Seed.json');
-
-const seed = JSON.parse(fs.readFileSync(seedPath, 'utf8'));
 if (seed.format !== 'ahmed_glass_firestore_seed') throw new Error('Unexpected seed format.');
 if (seed.project !== 'ahmed-glass-4b3d2') throw new Error('Unexpected Firebase project.');
 const groups = seed.collections?.compatibility_groups ?? {};
