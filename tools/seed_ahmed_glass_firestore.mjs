@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import admin from 'firebase-admin';
+import { initializeApp, cert } from 'firebase-admin/app';
+import { getFirestore } from 'firebase-admin/firestore';
 
 const dataDir = 'data';
 const parts = fs.readdirSync(dataDir)
@@ -24,8 +25,8 @@ if (Object.keys(groups).length !== 45 || Object.keys(phones).length !== 502) {
 const serviceAccount = JSON.parse(fs.readFileSync(serviceAccountPath, 'utf8'));
 if (serviceAccount.project_id !== seed.project) throw new Error('Service account belongs to a different Firebase project.');
 
-admin.initializeApp({ credential: admin.credential.cert(serviceAccount), projectId: seed.project });
-const db = admin.firestore();
+const app = initializeApp({ credential: cert(serviceAccount), projectId: seed.project });
+const db = getFirestore(app);
 
 async function publish(collectionName, docs) {
   const entries = Object.entries(docs);
@@ -44,5 +45,5 @@ try {
   await publish('phone_models', phones);
   console.log('PUBLISH COMPLETE: 45 groups and 502 models.');
 } finally {
-  await admin.app().delete();
+  await app.delete();
 }
