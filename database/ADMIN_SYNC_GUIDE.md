@@ -20,4 +20,4 @@ Do not edit or replace the source file until you have exported and kept a backup
 The starter database contains 13,437 model records grouped by matching external body dimensions. Its own source note says this is a candidate comparison only, not proof that two screen protectors fit. These entries are deliberately imported as unverified. Confirm real protector fit, curvature, camera/sensor cutouts, and actual sticker compatibility before marking any record verified.
 
 ## Build outputs
-The GitHub Actions workflow publishes the customer APK as a GitHub Release and stores the admin APK as a separate workflow artifact. Share only the customer APK with customers. Keep the admin APK private.
+The GitHub Actions workflow publishes the customer APK as a GitHub Release and stores the admin APK as a separate workflow artifact. Share only the customer APK with customers. The admin APK does not contain a GitHub write token: installing it does not grant permission to publish shared data. Only an account with write access to this repository can replace the shared JSON file.
