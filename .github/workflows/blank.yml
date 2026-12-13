@@ -5,6 +5,9 @@ on:
     branches:
       - main
       - feature/shared-customer-database
+  pull_request:
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
