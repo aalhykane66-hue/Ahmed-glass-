@@ -1,0 +1,15 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Customer apps can read the published catalog.
+    // Client-side writes are disabled until admin authentication is configured.
+    match /compatibility_groups/{document} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /phone_models/{document} {
+      allow read: if true;
+      allow write: if false;
+    }
+  }
+}
