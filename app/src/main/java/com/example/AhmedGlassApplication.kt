@@ -1,11 +1,19 @@
 package com.example
 
 import android.app.Application
+import android.util.Log
 import com.example.data.local.AppDatabase
 import com.example.data.repository.GlassRepository
 import com.example.data.transfer.DataTransferManager
+import com.example.data.cloud.FirestoreCatalogSync
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.launch
 
 class AhmedGlassApplication : Application() {
+
+    private val applicationScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
 
     val database: AppDatabase by lazy {
         AppDatabase.getInstance(this)
@@ -17,5 +25,16 @@ class AhmedGlassApplication : Application() {
 
     val dataTransferManager: DataTransferManager by lazy {
         DataTransferManager(database)
+    }
+
+    override fun onCreate() {
+        super.onCreate()
+        applicationScope.launch {
+            runCatching {
+                FirestoreCatalogSync(database).downloadPublishedCatalog()
+            }.onFailure {
+                Log.w("AHMED_GLASS_SYNC", "Cloud catalog sync skipped; local data remains available.", it)
+            }
+        }
     }
 }
