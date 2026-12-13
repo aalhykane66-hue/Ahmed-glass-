@@ -8,6 +8,7 @@ const parts = fs.readdirSync(dataDir)
   .sort();
 if (parts.length !== 9) throw new Error(`Expected 9 catalog segments, found ${parts.length}.`);
 console.log(`Found ${parts.length} catalog segments.`);
+console.log('Firebase catalog publish started for ahmed-glass-4b3d2');
 const seedText = parts.map(name => fs.readFileSync(path.join(dataDir, name), 'utf8')).join('');
 const seed = JSON.parse(seedText);
 const serviceAccountPath = process.env.GOOGLE_APPLICATION_CREDENTIALS;
