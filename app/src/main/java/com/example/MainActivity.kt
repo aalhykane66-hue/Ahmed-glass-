@@ -213,8 +213,9 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                 selectedIcon = Icons.Filled.Layers,
                 unselectedIcon = Icons.Outlined.Layers,
                 testTag = "nav_groups"
-            ),
-            if (com.example.BuildConfig.ADMIN_MODE) {
+            )
+        ) + if (com.example.BuildConfig.ADMIN_MODE) {
+            listOf(
                 TopLevelDestination(
                     route = AppRoutes.MANAGE,
                     label = "الإدارة",
@@ -229,8 +230,8 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                     unselectedIcon = Icons.Outlined.Storage,
                     testTag = "nav_data"
                 )
-            }
-        )
+            )
+        } else emptyList()
     }
 
     val backStackEntry by navController.currentBackStackEntryAsState()
