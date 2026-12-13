@@ -2,6 +2,11 @@ name: Publish AHMED GLASS catalog to Firebase
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/seed_ahmed_glass_firestore.mjs'
+      - 'data/seed-part-*.txt'
 
 permissions:
   contents: read
