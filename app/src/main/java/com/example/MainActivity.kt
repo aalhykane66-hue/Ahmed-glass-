@@ -50,6 +50,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.lifecycleScope
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
@@ -80,6 +81,7 @@ import com.example.ui.viewmodel.MainViewModel
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
+import kotlinx.coroutines.launch
 
 private object AppRoutes {
     const val SPLASH = "splash"
@@ -108,6 +110,11 @@ class MainActivity : ComponentActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        if (!BuildConfig.ADMIN_MODE) {
+            lifecycleScope.launch {
+                (application as AhmedGlassApplication).remoteDatabaseSyncManager.syncIfAvailable()
+            }
+        }
         enableEdgeToEdge()
         setContent {
             CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl) {
@@ -199,7 +206,7 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
     }
 
     val destinations = remember {
-        listOf(
+        val allDestinations = listOf(
             TopLevelDestination(
                 route = AppRoutes.SEARCH,
                 label = "البحث",
@@ -229,6 +236,7 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                 testTag = "nav_data"
             )
         )
+        if (BuildConfig.ADMIN_MODE) allDestinations else allDestinations.take(2)
     }
 
     val backStackEntry by navController.currentBackStackEntryAsState()

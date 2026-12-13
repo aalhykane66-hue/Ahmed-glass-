@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "app_name": "AHMED GLASS",
+  "update_policy": {
+    "database": "check_on_startup",
+    "appearance": "check_on_startup",
+    "require_valid_database": true,
+    "preserve_last_known_good_copy": true
+  },
+  "database": {
+    "format": "ahmed_glass_export",
+    "compression": "gzip",
+    "original_filename": "ahmed_glass_models_20261213_1839.json",
+    "url": "https://raw.githubusercontent.com/aalhykane66-hue/Ahmed-glass-/central-updates-foundation/database/ahmed_glass_models.json.gz",
+    "expected_minimum_models": 502,
+    "expected_minimum_groups": 45
+  },
+  "appearance": {
+    "theme": "light",
+    "colors": {
+      "background": "#F5F9FD",
+      "surface": "#FFFFFF",
+      "primary": "#3989CC",
+      "primary_container": "#DCEEFF",
+      "text_primary": "#183247",
+      "text_secondary": "#61798B",
+      "outline": "#B8D2E5"
+    }
+  },
+  "launcher_icon": {
+    "update_mode": "requires_apk_update",
+    "note": "Android launcher icon cannot be reliably replaced by remote JSON configuration in a standard APK."
+  }
+}
