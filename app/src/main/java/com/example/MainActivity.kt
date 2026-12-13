@@ -214,20 +214,22 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                 unselectedIcon = Icons.Outlined.Layers,
                 testTag = "nav_groups"
             ),
-            TopLevelDestination(
-                route = AppRoutes.MANAGE,
-                label = "الإدارة",
-                selectedIcon = Icons.Filled.Build,
-                unselectedIcon = Icons.Outlined.Build,
-                testTag = "nav_manage"
-            ),
-            TopLevelDestination(
-                route = AppRoutes.DATA,
-                label = "البيانات",
-                selectedIcon = Icons.Filled.Storage,
-                unselectedIcon = Icons.Outlined.Storage,
-                testTag = "nav_data"
-            )
+            if (com.example.BuildConfig.ADMIN_MODE) {
+                TopLevelDestination(
+                    route = AppRoutes.MANAGE,
+                    label = "الإدارة",
+                    selectedIcon = Icons.Filled.Build,
+                    unselectedIcon = Icons.Outlined.Build,
+                    testTag = "nav_manage"
+                ),
+                TopLevelDestination(
+                    route = AppRoutes.DATA,
+                    label = "البيانات",
+                    selectedIcon = Icons.Filled.Storage,
+                    unselectedIcon = Icons.Outlined.Storage,
+                    testTag = "nav_data"
+                )
+            }
         )
     }
 
