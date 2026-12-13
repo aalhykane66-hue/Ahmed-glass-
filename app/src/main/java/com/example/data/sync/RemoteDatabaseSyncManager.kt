@@ -11,6 +11,8 @@ import java.io.InputStreamReader
 import java.net.HttpURLConnection
 import java.net.URL
 import java.util.zip.GZIPInputStream
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
 
 /**
  * Downloads the owner-published snapshot and applies it only after full validation.
@@ -19,7 +21,8 @@ import java.util.zip.GZIPInputStream
 class RemoteDatabaseSyncManager(
     private val database: AppDatabase
 ) {
-    suspend fun syncIfAvailable(): Result<Int> = runCatching {
+    suspend fun syncIfAvailable(): Result<Int> = withContext(Dispatchers.IO) {
+        runCatching {
         val config = downloadJson(CONFIG_URL)
         require(config.optInt("schema_version", 0) == 1) { "Unsupported remote config version" }
 
@@ -41,9 +44,10 @@ class RemoteDatabaseSyncManager(
         database.glassCompatibilityDao().replaceAllDatabaseData(snapshot.first, snapshot.second)
         Log.i(TAG, "Central database updated: ${snapshot.second.size} models, ${snapshot.first.size} groups")
         snapshot.second.size
-    }.onFailure {
-        // A failed fetch/validation/write leaves the current local database untouched.
-        Log.w(TAG, "Central update skipped; retaining local database", it)
+        }.onFailure {
+            // A failed fetch/validation/write leaves the current local database untouched.
+            Log.w(TAG, "Central update skipped; retaining local database", it)
+        }
     }
 
     private fun parseAndValidate(
