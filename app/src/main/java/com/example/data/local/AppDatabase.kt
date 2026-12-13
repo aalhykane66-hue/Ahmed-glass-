@@ -6,9 +6,6 @@ import androidx.room.Room
 import androidx.room.RoomDatabase
 import androidx.room.migration.Migration
 import androidx.sqlite.db.SupportSQLiteDatabase
-import kotlinx.coroutines.CoroutineScope
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.launch
 
 @Database(
     entities = [CompatibilityGroupEntity::class, PhoneModelEntity::class],
@@ -53,12 +50,8 @@ abstract class AppDatabase : RoomDatabase() {
                 .addCallback(object : Callback() {
                     override fun onCreate(db: SupportSQLiteDatabase) {
                         super.onCreate(db)
-                        CoroutineScope(Dispatchers.IO).launch {
-                            val dao = dbInstance.glassCompatibilityDao()
-                            val now = System.currentTimeMillis()
-                            dao.insertGroupsReplace(DemoDataset.createDemoGroups(now))
-                            dao.insertPhonesReplace(DemoDataset.createDemoPhones(now))
-                        }
+                        // The first admin install and all customer installs are populated
+                        // from the shared database by SharedDatabaseSync.
                     }
                 })
                 .build()

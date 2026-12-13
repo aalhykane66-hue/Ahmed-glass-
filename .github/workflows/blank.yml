@@ -1,10 +1,17 @@
 name: AHMED GLASS Release Builder
 
 on:
+  push:
+    branches:
+      - main
+      - feature/shared-customer-database
+  pull_request:
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   release:
@@ -47,11 +54,29 @@ jobs:
             exit 1
           fi
           chmod +x gradlew
-          ./gradlew --no-daemon assembleRelease
+          ./gradlew --no-daemon -PversionCode=${GITHUB_RUN_NUMBER} assembleCustomerRelease assembleAdminRelease
 
-      - name: Upload APK
+      - name: Publish customer APK release
+        if: github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TAG="v1.0.${GITHUB_RUN_NUMBER}"
+          gh release create "$TAG" app/build/outputs/apk/customer/release/*.apk \
+            --title "AHMED GLASS $TAG" \
+            --notes "Customer APK. Database content refreshes from the shared repository."
+
+      - name: Upload customer APK from test branch
+        if: github.ref != 'refs/heads/main'
         uses: actions/upload-artifact@v4
         with:
-          name: AHMED-GLASS-APK
-          path: app/build/outputs/apk/release/*.apk
+          name: AHMED-GLASS-CUSTOMER-APK
+          path: app/build/outputs/apk/customer/release/*.apk
+          if-no-files-found: error
+
+      - name: Upload admin APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: AHMED-GLASS-ADMIN-APK
+          path: app/build/outputs/apk/admin/release/*.apk
           if-no-files-found: error
