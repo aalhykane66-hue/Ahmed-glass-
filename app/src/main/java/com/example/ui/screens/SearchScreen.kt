@@ -68,7 +68,8 @@ fun SearchScreen(
     onToggleVerification: (Long) -> Unit,
     onOpenGroup: (Long) -> Unit,
     onGoToDataTab: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    isAdmin: Boolean = true
 ) {
     BoxWithConstraints(modifier = modifier.fillMaxSize()) {
         val isTwoPane = maxWidth >= 780.dp
@@ -172,8 +173,10 @@ fun SearchScreen(
                                     color = GlassTextPrimary
                                 )
                             }
-                            TextButton(onClick = onGoToDataTab) {
-                                Text("إدارة", color = DemoPurple)
+                            if (isAdmin) {
+                                TextButton(onClick = onGoToDataTab) {
+                                    Text("إدارة", color = DemoPurple)
+                                }
                             }
                         }
                     }
@@ -190,13 +193,15 @@ fun SearchScreen(
                         style = MaterialTheme.typography.labelLarge,
                         color = GlassTextSecondary
                     )
-                    TextButton(
-                        onClick = onQuickAddPhone,
-                        modifier = Modifier.testTag("search_quick_add_button")
-                    ) {
-                        Icon(Icons.Default.Add, contentDescription = null, modifier = Modifier.size(16.dp))
-                        Spacer(Modifier.width(4.dp))
-                        Text("إضافة موديل")
+                    if (isAdmin) {
+                        TextButton(
+                            onClick = onQuickAddPhone,
+                            modifier = Modifier.testTag("search_quick_add_button")
+                        ) {
+                            Icon(Icons.Default.Add, contentDescription = null, modifier = Modifier.size(16.dp))
+                            Spacer(Modifier.width(4.dp))
+                            Text("إضافة موديل")
+                        }
                     }
                 }
 
@@ -210,10 +215,12 @@ fun SearchScreen(
                             "قاعدة البيانات فارغة حالياً. أضف موديلات المحل يدوياً أو استورد ملف CSV / JSON."
                         },
                         action = {
-                            Button(onClick = onQuickAddPhone) {
-                                Icon(Icons.Default.Add, contentDescription = null)
-                                Spacer(Modifier.width(6.dp))
-                                Text("إضافة هذا الموديل الآن")
+                            if (isAdmin) {
+                                Button(onClick = onQuickAddPhone) {
+                                    Icon(Icons.Default.Add, contentDescription = null)
+                                    Spacer(Modifier.width(6.dp))
+                                    Text("إضافة هذا الموديل الآن")
+                                }
                             }
                         }
                     )
