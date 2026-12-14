@@ -21,14 +21,21 @@ jobs:
           java-version: '17'
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
-      - name: Build debug APK
+      - name: Build customer and admin debug APKs
         run: |
           chmod +x gradlew
-          ./gradlew --no-daemon assembleDebug
-      - name: Upload debug APK
+          ./gradlew --no-daemon assembleCustomerDebug assembleAdminDebug
+      - name: Upload customer debug APK
         uses: actions/upload-artifact@v4
         with:
-          name: AHMED-GLASS-Firebase-Debug
-          path: app/build/outputs/apk/debug/*.apk
+          name: AHMED-GLASS-Customer-Debug
+          path: app/build/outputs/apk/customer/debug/*.apk
+          if-no-files-found: error
+          retention-days: 14
+      - name: Upload admin debug APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: AHMED-GLASS-Admin-Debug
+          path: app/build/outputs/apk/admin/debug/*.apk
           if-no-files-found: error
           retention-days: 14
