@@ -394,6 +394,7 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                                 navController.navigate(AppRoutes.GROUP_DETAIL)
                             },
                             onGoToDataTab = { if (BuildConfig.IS_ADMIN) navigateTopLevel(AppRoutes.DATA) }
+                            ,isAdmin = BuildConfig.IS_ADMIN
                         )
                     }
 
