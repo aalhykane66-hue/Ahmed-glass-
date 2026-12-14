@@ -43,7 +43,8 @@ jobs:
           echo "GOOGLE_APPLICATION_CREDENTIALS=$RUNNER_TEMP/firebase-service-account.json" >> "$GITHUB_ENV"
 
       - name: Deploy Firestore customer read rules
-        run: npx firebase deploy --only firestore:rules --project ahmed-glass-4b3d2 --non-interactive
+        run: test -f firebase.json && test -f firestore.rules
+          npx firebase deploy --config ./firebase.json --only firestore:rules --project ahmed-glass-4b3d2 --non-interactive
 
       - name: Validate and publish catalog
         run: node tools/seed_ahmed_glass_firestore.mjs
