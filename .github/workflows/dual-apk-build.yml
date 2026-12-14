@@ -50,3 +50,5 @@ jobs:
           name: AHMED-GLASS-ADMIN-DEBUG
           path: app/build/outputs/apk/admin/debug/*.apk
           if-no-files-found: error
+
+# Rebuild both APK editions whenever this verified workflow is updated.
