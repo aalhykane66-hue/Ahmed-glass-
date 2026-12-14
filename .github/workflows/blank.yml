@@ -1,20 +1,24 @@
-name: AHMED GLASS Release Builder
+name: AHMED GLASS Customer Release APK
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'app/**'
+      - '.github/workflows/blank.yml'
 
 permissions:
   contents: read
 
 jobs:
-  release:
+  customer-release:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout project
         uses: actions/checkout@v4
 
-      - name: Install Java
+      - name: Install Java 17
         uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -35,9 +39,9 @@ jobs:
           echo "$SIGNING_KEY" | base64 --decode > app/AHMED_GLASS_release.p12
           test -s app/AHMED_GLASS_release.p12
 
-      - name: Build signed APK
+      - name: Build signed customer APK
         env:
-          KEYSTORE_PATH: AHMED_GLASS_release.p12
+          KEYSTORE_PATH: app/AHMED_GLASS_release.p12
           STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
@@ -47,11 +51,12 @@ jobs:
             exit 1
           fi
           chmod +x gradlew
-          ./gradlew --no-daemon assembleRelease
+          ./gradlew --no-daemon :app:assembleCustomerRelease
 
-      - name: Upload APK
+      - name: Upload signed customer APK
         uses: actions/upload-artifact@v4
         with:
-          name: AHMED-GLASS-APK
-          path: app/build/outputs/apk/release/*.apk
+          name: AHMED-GLASS-CUSTOMER-RELEASE
+          path: app/build/outputs/apk/customer/release/*.apk
           if-no-files-found: error
+          retention-days: 90
