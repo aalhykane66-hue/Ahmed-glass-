@@ -67,7 +67,7 @@ jobs:
         run: |
           set -e
           APK="app/build/outputs/apk/customer/release/app-customer-release.apk"
-          gh release view customer-v2 >/dev/null 2>&1 || gh release create customer-v2 "$APK" --title "AHMED GLASS Customer 1.1" --notes "Customer APK version 1.1. Update prompt and customer icon."
+          gh release view customer-v2 >/dev/null 2>&1 || gh release create customer-v2 "$APK" --title "AHMED GLASS Customer 1.2" --notes "Customer APK version 1.2. Improved update notification text."
           gh release upload customer-v2 "$APK" --clobber
 
       - name: Publish update metadata to Firebase Firestore
@@ -93,10 +93,10 @@ jobs:
           (async () => {
             const apkUrl = 'https://github.com/aalhykane66-hue/Ahmed-glass-/releases/download/customer-v2/app-customer-release.apk';
             await db.collection('app_updates').doc('customer').set({
-              version_code: 2,
-              version_name: '1.1',
+              version_code: 3,
+              version_name: '1.2',
               apk_url: apkUrl,
-              release_notes: 'تحسينات التطبيق وإضافة نظام إشعار التحديث عند فتح التطبيق.',
+              release_notes: 'تحسينات التطبيق وتحسين إشعار التحديث عند فتح التطبيق.',
               updated_at: FieldValue.serverTimestamp()
             }, { merge: true });
             console.log('Published customer update metadata to Firestore.');
