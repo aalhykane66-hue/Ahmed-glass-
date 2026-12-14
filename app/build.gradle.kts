@@ -12,8 +12,22 @@ android {
     namespace = "com.example"
     compileSdk { version = release(36) { minorApiLevel = 1 } }
 
+    flavorDimensions += "edition"
+
+    productFlavors {
+        create("customer") {
+            dimension = "edition"
+            applicationId = "com.ahmedglass.customer"
+            buildConfigField("boolean", "IS_ADMIN", "false")
+        }
+        create("admin") {
+            dimension = "edition"
+            applicationId = "com.aistudio.ahmedglass.qwkxmr"
+            buildConfigField("boolean", "IS_ADMIN", "true")
+        }
+    }
+
     defaultConfig {
-        applicationId = "com.aistudio.ahmedglass.qwkxmr"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
