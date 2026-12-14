@@ -1,15 +1,21 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    // Customer apps can read the published catalog.
-    // Client-side writes are disabled until admin authentication is configured.
+    // Public catalog reads are allowed for customer apps.
+    // Only the authenticated AHMED GLASS admin UID may publish changes.
+    function isAhmedGlassAdmin() {
+      return request.auth != null
+        && request.auth.uid == "2cNiYYCLXjarU3ugEP9XEkyBKFy2";
+    }
+
     match /compatibility_groups/{document} {
       allow read: if true;
-      allow write: if false;
+      allow create, update, delete: if isAhmedGlassAdmin();
     }
+
     match /phone_models/{document} {
       allow read: if true;
-      allow write: if false;
+      allow create, update, delete: if isAhmedGlassAdmin();
     }
   }
 }
