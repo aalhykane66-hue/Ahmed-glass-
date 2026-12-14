@@ -6,6 +6,8 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.viewModelScope
 import com.example.data.local.CompatibilityGroupEntity
+import com.example.data.cloud.FirestoreCatalogPublisher
+import com.google.firebase.auth.FirebaseAuth
 import com.example.data.local.DatabaseStats
 import com.example.data.local.DuplicateStrategy
 import com.example.data.local.GroupWithCounts
@@ -34,9 +36,12 @@ import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.launch
 
 @OptIn(FlowPreview::class, ExperimentalCoroutinesApi::class)
+private const val AHMED_GLASS_ADMIN_UID = "2cNiYYCLXjarU3ugEP9XEkyBKFy2"
+
 class MainViewModel(
     private val repository: GlassRepository,
-    private val dataTransferManager: DataTransferManager
+    private val dataTransferManager: DataTransferManager,
+    private val catalogPublisher: FirestoreCatalogPublisher? = null
 ) : ViewModel() {
 
     private val _searchQuery = MutableStateFlow("")
@@ -207,8 +212,8 @@ class MainViewModel(
             )
             result.fold(
                 onSuccess = { savedId ->
-                    emitMessage(if (existingId == null) "تمت إضافة الموديل بنجاح" else "تم تحديث بيانات الموديل")
                     onSuccess(savedId)
+                    publishCatalogIfAdmin()
                 },
                 onFailure = { error ->
                     emitMessage(error.message ?: "تعذر حفظ الموديل")
@@ -220,7 +225,10 @@ class MainViewModel(
     fun togglePhoneVerification(phoneId: Long) {
         viewModelScope.launch {
             repository.togglePhoneVerification(phoneId).fold(
-                onSuccess = { emitMessage("تم تحديث حالة التوافق") },
+                onSuccess = {
+                    emitMessage("تم تحديث حالة التوافق")
+                    publishCatalogIfAdmin()
+                },
                 onFailure = { emitMessage(it.message ?: "تعذر التحديث") }
             )
         }
@@ -233,6 +241,7 @@ class MainViewModel(
                     if (_selectedPhoneId.value == phoneId) _selectedPhoneId.value = null
                     emitMessage("تم حذف الموديل")
                     onDeleted()
+                    publishCatalogIfAdmin()
                 },
                 onFailure = { emitMessage(it.message ?: "تعذر حذف الموديل") }
             )
@@ -262,6 +271,7 @@ class MainViewModel(
                 onSuccess = { id ->
                     emitMessage(if (existingId == null) "تم إنشاء مجموعة التوافق" else "تم تحديث مجموعة التوافق")
                     onSuccess(id)
+                    publishCatalogIfAdmin()
                 },
                 onFailure = { emitMessage(it.message ?: "تعذر حفظ المجموعة") }
             )
@@ -275,6 +285,7 @@ class MainViewModel(
                     if (_selectedGroupId.value == groupId) _selectedGroupId.value = null
                     emitMessage("تم حذف المجموعة وفك ارتباط موديلاتها بأمان")
                     onDeleted()
+                    publishCatalogIfAdmin()
                 },
                 onFailure = { emitMessage(it.message ?: "تعذر حذف المجموعة") }
             )
@@ -341,6 +352,7 @@ class MainViewModel(
                         emitMessage(
                             "تم الاستيراد: ${res.insertedModels} جديد، ${res.updatedModels} محدّث، ${res.skippedDuplicates} مكرر متخطى، ${res.createdGroups} مجموعة جديدة."
                         )
+                        publishCatalogIfAdmin()
                     },
                     onFailure = { emitMessage(it.message ?: "فشل حفظ البيانات المستوردة") }
                 )
@@ -451,6 +463,7 @@ class MainViewModel(
                         _selectedPhoneId.value = null
                         _selectedGroupId.value = null
                         emitMessage("تمت استعادة قاعدة البيانات بنجاح (${preview.modelCount} موديل)")
+                        publishCatalogIfAdmin()
                     },
                     onFailure = { emitMessage(it.message ?: "فشل استعادة النسخة الاحتياطية") }
                 )
@@ -460,17 +473,34 @@ class MainViewModel(
         }
     }
 
+    private suspend fun publishCatalogIfAdmin() {
+        if (FirebaseAuth.getInstance().currentUser?.uid != AHMED_GLASS_ADMIN_UID) {
+            emitMessage("تم الحفظ محلياً، لكن يلزم تسجيل دخول المدير لنشر التحديث.")
+            return
+        }
+        val publisher = catalogPublisher
+        if (publisher == null) {
+            emitMessage("تعذر النشر: خدمة Firebase غير مهيأة.")
+            return
+        }
+        publisher.publishCatalog().fold(
+            onSuccess = { count -> emitMessage("تم نشر التحديث إلى Firebase بنجاح (${count} موديل).") },
+            onFailure = { error -> emitMessage("تم الحفظ محلياً لكن فشل النشر: ${error.message ?: "تحقق من الاتصال والصلاحيات"}.") }
+        )
+    }
+
     private suspend fun emitMessage(message: String) {
         _messages.emit(message)
     }
 
     class Factory(
         private val repository: GlassRepository,
-        private val dataTransferManager: DataTransferManager
+        private val dataTransferManager: DataTransferManager,
+        private val catalogPublisher: FirestoreCatalogPublisher? = null
     ) : ViewModelProvider.Factory {
         @Suppress("UNCHECKED_CAST")
         override fun <T : ViewModel> create(modelClass: Class<T>): T {
-            return MainViewModel(repository, dataTransferManager) as T
+            return MainViewModel(repository, dataTransferManager, catalogPublisher) as T
         }
     }
 }
