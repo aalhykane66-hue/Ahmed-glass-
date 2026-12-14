@@ -8,6 +8,8 @@ on:
       - 'tools/seed_ahmed_glass_firestore.mjs'
       - '.github/workflows/publish-firebase-catalog.yml'
       - 'data/seed-part-*.txt'
+      - 'firestore.rules'
+      - 'firebase.json'
 
 permissions:
   contents: read
@@ -25,7 +27,7 @@ jobs:
           node-version: '24'
 
       - name: Install Firebase Admin SDK
-        run: npm install --no-save firebase-admin
+        run: npm install --no-save firebase-admin firebase-tools
 
       - name: Prepare Firebase credentials
         env:
@@ -39,6 +41,9 @@ jobs:
           printf '%s' "$FIREBASE_SERVICE_ACCOUNT" > "$RUNNER_TEMP/firebase-service-account.json"
           node --input-type=commonjs -e "const fs=require('node:fs'); let x; try { x=JSON.parse(fs.readFileSync(process.env.RUNNER_TEMP + '/firebase-service-account.json','utf8')); } catch(e) { console.error('FIREBASE_SERVICE_ACCOUNT is not valid JSON. Replace it with the complete contents of the Firebase Admin SDK JSON key file.'); process.exit(1); } if(x.project_id !== 'ahmed-glass-4b3d2') { console.error('Service account project_id must be ahmed-glass-4b3d2.'); process.exit(2); } if(!x.client_email || !x.private_key) { console.error('Service account JSON is missing client_email or private_key.'); process.exit(3); }"
           echo "GOOGLE_APPLICATION_CREDENTIALS=$RUNNER_TEMP/firebase-service-account.json" >> "$GITHUB_ENV"
+
+      - name: Deploy Firestore customer read rules
+        run: npx firebase deploy --only firestore:rules --project ahmed-glass-4b3d2 --non-interactive
 
       - name: Validate and publish catalog
         run: node tools/seed_ahmed_glass_firestore.mjs
