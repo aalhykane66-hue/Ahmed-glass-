@@ -17,5 +17,11 @@ service cloud.firestore {
       allow read: if true;
       allow create, update, delete: if isAhmedGlassAdmin();
     }
+
+    // Customer app update metadata is public-read; only the admin can publish it.
+    match /app_updates/{document} {
+      allow read: if document == "customer";
+      allow create, update, delete: if isAhmedGlassAdmin();
+    }
   }
 }

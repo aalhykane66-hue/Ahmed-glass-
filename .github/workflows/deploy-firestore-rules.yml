@@ -4,11 +4,12 @@ on:
   workflow_dispatch:
   push:
     branches:
-      - secure-admin-uid
+      - main
     paths:
       - 'firestore.rules'
       - 'firebase.json'
       - '.github/workflows/deploy-firestore-rules.yml'
+      - '.github/workflows/blank.yml'
 
 permissions:
   contents: read
