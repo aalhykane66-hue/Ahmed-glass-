@@ -9,7 +9,7 @@ on:
       - '.github/workflows/blank.yml'
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   customer-release:
@@ -61,7 +61,16 @@ jobs:
           if-no-files-found: error
           retention-days: 90
 
-      - name: Publish APK to Firebase Storage and update Firestore
+      - name: Publish permanent APK release on GitHub
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          APK="app/build/outputs/apk/customer/release/app-customer-release.apk"
+          gh release view customer-v2 >/dev/null 2>&1 || gh release create customer-v2 "$APK" --title "AHMED GLASS Customer 1.1" --notes "Customer APK version 1.1. Update prompt and customer icon."
+          gh release upload customer-v2 "$APK" --clobber
+
+      - name: Publish update metadata to Firebase Firestore
         env:
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
         run: |
@@ -75,31 +84,12 @@ jobs:
           npm install --no-save firebase-admin
           node <<'NODE'
           const admin = require('firebase-admin');
-          const crypto = require('node:crypto');
           const fs = require('node:fs');
-          const path = 'app/build/outputs/apk/customer/release/app-customer-release.apk';
           const service = JSON.parse(fs.readFileSync(process.env.GOOGLE_APPLICATION_CREDENTIALS, 'utf8'));
           if (service.project_id !== 'ahmed-glass-4b3d2') throw new Error('Wrong Firebase project in service account');
-          if (!fs.existsSync(path)) throw new Error('Customer APK not found');
-          admin.initializeApp({
-            credential: admin.credential.applicationDefault(),
-            storageBucket: 'ahmed-glass-4b3d2.firebasestorage.app'
-          });
+          admin.initializeApp({ credential: admin.credential.applicationDefault() });
           (async () => {
-            const bucket = admin.storage().bucket();
-            const objectName = 'app-updates/customer/AHMED_GLASS_CUSTOMER.apk';
-            const token = crypto.randomUUID();
-            await bucket.upload(path, {
-              destination: objectName,
-              resumable: false,
-              metadata: {
-                contentType: 'application/vnd.android.package-archive',
-                cacheControl: 'no-cache, max-age=0',
-                metadata: { firebaseStorageDownloadTokens: token }
-              }
-            });
-            const apkUrl = 'https://firebasestorage.googleapis.com/v0/b/' +
-              bucket.name + '/o/' + encodeURIComponent(objectName) + '?alt=media&token=' + token;
+            const apkUrl = 'https://github.com/aalhykane66-hue/Ahmed-glass-/releases/download/customer-v2/app-customer-release.apk';
             await admin.firestore().collection('app_updates').doc('customer').set({
               version_code: 2,
               version_name: '1.1',
@@ -107,6 +97,6 @@ jobs:
               release_notes: 'تحسينات التطبيق وإضافة نظام إشعار التحديث عند فتح التطبيق.',
               updated_at: admin.firestore.FieldValue.serverTimestamp()
             }, { merge: true });
-            console.log('Published customer APK and Firestore update metadata.');
+            console.log('Published customer update metadata to Firestore.');
           })().catch(error => { console.error(error); process.exit(1); });
           NODE
