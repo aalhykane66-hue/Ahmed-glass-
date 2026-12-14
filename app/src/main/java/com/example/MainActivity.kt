@@ -108,7 +108,7 @@ class MainActivity : ComponentActivity() {
 
     private val viewModel: MainViewModel by viewModels {
         val app = application as AhmedGlassApplication
-        MainViewModel.Factory(app.repository, app.dataTransferManager)
+        MainViewModel.Factory(app.repository, app.dataTransferManager, app.catalogPublisher)
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
