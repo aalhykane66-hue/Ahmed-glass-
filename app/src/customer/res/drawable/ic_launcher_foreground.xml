@@ -1,4 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
-<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <item android:drawable="@drawable/customer_launcher" android:gravity="center" android:width="108dp" android:height="108dp" />
-</layer-list>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#123B63"
+        android:pathData="M34,15 L74,15 Q81,15 81,22 L81,86 Q81,93 74,93 L34,93 Q27,93 27,86 L27,22 Q27,15 34,15 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M35,25 L73,25 L73,78 L35,78 Z" />
+    <path
+        android:fillColor="#DDF4FF"
+        android:pathData="M39,70 L55,46 L64,58 L73,47 L73,78 L35,78 L35,76 Z" />
+    <path
+        android:fillColor="#53BCEB"
+        android:pathData="M39,70 L55,46 L60,53 L45,75 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M47,85 L61,85 L61,87 L47,87 Z" />
+</vector>
