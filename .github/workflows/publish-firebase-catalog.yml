@@ -42,3 +42,5 @@ jobs:
 
       - name: Validate and publish catalog
         run: node tools/seed_ahmed_glass_firestore.mjs
+
+# Keep this workflow in the merge diff so the main-branch catalog publish runs after integration.

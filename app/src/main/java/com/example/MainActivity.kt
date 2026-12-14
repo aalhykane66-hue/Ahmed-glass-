@@ -50,11 +50,13 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.lifecycleScope
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import com.example.data.local.CompatibilityGroupEntity
+import com.example.data.cloud.FirestoreCatalogSync
 import com.example.data.local.PhoneModelEntity
 import com.example.data.transfer.ImportFormat
 import com.example.ui.components.BackupPreviewDialog
@@ -63,6 +65,7 @@ import com.example.ui.components.GroupEditorDialog
 import com.example.ui.components.ImportPreviewDialog
 import com.example.ui.components.PhoneEditorDialog
 import com.example.ui.screens.CompatibilityDetailPane
+import com.example.ui.screens.AdminLoginScreen
 import com.example.ui.screens.DataManagementScreen
 import com.example.ui.screens.GroupPhonesDetailPane
 import com.example.ui.screens.ManagementScreen
@@ -80,9 +83,15 @@ import com.example.ui.viewmodel.MainViewModel
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import com.google.firebase.auth.FirebaseAuth
+
+private const val AHMED_GLASS_ADMIN_UID = "2cNiYYCLXjarU3ugEP9XEkyBKFy2"
 
 private object AppRoutes {
     const val SPLASH = "splash"
+    const val ADMIN_LOGIN = "admin_login"
     const val SEARCH = "search"
     const val PHONE_DETAIL = "phone_detail"
     const val REVERSE_SEARCH = "reverse_search"
@@ -103,7 +112,7 @@ class MainActivity : ComponentActivity() {
 
     private val viewModel: MainViewModel by viewModels {
         val app = application as AhmedGlassApplication
-        MainViewModel.Factory(app.repository, app.dataTransferManager)
+        MainViewModel.Factory(app.repository, app.dataTransferManager, app.catalogPublisher)
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -115,6 +124,14 @@ class MainActivity : ComponentActivity() {
                     AhmedGlassApp(viewModel = viewModel)
                 }
             }
+        }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        val app = application as AhmedGlassApplication
+        lifecycleScope.launch(Dispatchers.IO) {
+            FirestoreCatalogSync(app.database).downloadPublishedCatalog()
         }
     }
 }
@@ -228,7 +245,7 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                 unselectedIcon = Icons.Outlined.Storage,
                 testTag = "nav_data"
             )
-        )
+        ).filter { BuildConfig.IS_ADMIN || (it.route != AppRoutes.MANAGE && it.route != AppRoutes.DATA) }
     }
 
     val backStackEntry by navController.currentBackStackEntryAsState()
@@ -244,12 +261,14 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
     }
 
     fun openPhoneEditor(phone: PhoneModelEntity?, defaultGroupId: Long? = phone?.groupId) {
+        if (!BuildConfig.IS_ADMIN) return
         editingPhone = phone
         preselectedGroupIdForNewPhone = defaultGroupId
         showPhoneEditor = true
     }
 
     fun openGroupEditor(group: CompatibilityGroupEntity?) {
+        if (!BuildConfig.IS_ADMIN) return
         editingGroup = group
         showGroupEditor = true
     }
@@ -342,8 +361,22 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                     composable(AppRoutes.SPLASH) {
                         SplashScreen(
                             onFinished = {
-                                navController.navigate(AppRoutes.SEARCH) {
+                                val destination = if (
+                                    BuildConfig.IS_ADMIN &&
+                                    FirebaseAuth.getInstance().currentUser?.uid != AHMED_GLASS_ADMIN_UID
+                                ) AppRoutes.ADMIN_LOGIN else AppRoutes.SEARCH
+                                navController.navigate(destination) {
                                     popUpTo(AppRoutes.SPLASH) { inclusive = true }
+                                }
+                            }
+                        )
+                    }
+
+                    composable(AppRoutes.ADMIN_LOGIN) {
+                        AdminLoginScreen(
+                            onAuthenticated = {
+                                navController.navigate(AppRoutes.SEARCH) {
+                                    popUpTo(AppRoutes.ADMIN_LOGIN) { inclusive = true }
                                 }
                             }
                         )
@@ -367,12 +400,13 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                             },
                             onQuickAddPhone = { openPhoneEditor(null, null) },
                             onEditPhone = { phone -> openPhoneEditor(phone) },
-                            onToggleVerification = viewModel::togglePhoneVerification,
+                            onToggleVerification = { id -> if (BuildConfig.IS_ADMIN) viewModel.togglePhoneVerification(id) },
                             onOpenGroup = { groupId ->
                                 viewModel.selectGroup(groupId)
                                 navController.navigate(AppRoutes.GROUP_DETAIL)
                             },
-                            onGoToDataTab = { navigateTopLevel(AppRoutes.DATA) }
+                            onGoToDataTab = { if (BuildConfig.IS_ADMIN) navigateTopLevel(AppRoutes.DATA) },
+                            isAdmin = BuildConfig.IS_ADMIN
                         )
                     }
 
@@ -405,9 +439,9 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                                     navController.navigate(AppRoutes.GROUP_DETAIL)
                                 }
                             },
-                            onCreateGroup = { openGroupEditor(null) },
+                            onCreateGroup = { if (BuildConfig.IS_ADMIN) openGroupEditor(null) },
                             onEditGroup = { group -> openGroupEditor(group) },
-                            onAddPhoneToGroup = { groupId -> openPhoneEditor(null, groupId) },
+                            onAddPhoneToGroup = { groupId -> if (BuildConfig.IS_ADMIN) openPhoneEditor(null, groupId) },
                             onSelectPhone = { phoneId ->
                                 viewModel.selectPhone(phoneId)
                                 navController.navigate(AppRoutes.PHONE_DETAIL)

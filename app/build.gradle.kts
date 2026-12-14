@@ -12,8 +12,24 @@ android {
     namespace = "com.example"
     compileSdk { version = release(36) { minorApiLevel = 1 } }
 
+    flavorDimensions += "edition"
+
+    productFlavors {
+        create("customer") {
+            dimension = "edition"
+            applicationId = "com.ahmedglass.customer"
+            buildConfigField("boolean", "IS_ADMIN", "false")
+            resValue("string", "app_name", "AHMED GLASS")
+        }
+        create("admin") {
+            dimension = "edition"
+            applicationId = "com.aistudio.ahmedglass.qwkxmr"
+            buildConfigField("boolean", "IS_ADMIN", "true")
+            resValue("string", "app_name", "AHMED GLASS ADMIN")
+        }
+    }
+
     defaultConfig {
-        applicationId = "com.aistudio.ahmedglass.qwkxmr"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
@@ -58,6 +74,7 @@ android {
     buildFeatures {
         compose = true
         buildConfig = true
+        resValues = true
     }
 
     testOptions {
@@ -100,6 +117,7 @@ dependencies {
     implementation(libs.androidx.room.runtime)
     implementation(platform(libs.firebase.bom))
     implementation(libs.firebase.firestore)
+    implementation(libs.firebase.auth)
     implementation(libs.kotlinx.coroutines.android)
     implementation(libs.kotlinx.coroutines.core)
 
