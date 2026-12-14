@@ -7,6 +7,25 @@
   "client": [
     {
       "client_info": {
+        "mobilesdk_app_id": "1:21124918766:android:29a985597d0382547ff2ff",
+        "android_client_info": {
+          "package_name": "com.ahmedglass.customer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBFK1oVcZO39Uv10AbEsy0tLwZR3x-hMUw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
         "mobilesdk_app_id": "1:21124918766:android:c54e24115515d4767ff2ff",
         "android_client_info": {
           "package_name": "com.aistudio.ahmedglass.qwkxmr"
