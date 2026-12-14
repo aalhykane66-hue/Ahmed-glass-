@@ -1,6 +1,9 @@
 package com.example
 
 import android.os.Bundle
+import android.app.AlertDialog
+import android.content.Intent
+import android.net.Uri
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.compose.setContent
@@ -86,6 +89,7 @@ import java.util.Locale
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import com.google.firebase.auth.FirebaseAuth
+import com.google.firebase.firestore.FirebaseFirestore
 
 private const val AHMED_GLASS_ADMIN_UID = "2cNiYYCLXjarU3ugEP9XEkyBKFy2"
 
@@ -110,6 +114,8 @@ private data class TopLevelDestination(
 
 class MainActivity : ComponentActivity() {
 
+    private var promptedUpdateCode: Long = 0L
+
     private val viewModel: MainViewModel by viewModels {
         val app = application as AhmedGlassApplication
         MainViewModel.Factory(app.repository, app.dataTransferManager, app.catalogPublisher)
@@ -132,6 +138,46 @@ class MainActivity : ComponentActivity() {
         val app = application as AhmedGlassApplication
         lifecycleScope.launch(Dispatchers.IO) {
             FirestoreCatalogSync(app.database).downloadPublishedCatalog()
+        }
+
+        // Automatic update notice for the customer edition only.
+        if (!BuildConfig.IS_ADMIN) {
+            FirebaseFirestore.getInstance()
+                .collection("app_updates")
+                .document("customer")
+                .get()
+                .addOnSuccessListener { document ->
+                    val latestCode = document.getLong("version_code") ?: return@addOnSuccessListener
+                    val apkUrl = document.getString("apk_url") ?: return@addOnSuccessListener
+                    val latestName = document.getString("version_name") ?: "إصدار جديد"
+                    val notes = document.getString("release_notes") ?: "يتوفر تحديث جديد للتطبيق."
+                    val installedCode = try {
+                        @Suppress("DEPRECATION")
+                        packageManager.getPackageInfo(packageName, 0).versionCode.toLong()
+                    } catch (_: Exception) {
+                        return@addOnSuccessListener
+                    }
+
+                    if (latestCode > installedCode && latestCode > promptedUpdateCode && !isFinishing) {
+                        promptedUpdateCode = latestCode
+                        AlertDialog.Builder(this)
+                            .setTitle("يتوفر تحديث جديد لـ AHMED GLASS")
+                            .setMessage("$latestName\\n\\n$notes")
+                            .setCancelable(true)
+                            .setNegativeButton("لاحقاً", null)
+                            .setPositiveButton("تحديث الآن") { _, _ ->
+                                try {
+                                    startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(apkUrl)))
+                                } catch (_: Exception) {
+                                    AlertDialog.Builder(this)
+                                        .setMessage("تعذر فتح رابط التحديث.")
+                                        .setPositiveButton("حسناً", null)
+                                        .show()
+                                }
+                            }
+                            .show()
+                    }
+                }
         }
     }
 }
