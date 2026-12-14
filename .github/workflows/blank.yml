@@ -41,7 +41,7 @@ jobs:
 
       - name: Build signed customer APK
         env:
-          KEYSTORE_PATH: app/AHMED_GLASS_release.p12
+          KEYSTORE_PATH: AHMED_GLASS_release.p12
           STORE_PASSWORD: ${{ secrets.STORE_PASSWORD }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
