@@ -162,7 +162,7 @@ class MainActivity : ComponentActivity() {
                         promptedUpdateCode = latestCode
                         AlertDialog.Builder(this)
                             .setTitle("يتوفر تحديث جديد لـ AHMED GLASS")
-                            .setMessage("$latestName\\n\\n$notes")
+                            .setMessage("$latestName\n\n$notes")
                             .setCancelable(true)
                             .setNegativeButton("لاحقاً", null)
                             .setPositiveButton("تحديث الآن") { _, _ ->
