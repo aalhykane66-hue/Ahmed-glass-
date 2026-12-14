@@ -50,11 +50,13 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.LayoutDirection
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import androidx.lifecycle.lifecycleScope
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.currentBackStackEntryAsState
 import androidx.navigation.compose.rememberNavController
 import com.example.data.local.CompatibilityGroupEntity
+import com.example.data.cloud.FirestoreCatalogSync
 import com.example.data.local.PhoneModelEntity
 import com.example.data.transfer.ImportFormat
 import com.example.ui.components.BackupPreviewDialog
@@ -81,6 +83,8 @@ import com.example.ui.viewmodel.MainViewModel
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
 import com.google.firebase.auth.FirebaseAuth
 
 private const val AHMED_GLASS_ADMIN_UID = "2cNiYYCLXjarU3ugEP9XEkyBKFy2"
@@ -120,6 +124,14 @@ class MainActivity : ComponentActivity() {
                     AhmedGlassApp(viewModel = viewModel)
                 }
             }
+        }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        val app = application as AhmedGlassApplication
+        lifecycleScope.launch(Dispatchers.IO) {
+            FirestoreCatalogSync(app.database).downloadPublishedCatalog()
         }
     }
 }
