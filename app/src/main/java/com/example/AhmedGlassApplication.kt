@@ -6,6 +6,7 @@ import com.example.data.local.AppDatabase
 import com.example.data.repository.GlassRepository
 import com.example.data.transfer.DataTransferManager
 import com.example.data.cloud.FirestoreCatalogSync
+import com.example.data.cloud.FirestoreCatalogPublisher
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
@@ -25,6 +26,10 @@ class AhmedGlassApplication : Application() {
 
     val dataTransferManager: DataTransferManager by lazy {
         DataTransferManager(database)
+    }
+
+    val catalogPublisher: FirestoreCatalogPublisher by lazy {
+        FirestoreCatalogPublisher(database)
     }
 
     override fun onCreate() {
