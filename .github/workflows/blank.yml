@@ -83,20 +83,22 @@ jobs:
           export GOOGLE_APPLICATION_CREDENTIALS="$RUNNER_TEMP/firebase-service-account.json"
           npm install --no-save firebase-admin
           node <<'NODE'
-          const admin = require('firebase-admin');
           const fs = require('node:fs');
+          const { initializeApp, cert } = require('firebase-admin/app');
+          const { getFirestore, FieldValue } = require('firebase-admin/firestore');
           const service = JSON.parse(fs.readFileSync(process.env.GOOGLE_APPLICATION_CREDENTIALS, 'utf8'));
           if (service.project_id !== 'ahmed-glass-4b3d2') throw new Error('Wrong Firebase project in service account');
-          admin.initializeApp({ credential: admin.credential.applicationDefault() });
+          const app = initializeApp({ credential: cert(service), projectId: service.project_id });
+          const db = getFirestore(app);
           (async () => {
             const apkUrl = 'https://github.com/aalhykane66-hue/Ahmed-glass-/releases/download/customer-v2/app-customer-release.apk';
-            await admin.firestore().collection('app_updates').doc('customer').set({
+            await db.collection('app_updates').doc('customer').set({
               version_code: 2,
               version_name: '1.1',
               apk_url: apkUrl,
               release_notes: 'تحسينات التطبيق وإضافة نظام إشعار التحديث عند فتح التطبيق.',
-              updated_at: admin.firestore.FieldValue.serverTimestamp()
+              updated_at: FieldValue.serverTimestamp()
             }, { merge: true });
             console.log('Published customer update metadata to Firestore.');
-          })().catch(error => { console.error(error); process.exit(1); });
+          })().catch(error => { console.error(error); process.exit(1); }).finally(() => app.delete());
           NODE
