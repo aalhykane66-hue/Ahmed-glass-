@@ -30,11 +30,20 @@ class AhmedGlassApplication : Application() {
     override fun onCreate() {
         super.onCreate()
         applicationScope.launch {
-            runCatching {
-                FirestoreCatalogSync(database).downloadPublishedCatalog()
-            }.onFailure {
-                Log.w("AHMED_GLASS_SYNC", "Cloud catalog sync skipped; local data remains available.", it)
-            }
+            FirestoreCatalogSync(database).downloadPublishedCatalog()
+                .onSuccess { downloadedModels ->
+                    Log.i(
+                        "AHMED_GLASS_SYNC",
+                        "Cloud catalog sync completed. Downloaded $downloadedModels phone models."
+                    )
+                }
+                .onFailure { error ->
+                    Log.w(
+                        "AHMED_GLASS_SYNC",
+                        "Cloud catalog sync failed; existing local data was preserved.",
+                        error
+                    )
+                }
         }
     }
 }
