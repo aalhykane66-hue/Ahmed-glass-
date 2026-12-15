@@ -48,7 +48,6 @@ android {
             keyPassword = System.getenv("KEY_PASSWORD")
             storeType = "PKCS12"
         }
-
     }
 
     buildTypes {
@@ -61,7 +60,6 @@ android {
             )
             signingConfig = signingConfigs.getByName("release")
         }
-
         debug {
         }
     }
@@ -87,53 +85,54 @@ android {
         includeInApk = false
         includeInBundle = true
     }
-    
-    secrets {
-        propertiesFileName = ".env"
-        defaultPropertiesFileName = ".env.example"
-        ignoreList.add("FIREBASE_APPCHECK_DEBUG_TOKEN")
-    }
-    
-    googleServices {
-        missingGoogleServicesStrategy = MissingGoogleServicesStrategy.WARN
-    }
-    
-    dependencies {
-        implementation(platform(libs.androidx.compose.bom))
-        implementation(libs.androidx.activity.compose)
-        implementation(libs.androidx.compose.material.icons.core)
-        implementation(libs.androidx.compose.material.icons.extended)
-        implementation(libs.androidx.compose.material3)
-        implementation(libs.androidx.compose.ui)
-        implementation(libs.androidx.compose.ui.graphics)
-        implementation(libs.androidx.compose.ui.tooling.preview)
-        implementation(libs.androidx.lifecycle.runtime.compose)
-        implementation(libs.androidx.lifecycle.runtime.ktx)
-        implementation(libs.androidx.lifecycle.viewmodel.compose)
-        implementation(libs.androidx.navigation.compose)
-        implementation(libs.androidx.room.ktx)
-        implementation(libs.androidx.room.runtime)
-        implementation(platform(libs.firebase.bom))
-        implementation(libs.firebase.firestore)
-        implementation(libs.firebase.auth)
-        implementation(libs.kotlinx.coroutines.android)
-        implementation(libs.kotlinx.coroutines.core)
-        
-        testImplementation(libs.androidx.compose.ui.test.junit4)
-        testImplementation(libs.androidx.core)
-        testImplementation(libs.androidx.junit)
-        testImplementation(libs.junit)
-        testImplementation(libs.kotlinx.coroutines.test)
-        testImplementation(libs.robolectric)
-        
-        androidTestImplementation(platform(libs.androidx.compose.bom))
-        androidTestImplementation(libs.androidx.espresso.core)
-        androidTestImplementation(libs.androidx.junit)
-        androidTestImplementation(libs.androidx.runner)
-        
-        ksp(libs.androidx.room.compiler)
-        
-        debugImplementation(libs.androidx.compose.ui.test.manifest)
-        debugImplementation(libs.androidx.compose.ui.tooling)
-    }
+}
+
+secrets {
+    propertiesFileName = ".env"
+    defaultPropertiesFileName = ".env.example"
+    ignoreList.add("FIREBASE_APPCHECK_DEBUG_TOKEN")
+}
+
+googleServices {
+    missingGoogleServicesStrategy = MissingGoogleServicesStrategy.WARN
+}
+
+dependencies {
+    implementation(platform(libs.androidx.compose.bom))
+    implementation(libs.androidx.activity.compose)
+    implementation(libs.androidx.compose.material.icons.core)
+    implementation(libs.androidx.compose.material.icons.extended)
+    implementation(libs.androidx.compose.material3)
+    implementation(libs.androidx.compose.ui)
+    implementation(libs.androidx.compose.ui.graphics)
+    implementation(libs.androidx.compose.ui.tooling.preview)
+    implementation(libs.androidx.lifecycle.runtime.compose)
+    implementation(libs.androidx.lifecycle.runtime.ktx)
+    implementation(libs.androidx.lifecycle.viewmodel.compose)
+    implementation(libs.androidx.navigation.compose)
+    implementation(libs.androidx.room.ktx)
+    implementation(libs.androidx.room.runtime)
+    implementation(platform(libs.firebase.bom))
+    implementation(libs.firebase.firestore)
+    implementation(libs.firebase.auth)
+    implementation(libs.kotlinx.coroutines.android)
+    implementation(libs.kotlinx.coroutines.core)
+
+    testImplementation(libs.androidx.compose.ui.test.junit4)
+    testImplementation(libs.androidx.core)
+    testImplementation(libs.androidx.junit)
+    testImplementation(libs.junit)
+    testImplementation(libs.kotlinx.coroutines.test)
+    testImplementation(libs.robolectric)
+
+    androidTestImplementation(platform(libs.androidx.compose.bom))
+    androidTestImplementation(libs.androidx.compose.ui.test.junit4)
+    androidTestImplementation(libs.androidx.espresso.core)
+    androidTestImplementation(libs.androidx.junit)
+    androidTestImplementation(libs.androidx.runner)
+
+    ksp(libs.androidx.room.compiler)
+
+    debugImplementation(libs.androidx.compose.ui.test.manifest)
+    debugImplementation(libs.androidx.compose.ui.tooling)
 }
