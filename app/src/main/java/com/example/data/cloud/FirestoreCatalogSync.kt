@@ -71,8 +71,8 @@ class FirestoreCatalogSync(
                 )
             }
 
-            require(groups.size >= 45 && phones.size >= 502) {
-                "Firestore catalog is incomplete (" + groups.size + " groups, " + phones.size + " models); local database was not changed."
+            require(groups.size == 44 && phones.isNotEmpty()) {
+                "Firestore catalog is incomplete (" + groups.size + " groups, " + phones.size + " models); expected 44 cartons and at least one model; local database was not changed."
             }
             val validGroupIds = groups.map { it.id }.toHashSet()
             require(phones.all { phone -> phone.groupId == null || phone.groupId in validGroupIds }) {
