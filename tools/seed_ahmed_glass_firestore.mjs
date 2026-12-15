@@ -23,10 +23,10 @@ const phones = {};
 let modelEntries = 0;
 
 function normalize(value) {
-  return String(value).normalize('NFKC').toLowerCase().replace(/[^\\p{L}\\p{N}]+/gu, '');
+  return String(value).normalize('NFKC').toLowerCase().replaceAll(' ', '').replaceAll('-', '').replaceAll('_', '');
 }
 function normalizeSpaced(value) {
-  return String(value).normalize('NFKC').toLowerCase().trim().replace(/\\s+/g, ' ');
+  return String(value).normalize('NFKC').toLowerCase().trim().split(' ').filter(Boolean).join(' ');
 }
 
 for (const carton of cartons) {
@@ -57,7 +57,7 @@ for (const carton of cartons) {
       throw new Error(`Empty or invalid model in carton ${cartonNumber}, item ${index + 1}`);
     }
     const displayName = rawModel.trim();
-    const firstSpace = displayName.search(/\\s/);
+    const firstSpace = displayName.indexOf(' ');
     const brand = firstSpace < 0 ? '' : displayName.slice(0, firstSpace);
     const modelName = firstSpace < 0 ? displayName : displayName.slice(firstSpace).trim();
     const docId = `${cartonNumber}-${String(index + 1).padStart(3, '0')}`;
