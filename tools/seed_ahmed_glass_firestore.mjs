@@ -60,7 +60,9 @@ for (const carton of cartons) {
     const firstSpace = displayName.indexOf(' ');
     const brand = firstSpace < 0 ? '' : displayName.slice(0, firstSpace);
     const modelName = firstSpace < 0 ? displayName : displayName.slice(firstSpace).trim();
-    const docId = `${cartonNumber}-${String(index + 1).padStart(3, '0')}`;
+    // Room uses Long primary keys; keep IDs numeric and deterministic per carton entry.
+    // The carton component preserves intentional duplicate models across cartons.
+    const docId = String(cartonNumber * 100000 + index + 1);
     const normalizedModel = normalizeSpaced(displayName);
     phones[docId] = {
       brand,
