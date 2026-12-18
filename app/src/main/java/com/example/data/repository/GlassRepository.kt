@@ -63,7 +63,10 @@ class GlassRepository(
         val whereSql = if (whereClauses.isEmpty()) "" else "WHERE ${whereClauses.joinToString(" AND ")}"
         val sql = """
             SELECT * FROM phone_models
-            $whereSql
+            WHERE identity_key IN (
+                SELECT identity_key FROM phone_models
+                $whereSql
+            )
             ORDER BY is_demo ASC, is_verified DESC, brand ASC, model_name ASC
             LIMIT ?
         """.trimIndent()
