@@ -71,6 +71,8 @@ fun SearchScreen(
     modifier: Modifier = Modifier,
     isAdmin: Boolean = true
 ) {
+    // Search presents one card per model identity; underlying membership rows remain intact.
+    val uniqueResults = results.distinctBy { it.phone.identityKey }
     BoxWithConstraints(modifier = modifier.fillMaxSize()) {
         val isTwoPane = maxWidth >= 780.dp
 
@@ -188,8 +190,8 @@ fun SearchScreen(
                     verticalAlignment = Alignment.CenterVertically
                 ) {
                     Text(
-                        text = if (query.isBlank()) "نتائج قاعدة البيانات (${results.size})"
-                        else "النتائج المطابقة (${results.size})",
+                        text = if (query.isBlank()) "نتائج قاعدة البيانات (${uniqueResults.size})"
+                        else "النتائج المطابقة (${uniqueResults.size})",
                         style = MaterialTheme.typography.labelLarge,
                         color = GlassTextSecondary
                     )
@@ -230,7 +232,7 @@ fun SearchScreen(
                         contentPadding = PaddingValues(bottom = 24.dp),
                         verticalArrangement = Arrangement.spacedBy(10.dp)
                     ) {
-                        items(results, key = { it.phone.id }) { item ->
+                        items(uniqueResults, key = { it.phone.identityKey }) { item ->
                             PhoneResultCard(
                                 item = item,
                                 isSelected = isTwoPane && selectedPhoneDetail?.phone?.id == item.phone.id,
