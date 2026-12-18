@@ -17,7 +17,8 @@ import androidx.room.PrimaryKey
         )
     ],
     indices = [
-        Index(value = ["identity_key"], unique = true),
+        // A model may have several independent carton/group memberships.
+        Index(value = ["identity_key"]),
         Index(value = ["normalized_brand"]),
         Index(value = ["normalized_model"]),
         Index(value = ["group_id"]),
