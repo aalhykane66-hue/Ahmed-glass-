@@ -24,6 +24,9 @@ class GlassRepository(
     fun observePhoneWithGroup(phoneId: Long): Flow<PhoneWithGroup?> =
         dao.observePhoneWithGroup(phoneId)
 
+    fun observePhoneAppearances(identityKey: String): Flow<List<PhoneWithGroup>> =
+        dao.observePhoneAppearances(identityKey)
+
     fun observePhonesInGroup(groupId: Long): Flow<List<PhoneModelEntity>> =
         dao.observePhonesInGroup(groupId)
 
