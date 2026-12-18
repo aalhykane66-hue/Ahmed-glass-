@@ -71,8 +71,11 @@ class FirestoreCatalogSync(
                 )
             }
 
-            require(groups.size == 44 && phones.isNotEmpty()) {
-                "Firestore catalog is incomplete (" + groups.size + " groups, " + phones.size + " models); expected 44 cartons and at least one model; local database was not changed."
+            require(groups.size >= 44 && phones.isNotEmpty()) {
+                "Firestore catalog is incomplete (" + groups.size + " compatibility groups, " + phones.size + " models); expected at least 44 groups (one or more per carton) and at least one model; local database was not changed."
+            }
+            require(groups.map { it.id }.distinct().size == groups.size) {
+                "Firestore catalog contains duplicate compatibility-group IDs; local database was not changed."
             }
             val validGroupIds = groups.map { it.id }.toHashSet()
             require(phones.all { phone -> phone.groupId == null || phone.groupId in validGroupIds }) {
