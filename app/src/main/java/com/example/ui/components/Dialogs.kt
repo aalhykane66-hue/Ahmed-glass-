@@ -97,7 +97,8 @@ fun PhoneEditorDialog(
         isVerified: Boolean,
         verificationNote: String
     ) -> Unit,
-    onDismiss: () -> Unit
+    onDismiss: () -> Unit,
+    onDelete: () -> Unit = {}
 ) {
     var brand by remember(initialPhone) { mutableStateOf(initialPhone?.brand.orEmpty()) }
     var modelName by remember(initialPhone) { mutableStateOf(initialPhone?.modelName.orEmpty()) }
@@ -334,9 +335,17 @@ fun PhoneEditorDialog(
 
                 Row(
                     modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.End,
+                    horizontalArrangement = Arrangement.SpaceBetween,
                     verticalAlignment = Alignment.CenterVertically
                 ) {
+                    if (initialPhone != null) {
+                        TextButton(onClick = onDelete) {
+                            Text("حذف السجل", color = UnassignedRed)
+                        }
+                    } else {
+                        Spacer(Modifier.width(1.dp))
+                    }
+                    Row(verticalAlignment = Alignment.CenterVertically) {
                     TextButton(onClick = onDismiss) {
                         Text("إلغاء")
                     }
@@ -356,6 +365,7 @@ fun PhoneEditorDialog(
                         modifier = Modifier.testTag("save_phone_button")
                     ) {
                         Text(if (initialPhone == null) "حفظ الموديل" else "حفظ التعديلات")
+                    }
                     }
                 }
             }
