@@ -543,7 +543,7 @@ fun GroupItemCard(
                         border = BorderStroke(1.dp, GlassBluePrimary.copy(alpha = 0.5f))
                     ) {
                         Text(
-                            text = group.code,
+                            text = if (group.cartonNumber > 0) "الكارتونة ${group.cartonNumber}" else "مجموعة توافق",
                             style = MaterialTheme.typography.labelLarge,
                             color = GlassBluePrimary,
                             modifier = Modifier.padding(horizontal = 10.dp, vertical = 8.dp)
@@ -551,7 +551,7 @@ fun GroupItemCard(
                     }
                     Column(modifier = Modifier.weight(1f)) {
                         Text(
-                            text = group.name,
+                            text = "مجموعة توافق",
                             style = MaterialTheme.typography.titleSmall,
                             color = GlassTextPrimary,
                             fontWeight = FontWeight.Bold,
