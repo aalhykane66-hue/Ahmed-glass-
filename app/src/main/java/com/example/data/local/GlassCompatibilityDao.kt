@@ -74,12 +74,12 @@ interface GlassCompatibilityDao {
     @Query(
         """
         SELECT 
-            (SELECT COUNT(*) FROM phone_models) AS total_models,
+            (SELECT COUNT(DISTINCT identity_key) FROM phone_models) AS total_models,
             (SELECT COUNT(*) FROM compatibility_groups) AS total_groups,
-            (SELECT COUNT(*) FROM phone_models WHERE group_id IS NOT NULL AND is_verified = 1) AS verified_models,
-            (SELECT COUNT(*) FROM phone_models WHERE group_id IS NULL OR is_verified = 0) AS unverified_models,
-            (SELECT COUNT(*) FROM phone_models WHERE group_id IS NULL) AS unassigned_models,
-            (SELECT COUNT(*) FROM phone_models WHERE is_demo = 1) AS demo_models,
+            (SELECT COUNT(DISTINCT identity_key) FROM phone_models WHERE group_id IS NOT NULL AND is_verified = 1) AS verified_models,
+            (SELECT COUNT(DISTINCT identity_key) FROM phone_models WHERE group_id IS NULL OR is_verified = 0) AS unverified_models,
+            (SELECT COUNT(DISTINCT identity_key) FROM phone_models WHERE group_id IS NULL) AS unassigned_models,
+            (SELECT COUNT(DISTINCT identity_key) FROM phone_models WHERE is_demo = 1) AS demo_models,
             (SELECT COUNT(*) FROM compatibility_groups WHERE is_demo = 1) AS demo_groups
         """
     )
