@@ -30,7 +30,7 @@ function normalize(value) {
   return String(value).normalize('NFKC').toLowerCase().replaceAll(' ', '').replaceAll('-', '').replaceAll('_', '');
 }
 function normalizeSpaced(value) {
-  return String(value).normalize('NFKC').toLowerCase().trim().split(/\\s+/).filter(Boolean).join(' ');
+  return String(value).normalize('NFKC').toLowerCase().trim().split(/\s+/).filter(Boolean).join(' ');
 }
 
 for (const carton of cartons) {
@@ -38,11 +38,14 @@ for (const carton of cartons) {
     throw new Error(`Carton ${carton.carton_number} must contain a non-empty groups array; refusing to merge models.`);
   }
   const cartonNumber = Number(carton.carton_number);
+  const seenLabels = new Set();
   carton.groups.forEach((group, groupIndex) => {
     if (!group || typeof group.label !== 'string' || !group.label.trim() || !Array.isArray(group.models) || group.models.length === 0) {
       throw new Error(`Invalid group ${groupIndex + 1} in carton ${cartonNumber}.`);
     }
     const label = group.label.trim().toUpperCase();
+    if (seenLabels.has(label)) throw new Error(`Duplicate group label ${label} in carton ${cartonNumber}.`);
+    seenLabels.add(label);
     const groupId = String(cartonNumber * 100 + groupIndex + 1);
     const code = `CARTON-${cartonNumber}-GROUP-${label}`;
     const groupName = `${carton.carton_name} - المجموعة ${label}`;
