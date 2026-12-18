@@ -60,6 +60,7 @@ fun SearchScreen(
     results: List<PhoneWithGroup>,
     selectedPhoneDetail: PhoneWithGroup?,
     compatibleSiblings: List<PhoneModelEntity>,
+    appearances: List<PhoneWithGroup> = emptyList(),
     onQueryChange: (String) -> Unit,
     onFilterChange: (VerificationFilter) -> Unit,
     onPhoneClick: (Long, Boolean) -> Unit,
@@ -266,7 +267,7 @@ fun SearchScreen(
                     CompatibilityDetailPane(
                         detail = selectedPhoneDetail,
                         compatiblePhones = compatibleSiblings,
-                        appearances = results.filter { it.phone.identityKey == selectedPhoneDetail?.phone?.identityKey },
+                        appearances = appearances,
                         showBackButton = false,
                         onBack = {},
                         onEditPhone = onEditPhone,
