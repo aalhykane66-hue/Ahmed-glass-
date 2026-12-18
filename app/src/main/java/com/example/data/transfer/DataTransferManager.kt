@@ -571,7 +571,6 @@ class DataTransferManager(
                             normalizedCode = normCode,
                             name = name,
                             normalizedName = SearchNormalizer.normalizeSpaced(name),
-                            cartonNumber = obj.optInt("carton_number", 0),
                             screenSizeInch = size,
                             dimensionsMm = dim,
                             glassShape = shape,
