@@ -11,6 +11,7 @@ enum class ImportFormat {
 data class ParsedGroupInput(
     val code: String,
     val name: String,
+    val cartonNumber: Int = 0,
     val screenSizeInch: String = "",
     val dimensionsMm: String = "",
     val glassShape: String = "",
@@ -25,6 +26,7 @@ data class ParsedPhoneInput(
     val aliases: String = "",
     val groupCode: String = "",
     val groupName: String = "",
+    val cartonNumber: Int = 0,
     val screenSizeInch: String = "",
     val dimensionsMm: String = "",
     val glassShape: String = "",
