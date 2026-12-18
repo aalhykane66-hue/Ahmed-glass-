@@ -132,6 +132,10 @@ class GlassRepository(
         }
 
         val identityKey = SearchNormalizer.buildIdentityKey(cleanBrand, cleanModel)
+        val duplicateInSameGroup = dao.getPhoneByIdentityAndGroup(identityKey, groupId)
+        if (duplicateInSameGroup != null && duplicateInSameGroup.id != existingId) {
+            return Result.failure(IllegalStateException("هذا الموديل مسجل مسبقاً ضمن مجموعة التوافق نفسها."))
+        }
 
         val effectiveVerified = if (groupId == null) false else isVerified
         val now = System.currentTimeMillis()
