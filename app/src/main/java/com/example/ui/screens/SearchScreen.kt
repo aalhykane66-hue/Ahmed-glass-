@@ -266,6 +266,7 @@ fun SearchScreen(
                     CompatibilityDetailPane(
                         detail = selectedPhoneDetail,
                         compatiblePhones = compatibleSiblings,
+                        appearances = results.filter { it.phone.identityKey == selectedPhoneDetail?.phone?.identityKey },
                         showBackButton = false,
                         onBack = {},
                         onEditPhone = onEditPhone,
