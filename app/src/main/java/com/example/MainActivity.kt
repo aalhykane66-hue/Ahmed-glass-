@@ -609,6 +609,11 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
             onDismiss = {
                 showPhoneEditor = false
                 editingPhone = null
+            },
+            onDelete = {
+                editingPhone?.let { deletingPhone = it }
+                showPhoneEditor = false
+                editingPhone = null
             }
         )
     }
