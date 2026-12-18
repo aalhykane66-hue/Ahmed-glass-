@@ -123,31 +123,97 @@ class DataTransferManager(
                     modelsArray = JSONArray(text)
                 } else {
                     val root = JSONObject(text)
-                    val groupsArray = root.optJSONArray("groups")
-                    if (groupsArray != null) {
-                        for (i in 0 until groupsArray.length()) {
-                            val obj = groupsArray.optJSONObject(i) ?: continue
-                            val code = obj.optString("code", "").trim()
-                            val name = obj.optString("name", "").trim().ifEmpty { code }
-                            if (code.isNotEmpty()) {
+                    val cartonsArray = root.optJSONArray("cartons")
+                    if (cartonsArray != null) {
+                        val flattenedModels = JSONArray()
+                        for (cartonIndex in 0 until cartonsArray.length()) {
+                            val carton = cartonsArray.optJSONObject(cartonIndex) ?: continue
+                            val cartonNumber = carton.optInt("carton_number", 0)
+                            if (cartonNumber <= 0) continue
+                            val nestedGroups = carton.optJSONArray("groups")
+                            val groupCount = nestedGroups?.length() ?: 1
+                            for (groupIndex in 0 until groupCount) {
+                                val group = nestedGroups?.optJSONObject(groupIndex)
+                                    ?: JSONObject().apply {
+                                        put("name", carton.optString("carton_name", "الكارتونة $cartonNumber"))
+                                        put("models", carton.optJSONArray("models") ?: JSONArray())
+                                    }
+                                val rawCode = group.optString("group_code", group.optString("code", "GROUP-${groupIndex + 1}")).trim()
+                                val code = "CARTON-${cartonNumber}-${rawCode.ifEmpty { "GROUP-${groupIndex + 1}" }}"
+                                val name = group.optString("group_name", group.optString("name", "مجموعة ${groupIndex + 1}")).trim()
                                 standaloneGroups.add(
                                     ParsedGroupInput(
                                         code = code,
                                         name = name,
-                                        cartonNumber = obj.optInt("carton_number", 0),
-                                        screenSizeInch = obj.optString("screen_size_inch", obj.optString("screenSizeInch", "")).trim(),
-                                        dimensionsMm = obj.optString("dimensions_mm", obj.optString("dimensionsMm", "")).trim(),
-                                        glassShape = obj.optString("glass_shape", obj.optString("glassShape", "")).trim(),
-                                        notes = obj.optString("notes", "").trim(),
+                                        cartonNumber = cartonNumber,
+                                        screenSizeInch = group.optString("screen_size_inch", "").trim(),
+                                        dimensionsMm = group.optString("dimensions_mm", "").trim(),
+                                        glassShape = group.optString("glass_shape", "").trim(),
+                                        notes = group.optString("notes", "").trim(),
                                         isDemo = false
                                     )
                                 )
+                                val groupModels = group.optJSONArray("models") ?: JSONArray()
+                                for (modelIndex in 0 until groupModels.length()) {
+                                    val rawModel = groupModels.opt(groupModels.length().let { modelIndex })
+                                    val modelObject = rawModel as? JSONObject
+                                    val displayName = when {
+                                        modelObject != null -> modelObject.optString(
+                                            "display_name",
+                                            modelObject.optString("model_name", modelObject.optString("model", ""))
+                                        ).trim()
+                                        else -> rawModel?.toString()?.trim().orEmpty()
+                                    }
+                                    val firstSpace = displayName.indexOf(' ')
+                                    val brand = modelObject?.optString("brand", "")?.trim()
+                                        ?.takeIf { it.isNotEmpty() }
+                                        ?: if (firstSpace > 0) displayName.substring(0, firstSpace) else ""
+                                    val modelName = modelObject?.optString("model_name", "")?.trim()
+                                        ?.takeIf { it.isNotEmpty() }
+                                        ?: if (firstSpace > 0) displayName.substring(firstSpace + 1).trim() else ""
+                                    flattenedModels.put(
+                                        JSONObject().apply {
+                                            put("brand", brand)
+                                            put("model_name", modelName)
+                                            put("aliases", modelObject?.optString("aliases", "").orEmpty())
+                                            put("group_code", code)
+                                            put("group_name", name)
+                                            put("carton_number", cartonNumber)
+                                            put("is_verified", modelObject?.optBoolean("is_verified", true) ?: true)
+                                            put("verification_note", modelObject?.optString("verification_note", "").orEmpty())
+                                        }
+                                    )
+                                }
                             }
                         }
+                        modelsArray = flattenedModels
+                    } else {
+                        val groupsArray = root.optJSONArray("groups")
+                        if (groupsArray != null) {
+                            for (i in 0 until groupsArray.length()) {
+                                val obj = groupsArray.optJSONObject(i) ?: continue
+                                val code = obj.optString("code", "").trim()
+                                val name = obj.optString("name", "").trim().ifEmpty { code }
+                                if (code.isNotEmpty()) {
+                                    standaloneGroups.add(
+                                        ParsedGroupInput(
+                                            code = code,
+                                            name = name,
+                                            cartonNumber = obj.optInt("carton_number", 0),
+                                            screenSizeInch = obj.optString("screen_size_inch", obj.optString("screenSizeInch", "")).trim(),
+                                            dimensionsMm = obj.optString("dimensions_mm", obj.optString("dimensionsMm", "")).trim(),
+                                            glassShape = obj.optString("glass_shape", obj.optString("glassShape", "")).trim(),
+                                            notes = obj.optString("notes", "").trim(),
+                                            isDemo = false
+                                        )
+                                    )
+                                }
+                            }
+                        }
+                        modelsArray = root.optJSONArray("models")
+                            ?: root.optJSONArray("phones")
+                            ?: JSONArray()
                     }
-                    modelsArray = root.optJSONArray("models")
-                        ?: root.optJSONArray("phones")
-                        ?: JSONArray()
                 }
 
                 val groupByCode = standaloneGroups.associateBy { SearchNormalizer.normalizeCompact(it.code) }
