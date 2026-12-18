@@ -331,6 +331,7 @@ fun PhoneResultCard(
     onClick: () -> Unit,
     onEdit: (() -> Unit)? = null,
     onDelete: (() -> Unit)? = null,
+    cartonNumbers: List<Int> = emptyList(),
     modifier: Modifier = Modifier
 ) {
     val phone = item.phone
@@ -448,6 +449,13 @@ fun PhoneResultCard(
                     color = GlassTextSecondary,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis
+                )
+            }
+            if (cartonNumbers.isNotEmpty()) {
+                Text(
+                    text = "أماكن التواجد: " + cartonNumbers.distinct().sorted().joinToString("، ") { "الكارتونة $it" },
+                    style = MaterialTheme.typography.bodySmall,
+                    color = GlassTextSecondary
                 )
             }
 
