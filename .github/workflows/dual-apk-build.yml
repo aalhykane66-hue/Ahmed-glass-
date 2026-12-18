@@ -1,4 +1,5 @@
 name: AHMED GLASS dual APK test build
+# Build validation for the carton-membership compatibility update branch.
 
 on:
   workflow_dispatch:
