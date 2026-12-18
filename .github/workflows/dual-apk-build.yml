@@ -6,6 +6,7 @@ on:
     branches:
       - main
       - secure-admin-uid
+      - fix/carton-groups-duplicates-delete
     paths:
       - 'app/**'
       - 'gradle/**'
