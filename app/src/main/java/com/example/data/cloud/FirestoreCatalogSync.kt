@@ -3,6 +3,7 @@ package com.example.data.cloud
 import com.example.data.local.AppDatabase
 import com.example.data.local.CompatibilityGroupEntity
 import com.example.data.local.PhoneModelEntity
+import com.example.util.SearchNormalizer
 import com.google.android.gms.tasks.Tasks
 import com.google.firebase.firestore.FirebaseFirestore
 import kotlinx.coroutines.Dispatchers
@@ -62,7 +63,7 @@ class FirestoreCatalogSync(
                     modelName = data.string("model_name"),
                     normalizedModel = data.string("normalized_model"),
                     aliases = data.string("aliases"),
-                    identityKey = data.string("identity_key"),
+                    identityKey = SearchNormalizer.buildIdentityKey(data.string("brand"), data.string("model_name")),
                     searchBlob = data.string("search_blob"),
                     groupId = data["group_id"].asLongOrNull(),
                     isVerified = data["is_verified"] as? Boolean ?: false,
