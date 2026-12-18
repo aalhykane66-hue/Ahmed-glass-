@@ -233,9 +233,17 @@ fun SearchScreen(
                         verticalArrangement = Arrangement.spacedBy(10.dp)
                     ) {
                         items(uniqueResults, key = { it.phone.identityKey }) { item ->
+                            val cartonNumbers = results
+                                .asSequence()
+                                .filter { it.phone.identityKey == item.phone.identityKey }
+                                .mapNotNull { it.group?.cartonNumber?.takeIf { number -> number > 0 } }
+                                .distinct()
+                                .sorted()
+                                .toList()
                             PhoneResultCard(
                                 item = item,
-                                isSelected = isTwoPane && selectedPhoneDetail?.phone?.id == item.phone.id,
+                                isSelected = isTwoPane && selectedPhoneDetail?.phone?.identityKey == item.phone.identityKey,
+                                cartonNumbers = cartonNumbers,
                                 onClick = { onPhoneClick(item.phone.id, isTwoPane) }
                             )
                         }
