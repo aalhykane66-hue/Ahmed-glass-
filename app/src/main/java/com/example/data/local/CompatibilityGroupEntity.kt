@@ -17,6 +17,8 @@ data class CompatibilityGroupEntity(
     @PrimaryKey(autoGenerate = true)
     val id: Long = 0,
     val code: String,
+    @ColumnInfo(name = "carton_number")
+    val cartonNumber: Int = 0,
     @ColumnInfo(name = "normalized_code")
     val normalizedCode: String,
     val name: String,
