@@ -201,6 +201,7 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
     val manageVerificationFilter by viewModel.manageVerificationFilter.collectAsStateWithLifecycle()
     val managePhones by viewModel.managePhones.collectAsStateWithLifecycle()
     val selectedPhoneDetail by viewModel.selectedPhoneDetail.collectAsStateWithLifecycle()
+    val selectedPhoneAppearances by viewModel.selectedPhoneAppearances.collectAsStateWithLifecycle()
     val compatibleSiblings by viewModel.compatibleSiblings.collectAsStateWithLifecycle()
     val selectedGroupDetail by viewModel.selectedGroupDetail.collectAsStateWithLifecycle()
     val selectedGroupPhones by viewModel.selectedGroupPhones.collectAsStateWithLifecycle()
@@ -436,6 +437,7 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                             results = searchResults,
                             selectedPhoneDetail = selectedPhoneDetail,
                             compatibleSiblings = compatibleSiblings,
+                            appearances = selectedPhoneAppearances,
                             onQueryChange = viewModel::onSearchQueryChange,
                             onFilterChange = viewModel::onSearchFilterChange,
                             onPhoneClick = { phoneId, isTwoPane ->
@@ -460,7 +462,7 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                         CompatibilityDetailPane(
                             detail = selectedPhoneDetail,
                             compatiblePhones = compatibleSiblings,
-                            appearances = searchResults.filter { it.phone.identityKey == selectedPhoneDetail?.phone?.identityKey },
+                            appearances = selectedPhoneAppearances,
                             showBackButton = true,
                             onBack = { navController.popBackStack() },
                             onEditPhone = { phone -> openPhoneEditor(phone) },
