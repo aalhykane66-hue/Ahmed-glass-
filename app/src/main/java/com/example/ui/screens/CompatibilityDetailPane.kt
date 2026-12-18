@@ -354,29 +354,12 @@ fun CompatibilityDetailPane(
                             .padding(16.dp),
                         verticalArrangement = Arrangement.spacedBy(8.dp)
                     ) {
-                        Row(
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(8.dp)
-                        ) {
-                            Surface(
-                                shape = RoundedCornerShape(10.dp),
-                                color = GlassBlueContainer
-                            ) {
-                                Text(
-                                    text = group.code,
-                                    style = MaterialTheme.typography.labelLarge,
-                                    color = GlassBluePrimary,
-                                    fontWeight = FontWeight.Bold,
-                                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)
-                                )
-                            }
-                            Text(
-                                text = group.name,
-                                style = MaterialTheme.typography.titleMedium,
-                                color = GlassTextPrimary,
-                                fontWeight = FontWeight.Bold
-                            )
-                        }
+                        Text(
+                            text = if (group.cartonNumber > 0) "الكارتونة رقم ${group.cartonNumber}" else "مجموعة التوافق",
+                            style = MaterialTheme.typography.titleMedium,
+                            color = GlassTextPrimary,
+                            fontWeight = FontWeight.Bold
+                        )
 
                         val specs = listOfNotNull(
                             group.screenSizeInch.takeIf { it.isNotBlank() }?.let { "حجم الشاشة: $it بوصة" },
