@@ -310,7 +310,6 @@ class DataTransferManager(
                 if (duplicateStrategy == DuplicateStrategy.UPDATE) {
                     for (item in preview.duplicateExistingModels) {
                         val key = SearchNormalizer.buildIdentityKey(item.brand, item.modelName)
-                        val existing = dao.getPhoneByIdentityKey(key) ?: continue
                         val groupId = if (item.groupCode.isNotEmpty()) {
                             ensureGroup(
                                 code = item.groupCode,
@@ -321,8 +320,9 @@ class DataTransferManager(
                                 notes = ""
                             )
                         } else {
-                            existing.groupId
+                            null
                         }
+                        val existing = dao.getPhoneByIdentityAndGroup(key, groupId) ?: continue
                         dao.updatePhone(
                             existing.copy(
                                 brand = item.brand,
@@ -571,7 +571,7 @@ class DataTransferManager(
                 }
 
                 val phones = mutableListOf<PhoneModelEntity>()
-                val seenIdentityKeys = HashSet<String>()
+                val seenMembershipKeys = HashSet<String>()
                 for (i in 0 until modelsArray.length()) {
                     val obj = modelsArray.optJSONObject(i)
                         ?: return@withContext Result.failure(IllegalArgumentException("سجل هاتف تالف داخل النسخة الاحتياطية."))
@@ -581,10 +581,10 @@ class DataTransferManager(
                         return@withContext Result.failure(IllegalArgumentException("بيانات هاتف ناقصة في النسخة الاحتياطية."))
                     }
                     val identityKey = SearchNormalizer.buildIdentityKey(brand, modelName)
-                    if (!seenIdentityKeys.add(identityKey)) continue
-
                     val rawGroupId = if (obj.isNull("group_id")) null else obj.optLong("group_id", -1L).takeIf { it > 0L }
                     val safeGroupId = if (rawGroupId != null && validGroupIds.contains(rawGroupId)) rawGroupId else null
+                    val membershipKey = "${identityKey}::${safeGroupId ?: "unassigned"}"
+                    if (!seenMembershipKeys.add(membershipKey)) continue
                     val aliases = obj.optString("aliases", "")
 
                     phones.add(
@@ -643,8 +643,12 @@ class DataTransferManager(
         standaloneGroups: List<ParsedGroupInput>,
         invalidRows: List<ImportValidationError>
     ): ImportPreview {
+        val groupsById = dao.getAllGroupsOnce().associateBy { it.id }
         val existingKeys = dao.getAllPhonesOnce()
-            .map { it.identityKey }
+            .map { phone ->
+                val groupCode = phone.groupId?.let { groupsById[it]?.normalizedCode }.orEmpty()
+                "${phone.identityKey}::$groupCode"
+            }
             .toHashSet()
 
         val seenInFile = HashSet<String>()
@@ -653,7 +657,9 @@ class DataTransferManager(
         var duplicateInFileCount = 0
 
         for (item in parsedInputs) {
-            val key = SearchNormalizer.buildIdentityKey(item.brand, item.modelName)
+            val identityKey = SearchNormalizer.buildIdentityKey(item.brand, item.modelName)
+            val groupKey = SearchNormalizer.normalizeCompact(item.groupCode)
+            val key = "${identityKey}::$groupKey"
             if (!seenInFile.add(key)) {
                 duplicateInFileCount++
                 continue
