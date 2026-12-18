@@ -124,6 +124,14 @@ class MainViewModel(
         }
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), null)
 
+    val selectedPhoneAppearances: StateFlow<List<PhoneWithGroup>> = selectedPhoneDetail
+        .flatMapLatest { detail ->
+            val identityKey = detail?.phone?.identityKey
+            if (identityKey.isNullOrBlank()) flowOf(emptyList())
+            else repository.observePhoneAppearances(identityKey)
+        }
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
+
     val compatibleSiblings: StateFlow<List<PhoneModelEntity>> = selectedPhoneDetail
         .flatMapLatest { detail ->
             val groupId = detail?.group?.id
