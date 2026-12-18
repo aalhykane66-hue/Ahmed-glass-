@@ -467,7 +467,7 @@ fun PhoneResultCard(
                     hasGroup = group != null,
                     isVerified = phone.isVerified
                 )
-                if (group != null) {
+                if (group != null && cartonNumbers.isEmpty()) {
                     Surface(
                         shape = RoundedCornerShape(50),
                         color = GlassElectricBlue.copy(alpha = 0.22f),
