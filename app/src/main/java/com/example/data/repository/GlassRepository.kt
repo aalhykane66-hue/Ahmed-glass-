@@ -103,12 +103,8 @@ class GlassRepository(
         return dao.searchGroupsWithCountsRaw(SimpleSQLiteQuery(sql, args.toTypedArray()))
     }
 
-    suspend fun findDuplicatePhone(brand: String, modelName: String, excludeId: Long? = null): PhoneModelEntity? {
-        val key = SearchNormalizer.buildIdentityKey(brand, modelName)
-        if (key == "::") return null
-        val existing = dao.getPhoneByIdentityKey(key) ?: return null
-        return if (excludeId != null && existing.id == excludeId) null else existing
-    }
+    // Repeated model names are valid because each row represents a distinct carton/group membership.
+    suspend fun findDuplicatePhone(brand: String, modelName: String, excludeId: Long? = null): PhoneModelEntity? = null
 
     suspend fun findDuplicateGroup(code: String, excludeId: Long? = null): CompatibilityGroupEntity? {
         val normCode = SearchNormalizer.normalizeCompact(code)
@@ -136,12 +132,6 @@ class GlassRepository(
         }
 
         val identityKey = SearchNormalizer.buildIdentityKey(cleanBrand, cleanModel)
-        val duplicate = dao.getPhoneByIdentityKey(identityKey)
-        if (duplicate != null && duplicate.id != existingId) {
-            return Result.failure(
-                IllegalStateException("هذا الموديل مسجل بالفعل (${duplicate.brand} ${duplicate.modelName}).")
-            )
-        }
 
         val effectiveVerified = if (groupId == null) false else isVerified
         val now = System.currentTimeMillis()
@@ -187,7 +177,7 @@ class GlassRepository(
                 Result.success(existingId)
             }
         } catch (_: SQLiteConstraintException) {
-            Result.failure(IllegalStateException("يوجد موديل مطابق مسجل مسبقاً في قاعدة البيانات."))
+            Result.failure(IllegalStateException("تعذر حفظ سجل الموديل في قاعدة البيانات."))
         } catch (e: Exception) {
             Result.failure(IllegalStateException("حدث خطأ أثناء حفظ الموديل: ${e.localizedMessage ?: "خطأ غير معروف"}"))
         }
