@@ -1,0 +1,61 @@
+{
+  "format": "ahmed_glass_import",
+  "version": 1,
+  "groups": [
+    {
+      "code": "CARTON-23-B",
+      "name": "الكارتون رقم (23) - المجموعة الثانية",
+      "notes": "مجموعة توافق مستقلة داخل الكارتونة 23. موديلاتها متوافقة فيما بينها فقط ولا تتوافق مع موديلات المجموعة الأولى في الكارتونة نفسها."
+    }
+  ],
+  "models": [
+    {
+      "brand": "HONOR",
+      "model_name": "X7B",
+      "group_code": "CARTON-23-B",
+      "group_name": "الكارتون رقم (23) - المجموعة الثانية",
+      "is_verified": true,
+      "verification_note": "توافق مؤكد ضمن المجموعة الثانية للكارتونة 23 فقط."
+    },
+    {
+      "brand": "HONOR",
+      "model_name": "X7C",
+      "group_code": "CARTON-23-B",
+      "group_name": "الكارتون رقم (23) - المجموعة الثانية",
+      "is_verified": true,
+      "verification_note": "توافق مؤكد ضمن المجموعة الثانية للكارتونة 23 فقط."
+    },
+    {
+      "brand": "HONOR",
+      "model_name": "X7D",
+      "group_code": "CARTON-23-B",
+      "group_name": "الكارتون رقم (23) - المجموعة الثانية",
+      "is_verified": true,
+      "verification_note": "توافق مؤكد ضمن المجموعة الثانية للكارتونة 23 فقط."
+    },
+    {
+      "brand": "HONOR",
+      "model_name": "200 SMART",
+      "group_code": "CARTON-23-B",
+      "group_name": "الكارتون رقم (23) - المجموعة الثانية",
+      "is_verified": true,
+      "verification_note": "توافق مؤكد ضمن المجموعة الثانية للكارتونة 23 فقط."
+    },
+    {
+      "brand": "HONOR",
+      "model_name": "400 SMART",
+      "group_code": "CARTON-23-B",
+      "group_name": "الكارتون رقم (23) - المجموعة الثانية",
+      "is_verified": true,
+      "verification_note": "توافق مؤكد ضمن المجموعة الثانية للكارتونة 23 فقط."
+    },
+    {
+      "brand": "MOTOROLA",
+      "model_name": "MO G75",
+      "group_code": "CARTON-23-B",
+      "group_name": "الكارتون رقم (23) - المجموعة الثانية",
+      "is_verified": true,
+      "verification_note": "توافق مؤكد ضمن المجموعة الثانية للكارتونة 23 فقط."
+    }
+  ]
+}
