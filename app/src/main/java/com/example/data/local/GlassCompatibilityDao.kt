@@ -53,6 +53,14 @@ interface GlassCompatibilityDao {
     @Query("SELECT * FROM phone_models WHERE identity_key = :identityKey LIMIT 1")
     suspend fun getPhoneByIdentityKey(identityKey: String): PhoneModelEntity?
 
+    @Query("""
+        SELECT * FROM phone_models
+        WHERE identity_key = :identityKey
+          AND ((:groupId IS NULL AND group_id IS NULL) OR group_id = :groupId)
+        LIMIT 1
+    """)
+    suspend fun getPhoneByIdentityAndGroup(identityKey: String, groupId: Long?): PhoneModelEntity?
+
     @Query("SELECT DISTINCT brand FROM phone_models ORDER BY brand ASC LIMIT 100")
     fun observeDistinctBrands(): Flow<List<String>>
 
