@@ -29,6 +29,7 @@ class FirestoreCatalogPublisher(
                 documents = groups.associate { g ->
                     g.id.toString() to mapOf(
                         "code" to g.code,
+                        "carton_number" to g.cartonNumber,
                         "normalized_code" to g.normalizedCode,
                         "name" to g.name,
                         "normalized_name" to g.normalizedName,
