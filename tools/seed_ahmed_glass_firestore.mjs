@@ -30,61 +30,82 @@ function normalizeSpaced(value) {
 }
 
 for (const carton of cartons) {
-  if (typeof carton.carton_name !== 'string' || !Array.isArray(carton.models)) {
+  if (typeof carton.carton_name !== 'string') {
     throw new Error(`Invalid carton record: ${carton.carton_number}`);
   }
   const cartonNumber = Number(carton.carton_number);
-  const groupId = String(cartonNumber);
-  const code = `CARTON-${cartonNumber}`;
-  const groupName = carton.carton_name.trim();
-  groups[groupId] = {
-    code,
-    carton_number: cartonNumber,
-    normalized_code: normalize(code),
-    name: groupName,
-    normalized_name: normalizeSpaced(groupName),
-    screen_size_inch: '',
-    dimensions_mm: '',
-    glass_shape: '',
-    notes: 'اسم الكارتون محفوظ كما ورد في قاعدة المستخدم.',
-    search_blob: `${normalize(code)} ${normalize(groupName)} ${normalizeSpaced(groupName)}`,
-    is_demo: false,
-    created_at: now,
-    updated_at: now
-  };
+  const nestedGroups = Array.isArray(carton.groups);
+  const compatibilityGroups = nestedGroups
+    ? carton.groups
+    : [{ group_code: `CARTON-${cartonNumber}`, group_name: carton.carton_name, models: carton.models }];
+  if (!Array.isArray(compatibilityGroups) || compatibilityGroups.length === 0) {
+    throw new Error(`Carton ${cartonNumber} has no compatibility groups.`);
+  }
 
-  carton.models.forEach((rawModel, index) => {
-    if (typeof rawModel !== 'string' || !rawModel.trim()) {
-      throw new Error(`Empty or invalid model in carton ${cartonNumber}, item ${index + 1}`);
+  let entryIndex = 0;
+  compatibilityGroups.forEach((compatibilityGroup, groupIndex) => {
+    if (!compatibilityGroup || !Array.isArray(compatibilityGroup.models)) {
+      throw new Error(`Invalid compatibility group ${groupIndex + 1} in carton ${cartonNumber}`);
     }
-    const displayName = rawModel.trim();
-    const firstSpace = displayName.indexOf(' ');
-    const brand = firstSpace < 0 ? '' : displayName.slice(0, firstSpace);
-    const modelName = firstSpace < 0 ? displayName : displayName.slice(firstSpace).trim();
-    // Room uses Long primary keys; keep IDs numeric and deterministic per carton entry.
-    // The carton component preserves intentional duplicate models across cartons.
-    const docId = String(cartonNumber * 100000 + index + 1);
-    const normalizedModel = normalizeSpaced(displayName);
-    phones[docId] = {
-      brand,
-      normalized_brand: normalizeSpaced(brand),
-      model_name: modelName,
-      normalized_model: normalizedModel,
-      display_name: displayName,
-      aliases: '',
-      identity_key: `${normalize(brand)}::${normalize(modelName)}`,
-      search_blob: `${normalize(displayName)} ${normalizedModel} ${normalizeSpaced(groupName)}`,
-      group_id: cartonNumber,
-      is_verified: true,
-      verification_note: `مدرج ضمن ${groupName} حسب قائمة المستخدم.`,
+    const groupId = nestedGroups ? cartonNumber * 1000 + groupIndex + 1 : cartonNumber;
+    const code = String(
+      compatibilityGroup.group_code ||
+      compatibilityGroup.code ||
+      (nestedGroups ? `CARTON-${cartonNumber}-GROUP-${groupIndex + 1}` : `CARTON-${cartonNumber}`)
+    );
+    const groupName = String(
+      compatibilityGroup.group_name ||
+      compatibilityGroup.name ||
+      (nestedGroups ? `مجموعة ${groupIndex + 1}` : carton.carton_name)
+    ).trim();
+
+    groups[String(groupId)] = {
+      code,
+      carton_number: cartonNumber,
+      normalized_code: normalize(code),
+      name: groupName,
+      normalized_name: normalizeSpaced(groupName),
+      screen_size_inch: compatibilityGroup.screen_size_inch || '',
+      dimensions_mm: compatibilityGroup.dimensions_mm || '',
+      glass_shape: compatibilityGroup.glass_shape || '',
+      notes: compatibilityGroup.notes || 'مجموعة توافق داخل الكارتونة حسب تصنيف المستخدم.',
+      search_blob: `${normalize(code)} ${normalize(groupName)} ${normalizeSpaced(groupName)}`,
       is_demo: false,
       created_at: now,
       updated_at: now
     };
-    modelEntries++;
+
+    compatibilityGroup.models.forEach((rawModel, index) => {
+      if (typeof rawModel !== 'string' || !rawModel.trim()) {
+        throw new Error(`Empty or invalid model in carton ${cartonNumber}, group ${groupIndex + 1}, item ${index + 1}`);
+      }
+      entryIndex++;
+      const displayName = rawModel.trim();
+      const firstSpace = displayName.indexOf(' ');
+      const brand = firstSpace < 0 ? '' : displayName.slice(0, firstSpace);
+      const modelName = firstSpace < 0 ? displayName : displayName.slice(firstSpace).trim();
+      const docId = String(cartonNumber * 100000 + entryIndex);
+      const normalizedModel = normalizeSpaced(displayName);
+      phones[docId] = {
+        brand,
+        normalized_brand: normalizeSpaced(brand),
+        model_name: modelName,
+        normalized_model: normalizedModel,
+        display_name: displayName,
+        aliases: '',
+        identity_key: `${normalize(brand)}::${normalize(modelName)}`,
+        search_blob: `${normalize(displayName)} ${normalizedModel} ${normalizeSpaced(groupName)}`,
+        group_id: groupId,
+        is_verified: true,
+        verification_note: `مدرج ضمن الكارتونة ${cartonNumber} حسب قائمة المستخدم.`,
+        is_demo: false,
+        created_at: now,
+        updated_at: now
+      };
+      modelEntries++;
+    });
   });
 }
-
 if (modelEntries !== cartons.reduce((n, c) => n + c.models.length, 0) || modelEntries === 0) {
   throw new Error('Catalog model-entry validation failed.');
 }
