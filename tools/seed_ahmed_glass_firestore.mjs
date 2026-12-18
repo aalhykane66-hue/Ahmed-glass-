@@ -39,6 +39,7 @@ for (const carton of cartons) {
   const groupName = carton.carton_name.trim();
   groups[groupId] = {
     code,
+    carton_number: cartonNumber,
     normalized_code: normalize(code),
     name: groupName,
     normalized_name: normalizeSpaced(groupName),
@@ -71,7 +72,7 @@ for (const carton of cartons) {
       normalized_model: normalizedModel,
       display_name: displayName,
       aliases: '',
-      identity_key: `${normalize(displayName)}::carton-${cartonNumber}::${index + 1}`,
+      identity_key: `${normalize(brand)}::${normalize(modelName)}`,
       search_blob: `${normalize(displayName)} ${normalizedModel} ${normalizeSpaced(groupName)}`,
       group_id: cartonNumber,
       is_verified: true,
