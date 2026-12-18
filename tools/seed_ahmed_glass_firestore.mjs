@@ -48,11 +48,10 @@ for (const carton of cartons) {
       throw new Error(`Invalid compatibility group ${groupIndex + 1} in carton ${cartonNumber}`);
     }
     const groupId = nestedGroups ? cartonNumber * 1000 + groupIndex + 1 : cartonNumber;
-    const code = String(
-      compatibilityGroup.group_code ||
-      compatibilityGroup.code ||
-      (nestedGroups ? `CARTON-${cartonNumber}-GROUP-${groupIndex + 1}` : `CARTON-${cartonNumber}`)
-    );
+    const suppliedGroupCode = compatibilityGroup.group_code || compatibilityGroup.code || `GROUP-${groupIndex + 1}`;
+    const code = nestedGroups
+      ? `CARTON-${cartonNumber}-${String(suppliedGroupCode)}`
+      : `CARTON-${cartonNumber}`;
     const groupName = String(
       compatibilityGroup.group_name ||
       compatibilityGroup.name ||
