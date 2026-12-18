@@ -22,6 +22,10 @@ interface GlassCompatibilityDao {
     fun observePhoneWithGroup(phoneId: Long): Flow<PhoneWithGroup?>
 
     @Transaction
+    @Query("SELECT * FROM phone_models WHERE identity_key = :identityKey ORDER BY group_id ASC, id ASC")
+    fun observePhoneAppearances(identityKey: String): Flow<List<PhoneWithGroup>>
+
+    @Transaction
     @Query("SELECT * FROM phone_models WHERE id = :phoneId LIMIT 1")
     suspend fun getPhoneWithGroup(phoneId: Long): PhoneWithGroup?
 
