@@ -460,6 +460,7 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                         CompatibilityDetailPane(
                             detail = selectedPhoneDetail,
                             compatiblePhones = compatibleSiblings,
+                            appearances = searchResults.filter { it.phone.identityKey == selectedPhoneDetail?.phone?.identityKey },
                             showBackButton = true,
                             onBack = { navController.popBackStack() },
                             onEditPhone = { phone -> openPhoneEditor(phone) },
