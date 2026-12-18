@@ -36,6 +36,8 @@ class FirestoreCatalogSync(
                 CompatibilityGroupEntity(
                     id = id,
                     code = data.string("code"),
+                    cartonNumber = (data["carton_number"] as? Number)?.toInt()
+                        ?: data.string("code").removePrefix("CARTON-").toIntOrNull() ?: 0,
                     normalizedCode = data.string("normalized_code"),
                     name = data.string("name"),
                     normalizedName = data.string("normalized_name"),
@@ -71,8 +73,8 @@ class FirestoreCatalogSync(
                 )
             }
 
-            require(groups.size == 44 && phones.isNotEmpty()) {
-                "Firestore catalog is incomplete (" + groups.size + " groups, " + phones.size + " models); expected 44 cartons and at least one model; local database was not changed."
+            require(groups.map { it.cartonNumber }.filter { it > 0 }.distinct().size == 44 && phones.isNotEmpty()) {
+                "Firestore catalog is incomplete (" + groups.map { it.cartonNumber }.distinct().size + " cartons, " + phones.size + " model entries); expected 44 cartons and at least one model; local database was not changed."
             }
             val validGroupIds = groups.map { it.id }.toHashSet()
             require(phones.all { phone -> phone.groupId == null || phone.groupId in validGroupIds }) {
