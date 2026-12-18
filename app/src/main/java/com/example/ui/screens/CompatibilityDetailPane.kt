@@ -72,6 +72,7 @@ import com.example.ui.theme.VerifiedGreen
 fun CompatibilityDetailPane(
     detail: PhoneWithGroup?,
     compatiblePhones: List<PhoneModelEntity>,
+    appearances: List<PhoneWithGroup> = emptyList(),
     showBackButton: Boolean,
     onBack: () -> Unit,
     onEditPhone: (PhoneModelEntity) -> Unit,
@@ -268,6 +269,37 @@ fun CompatibilityDetailPane(
                             Icon(Icons.Default.Link, contentDescription = null, modifier = Modifier.size(18.dp))
                             Spacer(Modifier.width(6.dp))
                             Text("ربط الهاتف بمجموعة توافق")
+                        }
+                    }
+                }
+            }
+        }
+
+        if (appearances.size > 1) {
+            item {
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Text(
+                        text = "اختر الكارتونة لعرض توافقاتها",
+                        style = MaterialTheme.typography.titleSmall,
+                        color = GlassTextPrimary,
+                        fontWeight = FontWeight.Bold
+                    )
+                    FlowRow(
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        verticalArrangement = Arrangement.spacedBy(6.dp)
+                    ) {
+                        appearances.forEach { appearance ->
+                            val carton = appearance.group?.cartonNumber ?: 0
+                            val label = if (carton > 0) "الكارتونة $carton" else "موقع غير محدد"
+                            if (appearance.phone.id == phone.id) {
+                                Button(onClick = { onSelectCompatiblePhone(appearance.phone.id) }) {
+                                    Text(label)
+                                }
+                            } else {
+                                OutlinedButton(onClick = { onSelectCompatiblePhone(appearance.phone.id) }) {
+                                    Text(label)
+                                }
+                            }
                         }
                     }
                 }
