@@ -155,7 +155,7 @@ class DataTransferManager(
                                 )
                                 val groupModels = group.optJSONArray("models") ?: JSONArray()
                                 for (modelIndex in 0 until groupModels.length()) {
-                                    val rawModel = groupModels.opt(groupModels.length().let { modelIndex })
+                                    val rawModel = groupModels.opt(modelIndex)
                                     val modelObject = rawModel as? JSONObject
                                     val displayName = when {
                                         modelObject != null -> modelObject.optString(
