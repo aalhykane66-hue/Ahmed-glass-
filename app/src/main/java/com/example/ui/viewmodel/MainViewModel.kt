@@ -91,7 +91,7 @@ class MainViewModel(
         _searchFilter
     ) { query, filter -> query to filter }
         .flatMapLatest { (query, filter) ->
-            repository.searchPhones(query = query, verificationFilter = filter, limit = 150)
+            repository.searchPhones(query = query, verificationFilter = filter, limit = 1000)
         }
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5000), emptyList())
 
