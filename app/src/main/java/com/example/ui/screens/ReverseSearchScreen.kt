@@ -268,7 +268,7 @@ fun GroupPhonesDetailPane(
                             color = GlassBlueContainer
                         ) {
                             Text(
-                                text = group.code,
+                                text = if (group.cartonNumber > 0) "الكارتونة رقم ${group.cartonNumber}" else "مجموعة توافق",
                                 style = MaterialTheme.typography.labelLarge,
                                 color = GlassBluePrimary,
                                 fontWeight = FontWeight.Bold,
@@ -289,7 +289,7 @@ fun GroupPhonesDetailPane(
                     }
 
                     Text(
-                        text = group.name,
+                        text = "مجموعة توافق",
                         style = MaterialTheme.typography.titleLarge,
                         color = GlassTextPrimary,
                         fontWeight = FontWeight.Bold
