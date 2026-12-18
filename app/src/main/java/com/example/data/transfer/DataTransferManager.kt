@@ -41,6 +41,7 @@ class DataTransferManager(
 
                 val idxAliases = findColumnIndex(headers, "aliases", "alias", "الاسماءالبديله", "البدائل")
                 val idxGroupCode = findColumnIndex(headers, "groupcode", "code", "كودالمجموعه", "كودالاسكرينه", "المجموعه")
+                val idxCartonNumber = findColumnIndex(headers, "cartonnumber", "carton", "رقمالكارتونه", "رقمالكرتونه")
                 val idxGroupName = findColumnIndex(headers, "groupname", "اسمامجموعه", "اسمالمجموعه")
                 val idxSize = findColumnIndex(headers, "screensizeinch", "screensize", "حجمالشاشه")
                 val idxDim = findColumnIndex(headers, "dimensionsmm", "dimensions", "الابعاد")
@@ -80,6 +81,7 @@ class DataTransferManager(
                             aliases = cols.getOrNull(idxAliases)?.trim().orEmpty(),
                             groupCode = groupCode,
                             groupName = cols.getOrNull(idxGroupName)?.trim().orEmpty(),
+                            cartonNumber = cols.getOrNull(idxCartonNumber)?.trim()?.toIntOrNull() ?: 0,
                             screenSizeInch = cols.getOrNull(idxSize)?.trim().orEmpty(),
                             dimensionsMm = cols.getOrNull(idxDim)?.trim().orEmpty(),
                             glassShape = cols.getOrNull(idxShape)?.trim().orEmpty(),
@@ -132,6 +134,7 @@ class DataTransferManager(
                                     ParsedGroupInput(
                                         code = code,
                                         name = name,
+                                        cartonNumber = obj.optInt("carton_number", 0),
                                         screenSizeInch = obj.optString("screen_size_inch", obj.optString("screenSizeInch", "")).trim(),
                                         dimensionsMm = obj.optString("dimensions_mm", obj.optString("dimensionsMm", "")).trim(),
                                         glassShape = obj.optString("glass_shape", obj.optString("glassShape", "")).trim(),
@@ -183,6 +186,7 @@ class DataTransferManager(
                             aliases = obj.optString("aliases", "").trim(),
                             groupCode = groupCode,
                             groupName = obj.optString("group_name", linkedGroup?.name ?: "").trim(),
+                            cartonNumber = obj.optInt("carton_number", linkedGroup?.cartonNumber ?: 0),
                             screenSizeInch = obj.optString("screen_size_inch", linkedGroup?.screenSizeInch ?: "").trim(),
                             dimensionsMm = obj.optString("dimensions_mm", linkedGroup?.dimensionsMm ?: "").trim(),
                             glassShape = obj.optString("glass_shape", linkedGroup?.glassShape ?: "").trim(),
@@ -235,7 +239,8 @@ class DataTransferManager(
                     screenSize: String,
                     dimensions: String,
                     glassShape: String,
-                    notes: String
+                    notes: String,
+                    cartonNumber: Int
                 ): Long? {
                     val cleanCode = code.trim()
                     if (cleanCode.isEmpty()) return null
@@ -246,6 +251,7 @@ class DataTransferManager(
                     val displayName = name.trim().ifEmpty { "مجموعة $cleanCode" }
                     val newGroup = CompatibilityGroupEntity(
                         code = cleanCode,
+                        cartonNumber = cartonNumber,
                         normalizedCode = normCode,
                         name = displayName,
                         normalizedName = SearchNormalizer.normalizeSpaced(displayName),
@@ -275,7 +281,8 @@ class DataTransferManager(
                         screenSize = group.screenSizeInch,
                         dimensions = group.dimensionsMm,
                         glassShape = group.glassShape,
-                        notes = group.notes
+                        notes = group.notes,
+                        cartonNumber = group.cartonNumber
                     )
                 }
 
@@ -286,7 +293,8 @@ class DataTransferManager(
                         screenSize = item.screenSizeInch,
                         dimensions = item.dimensionsMm,
                         glassShape = item.glassShape,
-                        notes = ""
+                        notes = "",
+                        cartonNumber = item.cartonNumber
                     )
                     val entity = PhoneModelEntity(
                         brand = item.brand,
@@ -317,7 +325,8 @@ class DataTransferManager(
                                 screenSize = item.screenSizeInch,
                                 dimensions = item.dimensionsMm,
                                 glassShape = item.glassShape,
-                                notes = ""
+                                notes = "",
+                                cartonNumber = item.cartonNumber
                             )
                         } else {
                             null
@@ -372,7 +381,7 @@ class DataTransferManager(
 
             BufferedWriter(OutputStreamWriter(outputStream, Charsets.UTF_8)).use { writer ->
                 writer.write("\uFEFF")
-                writer.write("brand,model_name,aliases,group_code,group_name,screen_size_inch,dimensions_mm,glass_shape,is_verified,verification_note")
+                writer.write("brand,model_name,aliases,group_code,group_name,carton_number,screen_size_inch,dimensions_mm,glass_shape,is_verified,verification_note")
                 writer.newLine()
 
                 for (phone in phones) {
@@ -383,6 +392,7 @@ class DataTransferManager(
                         phone.aliases,
                         group?.code.orEmpty(),
                         group?.name.orEmpty(),
+                        group?.cartonNumber?.toString().orEmpty(),
                         group?.screenSizeInch.orEmpty(),
                         group?.dimensionsMm.orEmpty(),
                         group?.glassShape.orEmpty(),
@@ -411,6 +421,7 @@ class DataTransferManager(
                     JSONObject().apply {
                         put("code", group.code)
                         put("name", group.name)
+                        put("carton_number", group.cartonNumber)
                         put("screen_size_inch", group.screenSizeInch)
                         put("dimensions_mm", group.dimensionsMm)
                         put("glass_shape", group.glassShape)
@@ -463,6 +474,7 @@ class DataTransferManager(
                         JSONObject().apply {
                             put("id", g.id)
                             put("code", g.code)
+                            put("carton_number", g.cartonNumber)
                             put("name", g.name)
                             put("screen_size_inch", g.screenSizeInch)
                             put("dimensions_mm", g.dimensionsMm)
@@ -555,9 +567,11 @@ class DataTransferManager(
                         CompatibilityGroupEntity(
                             id = id,
                             code = code,
+                            cartonNumber = obj.optInt("carton_number", 0),
                             normalizedCode = normCode,
                             name = name,
                             normalizedName = SearchNormalizer.normalizeSpaced(name),
+                            cartonNumber = obj.optInt("carton_number", 0),
                             screenSizeInch = size,
                             dimensionsMm = dim,
                             glassShape = shape,
