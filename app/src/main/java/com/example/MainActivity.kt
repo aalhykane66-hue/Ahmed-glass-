@@ -218,6 +218,7 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
     var deletingPhone by remember { mutableStateOf<PhoneModelEntity?>(null) }
     var deletingGroup by remember { mutableStateOf<CompatibilityGroupEntity?>(null) }
     var showClearDemoConfirm by remember { mutableStateOf(false) }
+    var showClearAllConfirm by remember { mutableStateOf(false) }
 
     LaunchedEffect(Unit) {
         viewModel.messages.collect { message ->
@@ -536,7 +537,8 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                             onOpenGroupDetail = { groupId ->
                                 viewModel.selectGroup(groupId)
                                 navController.navigate(AppRoutes.GROUP_DETAIL)
-                            }
+                            },
+                            onDeleteAllData = { showClearAllConfirm = true }
                         )
                     }
 
@@ -592,6 +594,9 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                     onSuccess = onCreated
                 )
             },
+            onDelete = if (editingPhone != null) {
+                { deletingPhone = editingPhone; showPhoneEditor = false }
+            } else null,
             onSave = { brand, modelName, aliases, groupId, isVerified, note ->
                 viewModel.savePhone(
                     existingId = editingPhone?.id,
@@ -661,6 +666,19 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                 }
             },
             onDismiss = { deletingGroup = null }
+        )
+    }
+
+    if (showClearAllConfirm) {
+        ConfirmDeleteDialog(
+            title = "حذف جميع البيانات",
+            message = "سيتم حذف كل موديلات الهواتف وجميع مجموعات التوافق من قاعدة البيانات نهائياً. لا يمكن التراجع عن الحذف. هل تريد المتابعة؟",
+            confirmText = "حذف الكل نهائياً",
+            onConfirm = {
+                viewModel.clearAllData()
+                showClearAllConfirm = false
+            },
+            onDismiss = { showClearAllConfirm = false }
         )
     }
 
