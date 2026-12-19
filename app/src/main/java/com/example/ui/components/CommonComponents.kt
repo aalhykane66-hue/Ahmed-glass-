@@ -127,7 +127,7 @@ fun AhmedGlassBrandHeader(
                     )
                     Column {
                         Text(
-                            text = "AHMED GLASS",
+                            text = "أحمد جلاس",
                             style = MaterialTheme.typography.titleLarge,
                             fontWeight = FontWeight.Bold,
                             color = GlassBluePrimary
