@@ -12,7 +12,7 @@ import kotlinx.coroutines.launch
 
 @Database(
     entities = [CompatibilityGroupEntity::class, PhoneModelEntity::class],
-    version = 1,
+    version = 2,
     exportSchema = false
 )
 abstract class AppDatabase : RoomDatabase() {
@@ -28,7 +28,8 @@ abstract class AppDatabase : RoomDatabase() {
          */
         val MIGRATION_1_2 = object : Migration(1, 2) {
             override fun migrate(db: SupportSQLiteDatabase) {
-                // Reserved for future schema additions while preserving all existing records.
+                db.execSQL("DROP INDEX IF EXISTS index_phone_models_identity_key")
+                db.execSQL("CREATE INDEX IF NOT EXISTS index_phone_models_identity_key ON phone_models(identity_key)")
             }
         }
 
