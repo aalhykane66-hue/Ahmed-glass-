@@ -26,6 +26,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Tab
 import androidx.compose.material3.TabRow
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
@@ -72,6 +73,7 @@ fun ManagementScreen(
     onEditGroup: (CompatibilityGroupEntity) -> Unit,
     onDeleteGroup: (CompatibilityGroupEntity) -> Unit,
     onOpenGroupDetail: (Long) -> Unit,
+    onDeleteAllData: () -> Unit,
     modifier: Modifier = Modifier
 ) {
     var selectedTab by rememberSaveable { mutableIntStateOf(0) }
@@ -102,6 +104,7 @@ fun ManagementScreen(
                     color = GlassTextSecondary
                 )
             }
+            Column(horizontalAlignment = Alignment.End) {
             Button(
                 onClick = { if (selectedTab == 0) onAddPhone() else onAddGroup() },
                 modifier = Modifier.testTag("manage_primary_add_button")
@@ -109,6 +112,10 @@ fun ManagementScreen(
                 Icon(Icons.Default.Add, contentDescription = null, modifier = Modifier.size(18.dp))
                 Spacer(Modifier.width(4.dp))
                 Text(if (selectedTab == 0) "موديل جديد" else "مجموعة جديدة")
+            }
+            TextButton(onClick = onDeleteAllData) {
+                Text("حذف كل البيانات", color = UnassignedRed)
+            }
             }
         }
 
