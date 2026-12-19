@@ -121,6 +121,90 @@ class DataTransferManager(
                     modelsArray = JSONArray(text)
                 } else {
                     val root = JSONObject(text)
+                    val cartonsArray = root.optJSONArray("cartons")
+                    if (cartonsArray != null) {
+                        var totalRowsRead = 0
+                        val invalidRows = mutableListOf<ImportValidationError>()
+                        for (cartonIndex in 0 until cartonsArray.length()) {
+                            val carton = cartonsArray.optJSONObject(cartonIndex)
+                            if (carton == null) {
+                                invalidRows.add(ImportValidationError(cartonIndex + 1, "بيانات كارتون غير صالحة."))
+                                continue
+                            }
+                            val cartonNumber = carton.optInt("carton_number", 0)
+                            val cartonGroups = carton.optJSONObject("groups")
+                            if (cartonNumber <= 0 || cartonGroups == null) {
+                                invalidRows.add(ImportValidationError(cartonIndex + 1, "رقم الكارتون أو مجموعاته مفقودة."))
+                                continue
+                            }
+                            val groupKeys = cartonGroups.keys()
+                            while (groupKeys.hasNext()) {
+                                val groupLabel = groupKeys.next().trim().uppercase()
+                                if (groupLabel !in setOf("A", "B", "ALL")) {
+                                    invalidRows.add(ImportValidationError(cartonIndex + 1, "تصنيف مجموعة غير مدعوم في الكارتون $cartonNumber: $groupLabel"))
+                                    continue
+                                }
+                                val modelNames = cartonGroups.optJSONArray(groupLabel)
+                                if (modelNames == null) {
+                                    invalidRows.add(ImportValidationError(cartonIndex + 1, "قائمة موديلات المجموعة $groupLabel غير صالحة في الكارتون $cartonNumber."))
+                                    continue
+                                }
+                                val groupCode = "C$cartonNumber-$groupLabel"
+                                val groupName = "الكارتون رقم $cartonNumber - $groupLabel"
+                                standaloneGroups.add(
+                                    ParsedGroupInput(
+                                        code = groupCode,
+                                        name = groupName,
+                                        screenSizeInch = "",
+                                        dimensionsMm = "",
+                                        glassShape = "",
+                                        notes = "مصدر المجموعة: cartons_inventory"
+                                    )
+                                )
+                                for (modelIndex in 0 until modelNames.length()) {
+                                    totalRowsRead++
+                                    val fullName = modelNames.optString(modelIndex, "").trim()
+                                    val splitAt = fullName.indexOfFirst { it.isWhitespace() }
+                                    if (splitAt <= 0 || splitAt >= fullName.lastIndex) {
+                                        invalidRows.add(
+                                            ImportValidationError(
+                                                rowNumber = totalRowsRead,
+                                                reason = "اسم موديل غير صالح في الكارتون $cartonNumber ($groupLabel): $fullName"
+                                            )
+                                        )
+                                        continue
+                                    }
+                                    val brand = fullName.substring(0, splitAt).trim()
+                                    val modelName = fullName.substring(splitAt + 1).trim()
+                                    parsedInputs.add(
+                                        ParsedPhoneInput(
+                                            rowNumber = totalRowsRead,
+                                            brand = brand,
+                                            modelName = modelName,
+                                            aliases = "",
+                                            groupCode = groupCode,
+                                            groupName = groupName,
+                                            screenSizeInch = "",
+                                            dimensionsMm = "",
+                                            glassShape = "",
+                                            isVerified = true,
+                                            verificationNote = "مطابقة معتمدة حسب قاعدة بيانات الكراتين",
+                                            isDemo = false
+                                        )
+                                    )
+                                }
+                            }
+                        }
+                        return@withContext Result.success(
+                            buildImportPreview(
+                                format = ImportFormat.JSON,
+                                totalRowsRead = totalRowsRead,
+                                parsedInputs = parsedInputs,
+                                standaloneGroups = standaloneGroups,
+                                invalidRows = invalidRows
+                            )
+                        )
+                    }
                     val groupsArray = root.optJSONArray("groups")
                     if (groupsArray != null) {
                         for (i in 0 until groupsArray.length()) {
