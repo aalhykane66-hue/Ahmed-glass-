@@ -35,7 +35,7 @@ fun AdminLoginScreen(onAuthenticated: () -> Unit) {
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.Center
     ) {
-        Text("AHMED GLASS ADMIN", style = MaterialTheme.typography.headlineSmall)
+        Text("أحمد جلاس | الإدارة", style = MaterialTheme.typography.headlineSmall)
         Spacer(Modifier.height(8.dp))
         Text("سجّل الدخول بحساب المدير المصرّح به")
         Spacer(Modifier.height(20.dp))
