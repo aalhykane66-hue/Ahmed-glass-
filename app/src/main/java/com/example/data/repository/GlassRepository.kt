@@ -111,8 +111,7 @@ class GlassRepository(
     ): PhoneModelEntity? {
         val key = SearchNormalizer.buildIdentityKey(brand, modelName)
         if (key == "::") return null
-        val existing = dao.getPhoneByIdentityKeyAndGroup(key, groupId) ?: return null
-        return if (excludeId != null && existing.id == excludeId) null else existing
+        return dao.getOtherPhoneByIdentityKeyAndGroup(key, groupId, excludeId ?: -1L)
     }
 
     suspend fun findDuplicateGroup(code: String, excludeId: Long? = null): CompatibilityGroupEntity? {
@@ -141,6 +140,10 @@ class GlassRepository(
         }
 
         val identityKey = SearchNormalizer.buildIdentityKey(cleanBrand, cleanModel)
+        val duplicate = dao.getOtherPhoneByIdentityKeyAndGroup(identityKey, groupId, existingId ?: -1L)
+        if (duplicate != null) {
+            return Result.failure(IllegalStateException("يوجد موديل مطابق مسجل مسبقاً في مجموعة التوافق نفسها."))
+        }
         val effectiveVerified = if (groupId == null) false else isVerified
         val now = System.currentTimeMillis()
         val blob = SearchNormalizer.buildSearchBlob(cleanBrand, cleanModel, cleanAliases)
