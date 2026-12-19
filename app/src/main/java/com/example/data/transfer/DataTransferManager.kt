@@ -115,6 +115,7 @@ class DataTransferManager(
                 }
 
                 val standaloneGroups = mutableListOf<ParsedGroupInput>()
+                val parsedInputs = mutableListOf<ParsedPhoneInput>()
                 val modelsArray: JSONArray
 
                 if (text.startsWith("[")) {
@@ -232,7 +233,6 @@ class DataTransferManager(
                 }
 
                 val groupByCode = standaloneGroups.associateBy { SearchNormalizer.normalizeCompact(it.code) }
-                val parsedInputs = mutableListOf<ParsedPhoneInput>()
                 val invalidRows = mutableListOf<ImportValidationError>()
 
                 for (i in 0 until modelsArray.length()) {
