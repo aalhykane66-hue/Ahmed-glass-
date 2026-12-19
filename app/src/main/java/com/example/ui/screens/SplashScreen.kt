@@ -117,7 +117,7 @@ fun SplashScreen(
             )
 
             Text(
-                text = "AHMED GLASS",
+                text = "أحمد جلاس",
                 style = MaterialTheme.typography.displaySmall,
                 color = GlassBluePrimary,
                 fontWeight = FontWeight.Bold,
