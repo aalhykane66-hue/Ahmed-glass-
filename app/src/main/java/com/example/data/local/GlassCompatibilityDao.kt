@@ -118,6 +118,12 @@ interface GlassCompatibilityDao {
     @Query("DELETE FROM compatibility_groups")
     suspend fun deleteAllGroups()
 
+    @Transaction
+    suspend fun clearAllData() {
+        deleteAllPhones()
+        deleteAllGroups()
+    }
+
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertGroupsReplace(groups: List<CompatibilityGroupEntity>)
 
