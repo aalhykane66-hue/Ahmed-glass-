@@ -136,13 +136,6 @@ class GlassRepository(
         }
 
         val identityKey = SearchNormalizer.buildIdentityKey(cleanBrand, cleanModel)
-        val duplicate = dao.getPhoneByIdentityKey(identityKey)
-        if (duplicate != null && duplicate.id != existingId) {
-            return Result.failure(
-                IllegalStateException("هذا الموديل مسجل بالفعل (${duplicate.brand} ${duplicate.modelName}).")
-            )
-        }
-
         val effectiveVerified = if (groupId == null) false else isVerified
         val now = System.currentTimeMillis()
         val blob = SearchNormalizer.buildSearchBlob(cleanBrand, cleanModel, cleanAliases)
@@ -304,6 +297,15 @@ class GlassRepository(
             Result.success(Unit)
         } catch (e: Exception) {
             Result.failure(IllegalStateException("تعذر حذف المجموعة: ${e.localizedMessage}"))
+        }
+    }
+
+    suspend fun clearAllData(): Result<Unit> {
+        return try {
+            dao.clearAllData()
+            Result.success(Unit)
+        } catch (e: Exception) {
+            Result.failure(IllegalStateException("تعذر حذف جميع البيانات: ${e.localizedMessage}"))
         }
     }
 
