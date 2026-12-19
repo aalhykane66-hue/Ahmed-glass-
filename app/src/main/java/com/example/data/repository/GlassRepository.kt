@@ -103,10 +103,15 @@ class GlassRepository(
         return dao.searchGroupsWithCountsRaw(SimpleSQLiteQuery(sql, args.toTypedArray()))
     }
 
-    suspend fun findDuplicatePhone(brand: String, modelName: String, excludeId: Long? = null): PhoneModelEntity? {
+    suspend fun findDuplicatePhone(
+        brand: String,
+        modelName: String,
+        groupId: Long?,
+        excludeId: Long? = null
+    ): PhoneModelEntity? {
         val key = SearchNormalizer.buildIdentityKey(brand, modelName)
         if (key == "::") return null
-        val existing = dao.getPhoneByIdentityKey(key) ?: return null
+        val existing = dao.getPhoneByIdentityKeyAndGroup(key, groupId) ?: return null
         return if (excludeId != null && existing.id == excludeId) null else existing
     }
 
