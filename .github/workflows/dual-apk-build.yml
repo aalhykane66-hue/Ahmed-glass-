@@ -36,7 +36,7 @@ jobs:
       - name: Run database and import tests
         run: |
           chmod +x gradlew
-          ./gradlew --no-daemon :app:testDebugUnitTest
+          ./gradlew --no-daemon :app:testCustomerDebugUnitTest :app:testAdminDebugUnitTest
 
       - name: Build customer and admin debug APKs
         run: |
