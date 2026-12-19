@@ -74,7 +74,7 @@ class FirestoreCatalogSync(
             require(groups.size >= 44 && phones.isNotEmpty()) {
                 "Firestore catalog is incomplete (" + groups.size + " compatibility groups, " + phones.size + " models); expected at least 44 groups (one or more per carton) and at least one model; local database was not changed."
             }
-            require(groupsSnapshot.documents.size() == groups.size && phonesSnapshot.documents.size() == phones.size) {
+            require(groupsSnapshot.documents.size == groups.size && phonesSnapshot.documents.size == phones.size) {
                 "Firestore catalog contains malformed documents; local database was not changed."
             }
             require(groups.map { it.id }.distinct().size == groups.size) {
@@ -87,8 +87,8 @@ class FirestoreCatalogSync(
             require(phones.all { phone -> phone.groupId != null && phone.groupId in validGroupIds && phone.isVerified }) {
                 "Every catalog model must be verified and linked to exactly one existing compatibility group; local database was not changed."
             }
-            require(phones.map { it.identityKey }.distinct().size == phones.size) {
-                "Firestore catalog contains duplicate model-entry identities; local database was not changed."
+            require(phones.map { it.identityKey + "::" + it.groupId }.distinct().size == phones.size) {
+                "Firestore catalog contains duplicate model entries inside the same compatibility group; local database was not changed."
             }
 
             database.glassCompatibilityDao().replaceAllDatabaseData(groups, phones)
