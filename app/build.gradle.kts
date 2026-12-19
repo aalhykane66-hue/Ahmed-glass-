@@ -19,13 +19,13 @@ android {
             dimension = "edition"
             applicationId = "com.ahmedglass.customer"
             buildConfigField("boolean", "IS_ADMIN", "false")
-            resValue("string", "app_name", "AHMED GLASS")
+            resValue("string", "app_name", "أحمد جلاس")
         }
         create("admin") {
             dimension = "edition"
             applicationId = "com.aistudio.ahmedglass.qwkxmr"
             buildConfigField("boolean", "IS_ADMIN", "true")
-            resValue("string", "app_name", "AHMED GLASS ADMIN")
+            resValue("string", "app_name", "أحمد جلاس - الإدارة")
         }
     }
 
