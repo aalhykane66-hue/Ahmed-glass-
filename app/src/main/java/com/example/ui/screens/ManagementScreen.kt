@@ -51,6 +51,7 @@ import com.example.ui.theme.GlassBlueContainer
 import com.example.ui.theme.GlassBluePrimary
 import com.example.ui.theme.GlassTextPrimary
 import com.example.ui.theme.GlassTextSecondary
+import com.example.ui.theme.UnassignedRed
 
 @Composable
 fun ManagementScreen(
