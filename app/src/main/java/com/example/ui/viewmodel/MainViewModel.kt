@@ -292,6 +292,20 @@ class MainViewModel(
         }
     }
 
+    fun clearAllData() {
+        viewModelScope.launch {
+            repository.clearAllData().fold(
+                onSuccess = {
+                    _selectedPhoneId.value = null
+                    _selectedGroupId.value = null
+                    emitMessage("تم حذف جميع الموديلات والمجموعات نهائياً")
+                    publishCatalogIfAdmin()
+                },
+                onFailure = { emitMessage(it.message ?: "تعذر حذف جميع البيانات") }
+            )
+        }
+    }
+
     fun clearDemoData() {
         viewModelScope.launch {
             repository.clearDemoData().fold(
