@@ -178,9 +178,10 @@ class MainViewModel(
     suspend fun checkDuplicatePhone(
         brand: String,
         modelName: String,
+        groupId: Long?,
         excludeId: Long?
     ): PhoneModelEntity? {
-        return repository.findDuplicatePhone(brand, modelName, excludeId)
+        return repository.findDuplicatePhone(brand, modelName, groupId, excludeId)
     }
 
     suspend fun checkDuplicateGroup(
