@@ -135,4 +135,48 @@ class AhmedGlassDatabaseAndImportTest {
         assertEquals(2, parsedBackup.modelCount)
         assertEquals(1, parsedBackup.groupCount)
     }
+    @Test
+    fun `carton inventory json keeps A B and repeated models in separate groups`() = runBlocking {
+        val json = """
+            {
+              "total_cartons": 2,
+              "cartons": [
+                {
+                  "carton_number": 1,
+                  "groups": {
+                    "A": ["HONOR X7B", "HONOR X7C"],
+                    "B": ["HONOR X7B", "HONOR X7D"]
+                  }
+                },
+                {
+                  "carton_number": 2,
+                  "groups": {
+                    "ALL": ["HONOR X7B", "HONOR X8D"]
+                  }
+                }
+              ]
+            }
+        """.trimIndent()
+
+        val preview = transferManager.parseAndValidateJson(
+            ByteArrayInputStream(json.toByteArray(Charsets.UTF_8))
+        ).getOrThrow()
+
+        assertEquals(6, preview.newModels.size)
+        assertEquals(0, preview.duplicateInFileCount)
+        assertEquals(3, preview.standaloneGroups.size)
+        assertTrue(preview.newModels.all { it.isVerified })
+
+        val execution = transferManager.commitImport(preview, DuplicateStrategy.SKIP).getOrThrow()
+        assertEquals(6, execution.insertedModels)
+        assertEquals(3, execution.createdGroups)
+
+        val matches = repository.searchPhones("HONOR X7B").first()
+        assertEquals(3, matches.size)
+        assertEquals(
+            setOf("C1-A", "C1-B", "C2-ALL"),
+            matches.mapNotNull { it.group?.code }.toSet()
+        )
+    }
+
 }
