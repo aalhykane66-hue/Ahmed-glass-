@@ -78,7 +78,7 @@ fun PhoneEditorDialog(
     initialGroupId: Long? = initialPhone?.groupId,
     existingBrands: List<String>,
     availableGroups: List<GroupWithCounts>,
-    onCheckDuplicatePhone: suspend (brand: String, model: String, excludeId: Long?) -> PhoneModelEntity?,
+    onCheckDuplicatePhone: suspend (brand: String, model: String, groupId: Long?, excludeId: Long?) -> PhoneModelEntity?,
     onCheckDuplicateGroup: suspend (code: String, excludeId: Long?) -> CompatibilityGroupEntity?,
     onCreateInlineGroup: (
         code: String,
@@ -110,9 +110,9 @@ fun PhoneEditorDialog(
     var showGroupPicker by remember { mutableStateOf(false) }
     var showInlineGroupCreator by remember { mutableStateOf(false) }
 
-    LaunchedEffect(brand, modelName) {
+    LaunchedEffect(brand, modelName, selectedGroupId) {
         duplicateMatch = if (brand.isNotBlank() && modelName.isNotBlank()) {
-            onCheckDuplicatePhone(brand, modelName, initialPhone?.id)
+            onCheckDuplicatePhone(brand, modelName, selectedGroupId, initialPhone?.id)
         } else {
             null
         }
