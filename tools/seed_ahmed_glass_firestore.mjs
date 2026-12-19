@@ -48,7 +48,7 @@ for (const carton of cartons) {
 
     const groupId = String(cartonNumber * 100 + groupIndex + 1);
     const code = 'C' + cartonNumber + '-' + label;
-    const groupName = 'Carton ' + cartonNumber + ' - Group ' + label;
+    const groupName = 'الكارتون رقم ' + cartonNumber + ' - المجموعة ' + label;
     groups[groupId] = {
       code,
       normalized_code: normalize(code),
@@ -57,8 +57,8 @@ for (const carton of cartons) {
       screen_size_inch: '',
       dimensions_mm: '',
       glass_shape: '',
-      notes: 'Independent compatibility group preserved from the approved carton inventory.',
-      search_blob: normalize(code) + ' ' + normalizeSpaced(groupName) + ' carton ' + cartonNumber + ' ' + normalize(label),
+      notes: 'مجموعة توافق مستقلة محفوظة كما وردت في قاعدة بيانات الكراتين المعتمدة.' ,
+      search_blob: normalize(code) + ' ' + normalizeSpaced(groupName) + ' الكارتون ' + cartonNumber + ' ' + normalize(label),
       is_demo: false,
       created_at: now,
       updated_at: now
@@ -100,7 +100,7 @@ for (const carton of cartons) {
         carton_number: cartonNumber,
         group_label: label,
         is_verified: true,
-        verification_note: 'Listed in carton ' + cartonNumber + ', group ' + label + ' in the approved inventory.',
+        verification_note: 'هذا الموديل مدرج في الكارتون رقم ' + cartonNumber + '، المجموعة ' + label + '، حسب قاعدة البيانات المعتمدة.',
         is_demo: false,
         created_at: now,
         updated_at: now
