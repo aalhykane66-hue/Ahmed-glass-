@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 8,
-  "pending_image_count": 570,
+  "verified_image_count": 10,
+  "pending_image_count": 568,
   "models": [
     {
       "model": "HONOR X70",
@@ -88,18 +88,18 @@
     {
       "model": "INFINIX SMART 9",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://eezepc.com/wp-content/uploads/2025/01/infinix-smart-9-1.webp",
+      "source_page": "https://eezepc.com/product/infinix-smart-9-4gb-128gb-metallic-black/",
+      "source_name": "Eezepc product listing",
+      "status": "verified"
     },
     {
       "model": "TECNO POP 9",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://d13pvy8xd75yde.cloudfront.net/global/sparkgo1%26pop9/banner%26800%2A800/800/POP%20%E9%BB%91.png",
+      "source_page": "https://www.tecno-mobile.com/nga/phones/tech-specs/techspecs/pop-9/",
+      "source_name": "TECNO official product page",
+      "status": "verified"
     },
     {
       "model": "INFINIX SPARK GO 2025",
