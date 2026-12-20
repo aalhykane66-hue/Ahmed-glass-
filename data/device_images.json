@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 542,
-  "pending_image_count": 36,
+  "verified_image_count": 548,
+  "pending_image_count": 30,
   "models": [
     {
       "model": "HONOR X70",
@@ -4304,10 +4304,10 @@
     {
       "model": "HONOR 500 SMART",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn1.sgliteasset.com/imt/images/product/product-7516152/3n6BMSAS69ccc2ad4dddf_1775026861.jpg",
+      "source_page": "https://itronicmobile.com.my/product/honor-500-smart-5g-smartphone",
+      "source_name": "ITronic Mobile",
+      "status": "verified"
     },
     {
       "model": "ZTE BLADE A35",
@@ -4496,10 +4496,10 @@
     {
       "model": "SAMSUNG M11",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.techspecs.info/_next/image/?q=75&url=https%3A%2F%2Fwww.techspecs.info%2Fuploads%2FSamsung_Galaxy_M11_07663def87.jpg&w=3840",
+      "source_page": "https://www.techspecs.info/samsung-galaxy-m11/",
+      "source_name": "TechSpecs",
+      "status": "verified"
     },
     {
       "model": "REALME BYPOF 7",
@@ -4544,34 +4544,34 @@
     {
       "model": "REALME Q3S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://imgservice.suning.cn/uimg1/b2c/image/-He2N4POw7qQG6wmw62nBg.jpg_800w_800h_4e",
+      "source_page": "https://www.suning.com/item/0000000000/12329891343.html",
+      "source_name": "Suning",
+      "status": "verified"
     },
     {
       "model": "REALME Q5 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.giztop.com/media/catalog/product/cache/97cc1143d2e20f2b0c8ea91aaa12053c/r/e/realme_q5-2.png",
+      "source_page": "https://www.giztop.com/realme-q5.html",
+      "source_name": "Giztop",
+      "status": "verified"
     },
     {
       "model": "REALME V25",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://bludiode.com/36392/realme-v25-12gb256gb-black.jpg",
+      "source_page": "https://bludiode.com/en/realme/realme-v25-12gb256gb-black-18623/",
+      "source_name": "BluDiode",
+      "status": "verified"
     },
     {
       "model": "OPPO K10 4G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://image.oppo.com/content/dam/oppo/in/mkt/smartphone/series-k/spec.png",
+      "source_page": "https://www.oppo.com/in/smartphones/series-k/k10/specs/",
+      "source_name": "OPPO official",
+      "status": "verified"
     },
     {
       "model": "OPPO K10X",
