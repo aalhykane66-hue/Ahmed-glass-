@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 163,
-  "pending_image_count": 415,
+  "verified_image_count": 171,
+  "pending_image_count": 407,
   "models": [
     {
       "model": "HONOR X70",
@@ -1160,10 +1160,10 @@
     {
       "model": "SAMSUNG S25 FE",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.obchod-samsung.cz/files/photos/1600/c/c2bd04ed8e45a2834b5f55eb12afb878483ae771.webp",
+      "source_page": "https://www.obchod-samsung.cz/p/samsung-galaxy-s25-fe-8-128gb-icyblue/",
+      "source_name": "Samsung Store",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A37",
@@ -1256,10 +1256,10 @@
     {
       "model": "HONOR 600 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://ak-asset.jarir.com/akeneo-prod/asset/3/e/2/4/3e24ca8be2ae240ae6df50de6e90d1fcef172cd3_679750.jpg",
+      "source_page": "https://www.jarir.com/bh-en/honor-600-pro-smartphones-jpm1858.html",
+      "source_name": "Jarir Bookstore",
+      "status": "verified"
     },
     {
       "model": "HUAWEI Y8S 2019",
@@ -1504,34 +1504,34 @@
     {
       "model": "VIVO IQOO Z7 CHINA",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1681464922024/014d3d7a8d1966f667e7e98eee9627ca.png",
+      "source_page": "https://www.iqoo.com/en/products/param/z7-5g",
+      "source_name": "iQOO official",
+      "status": "verified"
     },
     {
       "model": "VIVO Y77 CHINA",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://wwwstatic.vivo.com.cn/vivoportal/files/image/detail/20220705/dcd56b9010b752199727b459fe99f1a0.png",
+      "source_page": "https://www.vivo.com.cn/vivo/param/y77",
+      "source_name": "vivo China official",
+      "status": "verified"
     },
     {
       "model": "VIVO Y78",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://wwwstatic.vivo.com.cn/vivoportal/files/image/detail/20230509/0db92ea4571846ff87347e824fdb9378.png",
+      "source_page": "https://www.vivo.com.cn/vivo/param/y78",
+      "source_name": "vivo China official",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 13 4G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://mobilochka.ae/image/cache/5e31dd92c51b5a97cc72828ecb55bf39.png",
+      "source_page": "https://mobilochka.ae/xiaomi-redmi-note-13-8-256gb-black-4g",
+      "source_name": "Mobilochka",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 13 5G",
@@ -1552,18 +1552,18 @@
     {
       "model": "XIAOMI POCO X6",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://f.aukro.cz/images/sk1779636308070/275419280.jpeg",
+      "source_page": "https://aukro.cz/xiaomi-poco-x6-5g-8gb-256gb-novy-nerozbaleny-od-1-kc-7122012169",
+      "source_name": "Aukro",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO X6 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://sota.store/image/cache/catalog/Xiaomi-3/poco-x6-pro-blk-01-1600x1600.webp",
+      "source_page": "https://sota.store/ru/poco-x6-pro-5g-8-256gb-black-eu-157689.html",
+      "source_name": "Sota Store",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO X7 PRO 5G",
