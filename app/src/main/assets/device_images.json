@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 417,
-  "pending_image_count": 161,
+  "verified_image_count": 423,
+  "pending_image_count": 155,
   "models": [
     {
       "model": "HONOR X70",
@@ -3568,10 +3568,10 @@
     {
       "model": "REALME C55",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.shopify.com/s/files/1/0564/4694/3414/files/realme-c55-realme-gigahertz-361494.jpg?v=1729561056",
+      "source_page": "https://www.gigahertz.com.ph/products/realme-c55",
+      "source_name": "Gigahertz",
+      "status": "verified"
     },
     {
       "model": "REALME C65",
@@ -3592,18 +3592,18 @@
     {
       "model": "REALME C71",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.alkomprar.com/medias/6941764467330-001-750Wx750H?context=bWFzdGVyfGltYWdlc3wyMDc2MnxpbWFnZS93ZWJwfGFEazJMMmhsWXk4eE5URTNNekl5TmprNE56VTFNQzgyT1RReE56WTBORFkzTXpNd1h6QXdNVjgzTlRCWGVEYzFNRWd8MmEyMGNiZDUxNDg1NjcyNjUyZmQyZTVhZTJhYWZmYWRhZDllNWMxMDVhZjY0YzY1ZDA5Yzk4OTk1ODRlZTM5MA",
+      "source_page": "https://www.alkomprar.com/celular-realme-c71-4g-256gb-4g-verde/p/6941764467330",
+      "source_name": "Alkomprar",
+      "status": "verified"
     },
     {
       "model": "REALME C75",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://static-01.daraz.pk/p/61044b4d5c921fb743d80ffc94ab8e91.png",
+      "source_page": "https://www.daraz.pk/products/realme-c75-8gb16gb-dynamic-ram-128gb-rom-672-90hz-fhd-display-ip69-dust-water-resistance-6000-mah-fast-charging-45w-i656983766.html",
+      "source_name": "Daraz",
+      "status": "verified"
     },
     {
       "model": "REALME NOTE 12",
@@ -3632,26 +3632,26 @@
     {
       "model": "OPPO A40",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://res.plaisio.gr/image/upload/d_Shared%3ANotFound%3Aproduct-notfound.jpg/Shared/Product/Images/4611098",
+      "source_page": "https://www.plaisio.gr/product/tilefonia-tablet-wearables/tilefona/smartphones/oppo-a40-6-128gb-4g-sparkle-black_4611098",
+      "source_name": "Plaisio",
+      "status": "verified"
     },
     {
       "model": "OPPO A5",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.jbhifi.com.au/cdn/shop/files/814407-Product-0-I-638851018204273007_1024x1024.jpg",
+      "source_page": "https://www.jbhifi.com.au/products/oppo-a5-4g-128gb-mist-white",
+      "source_name": "JB Hi-Fi",
+      "status": "verified"
     },
     {
       "model": "OPPO A5 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://wo.ua/upload/resize_cache/iblock/781/790_790_1/0klmw5ymprssnrm0i6tufn7fp8cmslwa.jpg",
+      "source_page": "https://wo.ua/ua/smartfon-oppo-a5-pro-4g-8-128gb-olive-green.html",
+      "source_name": "WO",
+      "status": "verified"
     },
     {
       "model": "OPPO A58 4G",
