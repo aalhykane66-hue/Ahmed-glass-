@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 384,
-  "pending_image_count": 194,
+  "verified_image_count": 389,
+  "pending_image_count": 189,
   "models": [
     {
       "model": "HONOR X70",
@@ -3312,42 +3312,42 @@
     {
       "model": "REALME C11 2021",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://c.dns-shop.ru/thumb/st4/fit/500/500/b3bfe3d79fc65458d83bb07b9590ac48/7f9479f6f0f35512d59e26622e964bcf6d69d9bf7f2aa895fb348ebbf6ff8ead.jpg",
+      "source_page": "https://www.dns-shop.ru/product/d49df581c3fb2eb0/smartfon-realme-c11-2021-232-gb-seryj-652-8x16-ggc-2-sim-1600x720-kamera-8-mp-4g-gps-5000-mac/",
+      "source_name": "DNS Shop",
+      "status": "verified"
     },
     {
       "model": "REALME C15",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.beebom.com/mobile/realme-c15-front-back-1.png",
+      "source_page": "https://gadgets.beebom.com/mobile/realme-c15",
+      "source_name": "Beebom Gadgets",
+      "status": "verified"
     },
     {
       "model": "REALME C3",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://my.priceshop.com/imgps/image/9d99f31697194442b218557c0839e2af",
+      "source_page": "https://my.priceshop.com/product/realme-c3",
+      "source_name": "Price Shop",
+      "status": "verified"
     },
     {
       "model": "REALME C21Y",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://img-prd-pim.poorvika.com/product/realme-c21y-cross-black-64gb-4gb-ram.png",
+      "source_page": "https://www.poorvika.com/realme-c21y-cross-black-64gb-4gb-ram/p",
+      "source_name": "Poorvika",
+      "status": "verified"
     },
     {
       "model": "VIVO Y20",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://api.technodom.kz/f3/api/v1/images/800/800/232318_1.jpg",
+      "source_page": "https://www.technodom.kz/p/smartfon-vivo-y20-64gb-nebula-blue-232318",
+      "source_name": "Technodom",
+      "status": "verified"
     },
     {
       "model": "VIVO Y20I",
