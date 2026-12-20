@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 177,
-  "pending_image_count": 401,
+  "verified_image_count": 185,
+  "pending_image_count": 393,
   "models": [
     {
       "model": "HONOR X70",
@@ -1568,42 +1568,42 @@
     {
       "model": "XIAOMI POCO X7 PRO 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://i.ebayimg.com/images/g/P8YAAOSwp2NoQrKy/s-l960.jpg",
+      "source_page": "https://www.ebay.de/itm/176801711254",
+      "source_name": "eBay",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO F5",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.movertix.com/media/catalog/product/cache/image/1200x/x/i/xiaomi-poco-f5-5g-dual-sim-blue-256gb-and-8gb-ram.jpg",
+      "source_page": "https://www.movertix.com/it/xiaomi-poco-f5-5g-dual-sim-in-blu-da-256gb-e-8gb-ram.html",
+      "source_name": "Movertix",
+      "status": "verified"
     },
     {
       "model": "OPPO RENO 11F 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://hifimediastore.com/cdn/shop/files/256GB_Verde_Palm_Green_Dual_SIM_-_Hifi_Media_Store-989693.jpg?v=1719045140&width=1200",
+      "source_page": "https://hifimediastore.com/products/oppo-reno11-f-5g-8gb-256gb-verde-palm-green-dual-sim",
+      "source_name": "Hifi Media Store",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 14S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.donanimhaber.com/images/images/haber/188998/src/redmi-note-14s-tanitildi-iste-ozellikleri-ve-fiyati188998_1.jpg",
+      "source_page": "https://www.donanimhaber.com/redmi-note-14s-tanitildi-iste-ozellikleri-ve-fiyati--188998",
+      "source_name": "DonanımHaber",
+      "status": "verified"
     },
     {
       "model": "SAM A57",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mafrservices.com/pim-content/SAU/media/product/764528/1776929404/764528_main.jpg",
+      "source_page": "https://www.carrefourksa.com/mafsau/en/smartphones/samsung-glxy-mob-a57-128-8-5g-gray/p/764528",
+      "source_name": "Carrefour KSA",
+      "status": "verified"
     },
     {
       "model": "SAM A27",
@@ -1624,18 +1624,18 @@
     {
       "model": "OPPO RENO 14 PRO 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://s.eslite.com/b2b/newItem/2025/11/06/19835_161844760_822_0.jpg",
+      "source_page": "https://www.eslite.com/product/10052312752683036802008",
+      "source_name": "Eslite",
+      "status": "verified"
     },
     {
       "model": "OPPO RENO 14 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://s.eslite.com/b2b/newItem/2025/11/06/19835_161844760_822_0.jpg",
+      "source_page": "https://www.eslite.com/product/10052312752683036802008",
+      "source_name": "Eslite",
+      "status": "verified"
     },
     {
       "model": "NOTHING 4A",
@@ -1648,10 +1648,10 @@
     {
       "model": "XIAOMI POCO F7",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://s13emagst.akamaized.net/products/98697/98696913/images/res_8950cea0ae19a8eb94680bd644d72ee1.jpg",
+      "source_page": "https://www.emag.hu/poco-f7-mobiltelefon-12-gb-ram-512-gb-5g-fekete-pc-pof7bck512/pd/DPNW5X3BM/",
+      "source_name": "eMAG",
+      "status": "verified"
     },
     {
       "model": "HONOR X8B",
