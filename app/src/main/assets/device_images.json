@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 99,
-  "pending_image_count": 479,
+  "verified_image_count": 103,
+  "pending_image_count": 475,
   "models": [
     {
       "model": "HONOR X70",
@@ -416,10 +416,10 @@
     {
       "model": "VI Y 93S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://static-01.shop.com.mm/p/6c2f66ae62da89d12bb61c051dc0c758.jpg",
+      "source_page": "https://www.shop.com.mm/products/vivo-y93s-smart-popular-mobile-full-hd4gb128gb-i114158804.html",
+      "source_name": "Shop.com.mm",
+      "status": "verified"
     },
     {
       "model": "VI Y 95",
@@ -856,10 +856,10 @@
     {
       "model": "INFINIX X655",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.phoneplacekenya.com/wp-content/uploads/2020/03/Infinix-Hot-9.jpg",
+      "source_page": "https://www.phoneplacekenya.com/product/infinix-hot-9/",
+      "source_name": "Phone Place Kenya",
+      "status": "verified"
     },
     {
       "model": "INFINIX X656",
@@ -888,18 +888,18 @@
     {
       "model": "INFINIX SMART 8 HD",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.beebom.com/mobile/infinix-smart-8-hd.png",
+      "source_page": "https://gadgets.beebom.com/mobile/infinix-smart-8-hd",
+      "source_name": "Beebom Gadgets",
+      "status": "verified"
     },
     {
       "model": "INFINIX SMART 8",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://bestpricegh.com/cdn/shop/files/Frame1_28502de0-65bd-4a14-a2c4-b872c94caf35_2048x2048.png?v=1708521505",
+      "source_page": "https://bestpricegh.com/products/infinix-x6525-smart-8-64gb-3gb-ram",
+      "source_name": "BestPrice Ghana",
+      "status": "verified"
     },
     {
       "model": "INFINIX HOT 9",
