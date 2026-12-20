@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 10,
-  "pending_image_count": 568,
+  "verified_image_count": 15,
+  "pending_image_count": 563,
   "models": [
     {
       "model": "HONOR X70",
@@ -128,42 +128,42 @@
     {
       "model": "INFINIX HOT 50I",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.infinix.cz/img/700px/572_infinix_hot_50i_bk_1.jpg",
+      "source_page": "https://infinix.cz/d/infinix_hot_50i_4128_gsm_tel_sleek_black_4894947049767",
+      "source_name": "Infinix product listing",
+      "status": "verified"
     },
     {
       "model": "TECNO SPARK GO 2",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://static-01.daraz.pk/p/2e1183679c94a52328072bb28de75062.png",
+      "source_page": "https://www.daraz.pk/products/tecno-spark-go-2-4gb-ram-64gb-storage-667-hd-120hz-display-5000mah-battery-i896600216.html",
+      "source_name": "Daraz product listing",
+      "status": "verified"
     },
     {
       "model": "INFINIX SMART 10",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://media-cdn.bnn.in.th/553597/infinix-smartphone-smart10-464-sleek-black-01.jpg",
+      "source_page": "https://www.bnn.in.th/th/p/smartphone-and-accessories/smartphone/infinix-smartphone/infinix-smartphone-smart10-464-sleek-black-4894947084416_d5o69n",
+      "source_name": "BNN product listing",
+      "status": "verified"
     },
     {
       "model": "TECNO SPARK 40",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://smartbuy-me.com/cdn/shop/files/TMO0701ST0321-1.jpg?v=1759059552&width=2083",
+      "source_page": "https://smartbuy-me.com/ar/products/tmo0701st0321",
+      "source_name": "SmartBuy ME product listing",
+      "status": "verified"
     },
     {
       "model": "TECNO SPARK 40C",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://wo.ua/upload/resize_cache/iblock/36d/790_790_1/kkfyk4hxv7t0gikgi0yt1wuczmjmbpho.jpg",
+      "source_page": "https://wo.ua/smartfon-tecno-spark-40c-km4k-4-128gb-ink-black.html",
+      "source_name": "WO.UA product listing",
+      "status": "verified"
     },
     {
       "model": "TECNO SMART 10 PLUS",
