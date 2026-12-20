@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 364,
-  "pending_image_count": 214,
+  "verified_image_count": 371,
+  "pending_image_count": 207,
   "models": [
     {
       "model": "HONOR X70",
@@ -2400,10 +2400,10 @@
     {
       "model": "HONOR X8 2022",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.mobileciti.com.au/media/catalog/product/h/o/honor-x8-blk-4.jpg?image-type=image&store=mobileciti",
+      "source_page": "https://www.mobileciti.com.au/honor-x8-black",
+      "source_name": "Mobileciti",
+      "status": "verified"
     },
     {
       "model": "HONOR X10",
@@ -2616,10 +2616,10 @@
     {
       "model": "HUAWEI Y9A",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://de2kqc9pq55cj.cloudfront.net/_img_productos/huawei-y9a-128gb-silver-foto1-.jpg",
+      "source_page": "https://loi.com.uy/celulares-y-tablets/smartphones-y-tablets/celulares/huawei-y9a-6gb-128gb-silver",
+      "source_name": "LOi",
+      "status": "verified"
     },
     {
       "model": "INFINIX NOTE 30 PRO",
@@ -3056,10 +3056,10 @@
     {
       "model": "XIAOMI REDMI NOTE 12 DISCOVERY",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://static.wixstatic.com/media/d80d22_45d6094cbec346b0815e4694954a2bab~mv2.jpg/v1/fill/w_562%2Ch_692%2Cal_c%2Clg_1%2Cq_85%2Cenc_avif%2Cquality_auto/d80d22_45d6094cbec346b0815e4694954a2bab~mv2.jpg",
+      "source_page": "https://www.bulkmobiles.co.uk/product-page/boxed-sealed-xiaomi-redmi-note-12-discovery-2022-unlocked-1",
+      "source_name": "Bulk Mobiles",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 13 CHINA",
@@ -3120,18 +3120,18 @@
     {
       "model": "XIAOMI MI F4 GT 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://i01.appmifile.com/webfile/globalimg/pic/L10_black.png",
+      "source_page": "https://www.mi.com/es/product/poco-f4-gt/",
+      "source_name": "POCO / Xiaomi official",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO F3 GT 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://images.priceoye.pk/xiaomi-poco-f3-gt-pakistan-priceoye-7lpr5.jpg",
+      "source_page": "https://priceoye.pk/mobiles/xiaomi/xiaomi-poco-f3-gt",
+      "source_name": "PriceOye",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO X5 PRO",
@@ -3176,10 +3176,10 @@
     {
       "model": "INFINIX GT 10 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://unite4buy.ru/media/images/2023/08/05/Infinix_GT_10_Pro_2.jpg",
+      "source_page": "https://unite4buy.com/es/Infinix-GT-10-Pro-comprar/",
+      "source_name": "Unite4Buy",
+      "status": "verified"
     },
     {
       "model": "TCL CL9",
@@ -3192,10 +3192,10 @@
     {
       "model": "SAMSUNG A12",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.phoneplacekenya.com/wp-content/uploads/2020/11/Samsung-Galaxy-A12-a.jpg",
+      "source_page": "https://www.phoneplacekenya.com/product/samsung-galaxy-a12/",
+      "source_name": "Phone Place Kenya",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A13 4G",
