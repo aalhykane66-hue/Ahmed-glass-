@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 504,
-  "pending_image_count": 74,
+  "verified_image_count": 512,
+  "pending_image_count": 66,
   "models": [
     {
       "model": "HONOR X70",
@@ -4248,10 +4248,10 @@
     {
       "model": "HUAWEI NOVA Y71",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mafrservices.com/pim-content/UAE/media/product/1973763/1730279403/1973763_main.jpg",
+      "source_page": "https://www.carrefouruae.com/mafuae/en/smartphones/huawei-nova-y71-8-128gb-ds-4g-black/p/1973763",
+      "source_name": "Carrefour UAE",
+      "status": "verified"
     },
     {
       "model": "HUAWEI NOVA Y72",
@@ -4264,42 +4264,42 @@
     {
       "model": "HONOR X5C PLUS",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://static.orangeromania.ro/webshop-images/hds_hon0103601/honor_honor_x5c_plus_dual_sim_128gb_midnight_black_l98885_40.png",
+      "source_page": "https://www.orange.ro/magazin-online/honor-x5c-plus-dual-sim-128-gb-midnight-black-pd-66777",
+      "source_name": "Orange Romania",
+      "status": "verified"
     },
     {
       "model": "HONOR X5D",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.gsmarena.com.bd/images/products/Honor-X5d-Black.jpg",
+      "source_page": "https://www.gsmarena.com.bd/honor-x5d/",
+      "source_name": "GSMArena Bangladesh",
+      "status": "verified"
     },
     {
       "model": "HONOR X6D",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://dmau.imgix.net/media/catalog/product/x/6/x6d-bk.jpg",
+      "source_page": "https://www.domayne.com.au/honor-x6d-128gb-midnight-black.html",
+      "source_name": "Domayne",
+      "status": "verified"
     },
     {
       "model": "HONOR PLAY 3",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.welectronics.com/images/stories/virtuemart/product/blue332.jpg",
+      "source_page": "https://welectronics.com/shop/gsm-phones/honor-play-3-blue-128gb-4gb-ram-gsm-unlocked-phone-kirin-710f-48mp-detail",
+      "source_name": "Welectronics",
+      "status": "verified"
     },
     {
       "model": "HONOR X50",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.price.com.hk/space/product/591000/591069_w8672m_0.png",
+      "source_page": "https://www.price.com.hk/product.php?p=591069",
+      "source_name": "Price.com.hk",
+      "status": "verified"
     },
     {
       "model": "HONOR 500 SMART",
@@ -4312,18 +4312,18 @@
     {
       "model": "ZTE BLADE A35",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.beebom.com/mobile/zte-blade-a35-front-and-back.png",
+      "source_page": "https://gadgets.beebom.com/mobile/zte-blade-a35",
+      "source_name": "Beebom Gadgets",
+      "status": "verified"
     },
     {
       "model": "ZTE BLADE A55",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.pcservice.com.uy/contentimg/91480/1/d/ZTEBLADE55BK_01.jpg",
+      "source_page": "https://sportpolis.com.uy/zte-blade-a55-6-75-4g-12gb-128gb-dual-cam-13mp",
+      "source_name": "Sportpolis",
+      "status": "verified"
     },
     {
       "model": "OPPO APLUS X7",
