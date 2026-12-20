@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 553,
-  "pending_image_count": 25,
+  "verified_image_count": 534,
+  "pending_image_count": 11,
   "models": [
     {
       "model": "HONOR X70",
@@ -104,10 +104,10 @@
     {
       "model": "INFINIX SPARK GO 2025",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mediapark.uz/imgs/bb702ac3-b3c0-4853-906e-6cdf9ded83a8_Artboard-1.webp",
+      "source_page": "https://mediapark.uz/uz/products/view/smartfon-tecno-spark-go-2025-2-64-in-black-32811",
+      "source_name": "TECNO Spark Go 2025 listing",
+      "status": "needs_review"
     },
     {
       "model": "INFINIX HOT 50",
@@ -755,7 +755,7 @@
       "image_url": "https://images.fravega.com/f1000/f8c32beb3495e1148d461349020607fe.jpg",
       "source_page": "https://www.fravega.com/p/celular-samsung-galaxy-a33-5g-awesome-black-128gb-rom-6gb-ram-sm-a336mzkfaro-20057746/",
       "source_name": "Frávega",
-      "status": "verified"
+      "status": "needs_review"
     },
     {
       "model": "SAMSUNG A36",
@@ -771,7 +771,7 @@
       "image_url": "https://upfrica-production.s3.eu-west-2.amazonaws.com/7b165f4iee6j7l20f5g31wjgdt3h",
       "source_page": "https://www.upfrica.com/products/samsung-galaxy-a53-128gb-black-6-5-5g-unlocked",
       "source_name": "Upfrica",
-      "status": "verified"
+      "status": "needs_review"
     },
     {
       "model": "SAMSUNG A53 4G",
@@ -779,7 +779,7 @@
       "image_url": "https://cdn.beebom.com/mobile/2022/03/Samsung-Galaxy-A53-5G.png",
       "source_page": "https://gadgets.beebom.com/mobile/samsung-galaxy-a53-5g",
       "source_name": "Beebom Gadgets",
-      "status": "verified"
+      "status": "needs_review"
     },
     {
       "model": "SAMSUNG A53 5G",
@@ -795,7 +795,7 @@
       "image_url": "https://www.virginmegastore.ae/medias/86469-main.jpg?context=bWFzdGVyfHJvb3R8NzkxMzh8aW1hZ2UvanBlZ3xhRGd5TDJoa1pTOHhNREk1TVRRMk9UazNOVFU0TWk4NE5qUTJPVjlmYldGcGJpNXFjR2N8Y2ZiN2M0N2M1NzdhNzU1ZGU5MjcxZWUxYmJhNTBhZjUzOGI3MjlhZmJhZjJjODUzYzA2ZmE1NjdhNmRkMjYzMg",
       "source_page": "https://www.virginmegastore.ae/en/electronics-accessories/mobiles-accessories/mobile-phones/smartphones/samsung-galaxy-a54-5g-smartphone-8gb-256gb-dual-sim---awesome-graphite/p/86469",
       "source_name": "Virgin Megastore",
-      "status": "verified"
+      "status": "needs_review"
     },
     {
       "model": "SAMSUNG A55 4G",
@@ -803,7 +803,7 @@
       "image_url": "https://www.pbtech.co.nz/imgprod/M/P/MPHSAM0355603__1.jpg",
       "source_page": "https://www.pbtech.co.nz/product/MPHSAM0355603/Samsung-Galaxy-A55-5G-2024-Dual-SIM-Smartphone---8",
       "source_name": "PB Tech",
-      "status": "verified"
+      "status": "needs_review"
     },
     {
       "model": "SAMSUNG F52 5G",
@@ -963,7 +963,7 @@
       "image_url": "https://cdn11.bigcommerce.com/s-ambay5ilhw/images/stencil/1280x1280/products/430/502/samsung-a42__26287.1752513954.jpg?c=1",
       "source_page": "https://icwholesale.com/products/samsung-galaxy-a42.html",
       "source_name": "IC Wholesale",
-      "status": "verified"
+      "status": "needs_review"
     },
     {
       "model": "SAMSUNG A42 5G",
@@ -1056,26 +1056,26 @@
     {
       "model": "REALME 14C",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://i05.appmifile.com/661_item_nl/16/10/2024/465b6b95bfd4608b28bddd8c3385ef34.png?q=85&thumb=1",
+      "source_page": "https://www.mi.com/nl/product/redmi-14-c/buy/",
+      "source_name": "Xiaomi Redmi 14C",
+      "status": "needs_review"
     },
     {
       "model": "REALME 14R",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://qna.smzdm.com/202409/12/66e2c251704b14779.png_e1080.jpg",
+      "source_page": "https://mobilecity.vn/dien-thoai/xiaomi-redmi-14r-5g-snapdragon-gen-2.html",
+      "source_name": "Xiaomi Redmi 14R 5G",
+      "status": "needs_review"
     },
     {
       "model": "REALME 17C",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://ssr.col.movistar.es/api/v3/get-pic/content/dam/movistar/estaticos/imagenes/dispositivos/xiaomi/redmi-series/redmi-17c-5g-negro-01.png?oe=png&v=mucc9gvk",
+      "source_page": "https://www.movistar.es/moviles/xiaomi-redmi-17c-5g-128gb-negro/",
+      "source_name": "Xiaomi Redmi 17C 5G",
+      "status": "needs_review"
     },
     {
       "model": "OPPO A3 PRO",
@@ -2920,10 +2920,10 @@
     {
       "model": "INFINIX GT 60",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://img.funtouchos.com/2026/03/infinix-gt60-pro-front-back.jpg",
+      "source_page": "https://www.accio.com/plp/infinix-gt-60-pro",
+      "source_name": "Infinix GT60 Pro listing",
+      "status": "needs_review"
     },
     {
       "model": "INFINIX GT 60S",
@@ -2939,7 +2939,7 @@
       "image_url": "https://d13pvy8xd75yde.cloudfront.net/global/phones/SPARK6/4.png",
       "source_page": "https://www.tecno-mobile.com/ae/phones/tech-specs/techspecs/spark-6-13/",
       "source_name": "TECNO official",
-      "status": "verified"
+      "status": "needs_review"
     },
     {
       "model": "INFINIX POVA 7",
@@ -2947,7 +2947,7 @@
       "image_url": "https://d13pvy8xd75yde.cloudfront.net/phones/lj8k/pova7%E7%B3%BB%E7%B1%BB800%E5%9B%BE/LJ6.png",
       "source_page": "https://www.tecno-mobile.com/phones/tech-specs/techspecs/pova-7/",
       "source_name": "TECNO official",
-      "status": "verified"
+      "status": "needs_review"
     },
     {
       "model": "SAM 71",
@@ -3075,7 +3075,7 @@
       "image_url": "https://simplybuy.pl/cdn/shop/files/14126_Redmi_Note_13_5G-white-1-1600px_25281_2529.png?v=1705321328",
       "source_page": "https://simplybuy.pl/products/redmi-note-13-5g",
       "source_name": "SimplyBuy",
-      "status": "verified"
+      "status": "needs_review"
     },
     {
       "model": "TECNO CAMON 20 PRIME",
@@ -3083,7 +3083,7 @@
       "image_url": "https://cdn.beebom.com/mobile/tecno-camon-20-premier.png",
       "source_page": "https://gadgets.beebom.com/mobile/tecno-camon-20-premier",
       "source_name": "Beebom Gadgets",
-      "status": "verified"
+      "status": "needs_review"
     },
     {
       "model": "TECNO CAMON 20 PRO 5G",
@@ -3123,7 +3123,7 @@
       "image_url": "https://i01.appmifile.com/webfile/globalimg/pic/L10_black.png",
       "source_page": "https://www.mi.com/es/product/poco-f4-gt/",
       "source_name": "POCO / Xiaomi official",
-      "status": "verified"
+      "status": "needs_review"
     },
     {
       "model": "XIAOMI POCO F3 GT 5G",
@@ -3187,7 +3187,7 @@
       "image_url": "https://a-static.mlcdn.com.br/800x560/smartphone-tcl-l9-16gb-preto-4g-quad-core-1gb-ram-tela-534-cam-13mp-selfie-8mp-dual-chip/magazineluiza/155543900/81e424bf82f1de672502b98b61d9d77e.jpg",
       "source_page": "https://www.magazineluiza.com.br/smartphone-tcl-l9-16gb-preto-4g-quad-core-1gb-ram-tela-534-cam-13mp-selfie-8mp-dual-chip/p/155543900/te/stcl/",
       "source_name": "Magazine Luiza",
-      "status": "verified"
+      "status": "needs_review"
     },
     {
       "model": "SAMSUNG A12",
@@ -3563,7 +3563,7 @@
       "image_url": "https://cdn5.coppel.com/mkp/74624401-1.jpg",
       "source_page": "https://www.coppel.com/pdp/celular-tecno-pova-6-256-gb-8-gb-ram-meteorite-gris-mkp-74624401",
       "source_name": "Coppel",
-      "status": "verified"
+      "status": "needs_review"
     },
     {
       "model": "REALME C55",
@@ -3608,10 +3608,10 @@
     {
       "model": "REALME NOTE 12",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://pimcdn.sharafdg.com/cdn-cgi/image/width%3D1000%2Cheight%3D1000%2Cfit%3Dpad%2Cformat%3Dwebp%2Cquality%3D70/images/S300849843_1?1758709561%3Fg=0",
+      "source_page": "https://uae.sharafdg.com/product/xiaomi-redmi-note-12-256gb-onyx-black-4g-smartphone/",
+      "source_name": "Xiaomi Redmi Note 12 4G",
+      "status": "needs_review"
     },
     {
       "model": "OPPO A3",
@@ -3963,7 +3963,7 @@
       "image_url": "https://www.techspecs.info/_next/image/?q=75&url=https%3A%2F%2Fwww.techspecs.info%2Fuploads%2FSamsung_Galaxy_M06_34346b7c26.png&w=2048",
       "source_page": "https://www.techspecs.info/samsung-galaxy-m06/",
       "source_name": "TechSpecs",
-      "status": "verified"
+      "status": "needs_review"
     },
     {
       "model": "SAMSUNG F7",
@@ -3971,7 +3971,7 @@
       "image_url": "https://technave.com/data/files/article/202510061004212955.jpg",
       "source_page": "https://technave.com/gadget/Samsung-Galaxy-F07-Price-in-Malaysia-Specs-44391.html",
       "source_name": "TechNave",
-      "status": "verified"
+      "status": "needs_review"
     },
     {
       "model": "SAMSUNG M05",
@@ -4096,34 +4096,34 @@
     {
       "model": "REALME 13C",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://i02.appmifile.com/410_item_tr/18/12/2023/080ede5dc949f965c7c1be9516d7493d.png?q=85&thumb=1",
+      "source_page": "https://www.mi.com/tr/product/redmi-13c/buy/",
+      "source_name": "Xiaomi Redmi 13C",
+      "status": "needs_review"
     },
     {
       "model": "REALME 13C 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://med.csmobiles.com/1656658/xiaomi-redmi-13c-5g-256gb-8gb-6-74-pantalla-90hz-50mp-5000-mah-nfc-dual-sim-twilight-azul.jpg",
+      "source_page": "https://csmobiles.com/gb/Mobile/218941-xiaomi-redmi-13c-5g-256gb-8gb-6-74-pantalla-90hz-50mp-5000-mah-nfc-dual-sim-twilight-azul-6941812776285.html",
+      "source_name": "Xiaomi Redmi 13C 5G",
+      "status": "needs_review"
     },
     {
       "model": "REALME 13R",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mobilecity.vn/mobilecity-vn/images/2023/12/xiaomi-redmi-13r-5g-tim.jpg.webp",
+      "source_page": "https://mobilecity.vn/dien-thoai/xiaomi-redmi-13r-5g-man-hinh-90hz.html",
+      "source_name": "Xiaomi Redmi 13R 5G",
+      "status": "needs_review"
     },
     {
       "model": "REALME NOTE 13R",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://product.hstatic.net/1000198144/product/2_8fa81be82bd648a18b0095d360884ee4_master.jpg",
+      "source_page": "https://showroom123.com/products/xiaomi-redmi-note-13r-5g",
+      "source_name": "Xiaomi Redmi Note 13R 5G",
+      "status": "needs_review"
     },
     {
       "model": "TECNO POP 20",
@@ -4243,7 +4243,7 @@
       "image_url": "https://www.courtsmammouth.mu/82515-large_default/huawei-nova-y70-blue.jpg",
       "source_page": "https://www.courtsmammouth.mu/product/huawei-nova-y70-blue.html",
       "source_name": "Courts Mammouth",
-      "status": "verified"
+      "status": "needs_review"
     },
     {
       "model": "HUAWEI NOVA Y71",
@@ -4331,7 +4331,7 @@
       "image_url": "https://data.clickforshop.it/imgprodotto/oppo-ax7-smartphone-6-2-hd-dual-sim-ram-4-gb-memoria-64-gb-android-8-1-colore-glaze-blue_298289_zoom.jpg",
       "source_page": "https://www.clickforshop.it/oppo-ax7-smartphone-6-2-hd-dual-sim-ram-4-gb-memoria-64-gb-android-8-1-colore-glaze-blue-P82676.htm",
       "source_name": "ClickForShop",
-      "status": "verified"
+      "status": "needs_review"
     },
     {
       "model": "OPPO X7A",
@@ -4339,23 +4339,23 @@
       "image_url": "https://data.clickforshop.it/imgprodotto/oppo-ax7-smartphone-6-2-hd-dual-sim-ram-4-gb-memoria-64-gb-android-8-1-colore-glaze-blue_298289_zoom.jpg",
       "source_page": "https://www.clickforshop.it/oppo-ax7-smartphone-6-2-hd-dual-sim-ram-4-gb-memoria-64-gb-android-8-1-colore-glaze-blue-P82676.htm",
       "source_name": "ClickForShop",
-      "status": "verified"
+      "status": "needs_review"
     },
     {
       "model": "OPPO PLAY 10",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn2.fptshop.com.vn/unsafe/honor_play_10_xanh_1_a9d4a8e30e.png",
+      "source_page": "https://fptshop.com.vn/dien-thoai/honor-play-10-4gb",
+      "source_name": "HONOR Play 10",
+      "status": "needs_review"
     },
     {
       "model": "OPPO PLAY 10A",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://pccentro.net.ve/img/s/8/0/3/6/4/80364-large_default.webp",
+      "source_page": "https://pcactual.net/producto/celulares-y-telefonia/celulares/celular-honor-play-10a-ela-lx3-3-64-azul-oceano",
+      "source_name": "HONOR Play 10A",
+      "status": "needs_review"
     },
     {
       "model": "SAMSUNG A08",
@@ -4472,10 +4472,10 @@
     {
       "model": "TECNO A9 2020",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://img.telemart.ua/222534-410466/oppo-a9-2020-4128gb-cph1941-marine-green.jpg",
+      "source_page": "https://telemart.ua/products/oppo-a9-2020-4128gb-cph1941-space-purple/",
+      "source_name": "OPPO A9 2020",
+      "status": "needs_review"
     },
     {
       "model": "REALME 9 3",
@@ -4483,7 +4483,7 @@
       "image_url": "https://files.tecnoblog.net/wp-content/uploads/2025/07/realme-9-4g-meteor-black-preto.png",
       "source_page": "https://tecnoblog.net/produtos/realme-9-4g/",
       "source_name": "Tecnoblog",
-      "status": "verified"
+      "status": "needs_review"
     },
     {
       "model": "REALME C8",
@@ -4512,10 +4512,10 @@
     {
       "model": "VIVO N20S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.unlimit-tech.com/wp-content/uploads/vivo-V20-SE.png",
+      "source_page": "https://www.unlimit-tech.com/2020/09/vivo-v20-se/",
+      "source_name": "vivo V20 SE",
+      "status": "needs_review"
     },
     {
       "model": "HONOR X8 5G",
@@ -4629,5 +4629,6 @@
       "source_name": "CellphoneS",
       "status": "verified"
     }
-  ]
+  ],
+  "needs_review_image_count": 33
 }
