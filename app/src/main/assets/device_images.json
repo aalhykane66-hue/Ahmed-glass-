@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 220,
-  "pending_image_count": 358,
+  "verified_image_count": 222,
+  "pending_image_count": 356,
   "models": [
     {
       "model": "HONOR X70",
@@ -1896,10 +1896,10 @@
     {
       "model": "XIAOMI REDMI NOTE 10 PRO MAX",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://images.tcdn.com.br/img/img_prod/939685/smartphone_xiaomi_redmi_note_10_pro_max_128gb_tela_6_67_cinza_489_2_2845c77c50b6398b89598045137a3bce.jpg",
+      "source_page": "https://www.imobilecelulares.com.br/xiaomi/smartphone-xiaomi-redmi-note-10-pro-max-128gb-6gb-ram-tela-6-67-onyx-grey",
+      "source_name": "iMobile Celulares",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 11 5G CHINA",
@@ -2352,10 +2352,10 @@
     {
       "model": "XIAOMI POCO X3 GT",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.buscaparaguai.com.br/original/uploads/JPG/2022/02/19/GIFELU_1645242315.jpg",
+      "source_page": "https://www.buscaparaguai.com.br/produto/celular-xiaomi-poco-x3-gt-8-256gb-6-6-dual-sim-nfc-preto-16390311",
+      "source_name": "Busca Paraguai",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO X3 NFC",
@@ -3032,9 +3032,9 @@
     {
       "model": "XIAOMI REDMI NOTE 12 PRO PLUS",
       "image_type": "front_back_pair",
-      "image_url": "https://cdn.mobilecity.vn/mobilecity-vn/images/2022/10/xiaomi-redmi-note-12-pro-plus-mau-trang.jpg",
-      "source_page": "https://mobilecity.vn/dien-thoai/xiaomi-redmi-note-12-pro-plus.html",
-      "source_name": "MobileCity",
+      "image_url": "https://toolmart.me/cdn/shop/files/xiaomi-6941812713983.jpg?v=1729103364",
+      "source_page": "https://toolmart.me/en/products/redmi-note-12-pro-plus-5g-8-256gb-midnight-black",
+      "source_name": "Toolmart",
       "status": "verified"
     },
     {
