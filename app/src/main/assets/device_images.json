@@ -3,7 +3,7 @@
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
   "verified_image_count": 534,
-  "pending_image_count": 11,
+  "pending_image_count": 12,
   "models": [
     {
       "model": "HONOR X70",
@@ -2920,10 +2920,10 @@
     {
       "model": "INFINIX GT 60",
       "image_type": "front_back_pair",
-      "image_url": "https://img.funtouchos.com/2026/03/infinix-gt60-pro-front-back.jpg",
-      "source_page": "https://www.accio.com/plp/infinix-gt-60-pro",
-      "source_name": "Infinix GT60 Pro listing",
-      "status": "needs_review"
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
     },
     {
       "model": "INFINIX GT 60S",
@@ -4630,5 +4630,5 @@
       "status": "verified"
     }
   ],
-  "needs_review_image_count": 33
+  "needs_review_image_count": 32
 }
