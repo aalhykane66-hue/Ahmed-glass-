@@ -144,49 +144,66 @@ class MainActivity : ComponentActivity() {
 
     override fun onResume() {
         super.onResume()
-        val app = application as AhmedGlassApplication
+
+        // Cloud sync and update checks are optional. Never let Firebase setup/network
+        // failures prevent the local catalog and UI from opening.
         lifecycleScope.launch(Dispatchers.IO) {
-            FirestoreCatalogSync(app.database).downloadPublishedCatalog()
+            try {
+                val app = application as AhmedGlassApplication
+                FirestoreCatalogSync(app.database).downloadPublishedCatalog()
+            } catch (error: Exception) {
+                android.util.Log.w(
+                    "AHMED_GLASS_SYNC",
+                    "Cloud sync unavailable; the app will continue with local data.",
+                    error
+                )
+            }
         }
 
-        // Automatic update notice for the customer edition only.
         if (!BuildConfig.IS_ADMIN) {
-            FirebaseFirestore.getInstance()
-                .collection("app_updates")
-                .document("customer")
-                .get()
-                .addOnSuccessListener { document ->
-                    val latestCode = document.getLong("version_code") ?: return@addOnSuccessListener
-                    val apkUrl = document.getString("apk_url") ?: return@addOnSuccessListener
-                    val latestName = document.getString("version_name") ?: "إصدار جديد"
-                    val notes = document.getString("release_notes") ?: "يتوفر تحديث جديد للتطبيق."
-                    val installedCode = try {
-                        @Suppress("DEPRECATION")
-                        packageManager.getPackageInfo(packageName, 0).versionCode.toLong()
-                    } catch (_: Exception) {
-                        return@addOnSuccessListener
-                    }
+            try {
+                FirebaseFirestore.getInstance()
+                    .collection("app_updates")
+                    .document("customer")
+                    .get()
+                    .addOnSuccessListener { document ->
+                        val latestCode = document.getLong("version_code") ?: return@addOnSuccessListener
+                        val apkUrl = document.getString("apk_url") ?: return@addOnSuccessListener
+                        val latestName = document.getString("version_name") ?: "إصدار جديد"
+                        val notes = document.getString("release_notes") ?: "يتوفر تحديث جديد للتطبيق."
+                        val installedCode = try {
+                            @Suppress("DEPRECATION")
+                            packageManager.getPackageInfo(packageName, 0).versionCode.toLong()
+                        } catch (_: Exception) {
+                            return@addOnSuccessListener
+                        }
 
-                    if (latestCode > installedCode && latestCode > promptedUpdateCode && !isFinishing) {
-                        promptedUpdateCode = latestCode
-                        AlertDialog.Builder(this)
-                            .setTitle("يتوفر تحديث جديد لـ AHMED GLASS")
-                            .setMessage("$latestName\n\n$notes")
-                            .setCancelable(true)
-                            .setNegativeButton("لاحقاً", null)
-                            .setPositiveButton("تحديث الآن") { _, _ ->
-                                try {
-                                    startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(apkUrl)))
-                                } catch (_: Exception) {
-                                    AlertDialog.Builder(this)
-                                        .setMessage("تعذر فتح رابط التحديث.")
-                                        .setPositiveButton("حسناً", null)
-                                        .show()
+                        if (latestCode > installedCode && latestCode > promptedUpdateCode && !isFinishing) {
+                            promptedUpdateCode = latestCode
+                            AlertDialog.Builder(this)
+                                .setTitle("يتوفر تحديث جديد لـ AHMED GLASS")
+                                .setMessage("$latestName\\n\\n$notes")
+                                .setCancelable(true)
+                                .setNegativeButton("لاحقاً", null)
+                                .setPositiveButton("تحديث الآن") { _, _ ->
+                                    try {
+                                        startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(apkUrl)))
+                                    } catch (_: Exception) {
+                                        AlertDialog.Builder(this)
+                                            .setMessage("تعذر فتح رابط التحديث.")
+                                            .setPositiveButton("حسناً", null)
+                                            .show()
+                                    }
                                 }
-                            }
-                            .show()
+                                .show()
+                        }
                     }
-                }
+                    .addOnFailureListener { error ->
+                        android.util.Log.w("AHMED_GLASS_UPDATE", "Update check unavailable.", error)
+                    }
+            } catch (error: Exception) {
+                android.util.Log.w("AHMED_GLASS_UPDATE", "Firebase is not ready; skipping update check.", error)
+            }
         }
     }
 }
