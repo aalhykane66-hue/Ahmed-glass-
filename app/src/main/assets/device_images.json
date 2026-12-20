@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 371,
-  "pending_image_count": 207,
+  "verified_image_count": 378,
+  "pending_image_count": 200,
   "models": [
     {
       "model": "HONOR X70",
@@ -3200,58 +3200,58 @@
     {
       "model": "SAMSUNG A13 4G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://i5.walmartimages.com/asr/3cc9239c-1009-4973-b82b-a9fd9bf1e5de.49e870f0b31c014782cfa4d110839cdf.jpeg",
+      "source_page": "https://www.ubuy.com.jo/en/product/7P2OV74LQ-samsung-galaxy-a13-4g-32gb-3gb-6-6-full-hd-android-12-50mp-quad-camera-gsm-unlocked-4g-lte-us-only-a135u-black-used",
+      "source_name": "Ubuy",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A13 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cellularsavings.ca/cdn/shop/products/a13_1024x1024.jpg?v=1668737884",
+      "source_page": "https://cellularsavings.ca/products/samsung-galaxy-a13-5g",
+      "source_name": "Cellular Savings",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A23",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://winstore.pk/cdn/shop/products/qzXYl1rLXR.jpg?v=1656323044",
+      "source_page": "https://winstore.pk/products/samsung-galaxy-a23-128gb-mobile-phone",
+      "source_name": "Winstore",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG F13",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://storage.micromagma.ma/micromagma/462ae71c-4f3b-4a9a-83df-a409f396dd14.png",
+      "source_page": "https://micromagma.ma/smartphones/item/85546-Samsung-Galaxy-F13-64Go-4Go-RAM",
+      "source_name": "Micromagma",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG M02",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.techspecs.info/_next/image/?q=75&url=https%3A%2F%2Fwww.techspecs.info%2Fuploads%2FSamsung_Galaxy_M02_17fc468f3f.jpg&w=3840",
+      "source_page": "https://www.techspecs.info/samsung-galaxy-m02/",
+      "source_name": "TechSpecs",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A02",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://api.priceinkenya.com/media/123745/conversions/samsung-galaxy-a02-2gb32gb-XPjS2x0b9Z-original.webp",
+      "source_page": "https://www.priceinkenya.com/product/samsung-galaxy-a02-2gb32gb",
+      "source_name": "Price in Kenya",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A02S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.nguyenkimmall.com/images/detailed/717/10048623-dien-thoai-samsung-galaxy-a02s-64gb-den-1.jpg",
+      "source_page": "https://www.nguyenkim.com/dien-thoai-samsung-galaxy-a02s-4gb-64gb-den.html",
+      "source_name": "Nguyen Kim",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A03",
