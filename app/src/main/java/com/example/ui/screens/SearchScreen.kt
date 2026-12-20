@@ -63,6 +63,7 @@ fun SearchScreen(
     onQueryChange: (String) -> Unit,
     onFilterChange: (VerificationFilter) -> Unit,
     onPhoneClick: (Long, Boolean) -> Unit,
+    onViewImages: (String) -> Unit = {},
     onQuickAddPhone: () -> Unit,
     onEditPhone: (PhoneModelEntity) -> Unit,
     onToggleVerification: (Long) -> Unit,
@@ -234,7 +235,8 @@ fun SearchScreen(
                             PhoneResultCard(
                                 item = item,
                                 isSelected = isTwoPane && selectedPhoneDetail?.phone?.id == item.phone.id,
-                                onClick = { onPhoneClick(item.phone.id, isTwoPane) }
+                                onClick = { onPhoneClick(item.phone.id, isTwoPane) },
+                                onViewImages = { onViewImages("${item.phone.brand} ${item.phone.modelName}") }
                             )
                         }
                     }
