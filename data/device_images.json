@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 75,
-  "pending_image_count": 503,
+  "verified_image_count": 80,
+  "pending_image_count": 498,
   "models": [
     {
       "model": "HONOR X70",
@@ -744,10 +744,10 @@
     {
       "model": "SAMSUNG A32",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.nguyenkimmall.com/images/detailed/716/10048674-dien-thoai-samsung-galaxy-a32-4g-128gb-den-1.jpg",
+      "source_page": "https://www.nguyenkim.com/dien-thoai-samsung-galaxy-a32-4g-6gb-128gb-den.html",
+      "source_name": "Nguyen Kim",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A33 2020",
@@ -760,10 +760,10 @@
     {
       "model": "SAMSUNG A36",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mobilecity.vn/mobilecity-vn/images/2025/03/samsung-galaxy-a36-5g-deng.jpg",
+      "source_page": "https://mobilecity.vn/dien-thoai/samsung-galaxy-a36-5g-chinh-hang.html",
+      "source_name": "MobileCity",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A53 2020",
@@ -784,10 +784,10 @@
     {
       "model": "SAMSUNG A53 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://i5.walmartimages.com/asr/ef43700c-f919-4149-bd3c-fc72d9c9bf4d.44ffccb18af9b9ce9672fa80b03e8de3.jpeg",
+      "source_page": "https://www.bodegaaurrera.com.mx/ip/smartphones/smartphone-samsung-galaxy-a53-6gb-128gb-5g-negro/00750230947063",
+      "source_name": "Bodega Aurrera",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A54 4G",
@@ -808,18 +808,18 @@
     {
       "model": "SAMSUNG F52 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.notebookcheck.com/uploads/tx_nbc2/SamsungGalaxyF52.jpg",
+      "source_page": "https://www.notebookcheck.com/Samsung-Galaxy-F-Serie.533953.0.html",
+      "source_name": "Notebookcheck",
+      "status": "verified"
     },
     {
       "model": "TECNO POP 8",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://phonesdata.com/files/models/Tecno-Pop-8-4.jpg",
+      "source_page": "https://phonesdata.com/pt/smartphones/tecno/pop-8-5464850/",
+      "source_name": "PhonesData",
+      "status": "verified"
     },
     {
       "model": "TECNO SPARK 20",
