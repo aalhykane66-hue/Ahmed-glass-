@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 457,
-  "pending_image_count": 121,
+  "verified_image_count": 464,
+  "pending_image_count": 114,
   "models": [
     {
       "model": "HONOR X70",
@@ -3904,42 +3904,42 @@
     {
       "model": "TECNO POVA 2",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://iziway.cm/images/thumbs/0056734_tecno-pova-2-7000mah-69-128go6go-de-ram-48mp-quad-rear-camera-helio-g85-android-11-18w-flash-charge-_550.png",
+      "source_page": "https://iziway.cm/tecno-pova-2-7000mah-69-128go6go-de-ram-48mp-quad-rear-camera-helio-g85-android-11-18w-flash-charge-4g-lte-dual-sim-dazzle-black-13-mois-de-garantie",
+      "source_name": "Iziway",
+      "status": "verified"
     },
     {
       "model": "TECNO POVA 3",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://d13pvy8xd75yde.cloudfront.net/global/phones/POVA3/pova3--hei.png",
+      "source_page": "https://www.tecno-mobile.com/ph/phones/tech-specs/techspecs/pova-3-13/",
+      "source_name": "TECNO official",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A05",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://zextons.co.uk/_next/image?q=75&url=https%3A%2F%2Fapi.zextons.co.uk%2Fuploads%2Fproducts%2F20241003_151408_samsung+A05+%281%29.png&w=3840",
+      "source_page": "https://zextons.co.uk/products/samsung-galaxy-a05-unlocked-brand-new",
+      "source_name": "Zextons",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A05S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://s13emagst.akamaized.net/products/63914/63913890/images/res_357b951c336e1bf499171dbc11fad0ba.jpg",
+      "source_page": "https://www.emag.bg/smartfon-samsung-galaxy-a05s-dual-sim-64gb-4g-4gb-ram-black-sm-a057gzkueue/pd/DPLPDTYBM/",
+      "source_name": "eMAG",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A06",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://files.foxtrot.com.ua/PhotoNew/img_0_60_10487_0_1_lCTXfD.jpg",
+      "source_page": "https://www.foxtrot.com.ua/uk/shop/smartfoniy-i-mobilniye-telefoniy-samsung-sm-a065f-galaxy-a06-4128gb-lbg-light-blue.html",
+      "source_name": "Foxtrot",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A06S",
@@ -3952,10 +3952,10 @@
     {
       "model": "SAMSUNG A07",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.elgallomasgallo.com.gt/media/catalog/product/c/e/celular-4g-samsung-galaxy-a07-negro-4gb-ram-128gb-198831_1_.png?bg-color=255%2C255%2C255&canvas=700%3A700&fit=bounds&format=jpeg&height=700&optimize=medium&width=700",
+      "source_page": "https://www.elgallomasgallo.com.gt/celular-4g-samsung-galaxy-a07-negro-4gb-ram-128gb-198831",
+      "source_name": "El Gallo más Gallo",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG F06",
@@ -3976,10 +3976,10 @@
     {
       "model": "SAMSUNG M05",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.trikart.com/media/catalog/product/s/a/samsung_m05_gren-1.jpg",
+      "source_page": "https://www.trikart.com/kwt_en/samsung-galaxy-m05-4gb-ram-64gb-memory-mint-green.html",
+      "source_name": "Trikart",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG M06",
