@@ -53,6 +53,7 @@ import com.example.data.local.PhoneModelEntity
 import com.example.data.local.PhoneWithGroup
 import com.example.ui.components.DemoBadge
 import com.example.ui.components.EmptyStateCard
+import com.example.ui.components.PhoneImageGallery
 import com.example.ui.components.VerificationBadge
 import com.example.ui.theme.GlassBgDeep
 import com.example.ui.theme.GlassBlueContainer
@@ -272,6 +273,13 @@ fun CompatibilityDetailPane(
                     }
                 }
             }
+        }
+
+        item {
+            PhoneImageGallery(
+                brand = phone.brand,
+                modelName = phone.modelName
+            )
         }
 
         if (group == null) {
