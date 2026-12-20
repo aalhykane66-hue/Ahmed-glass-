@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 88,
-  "pending_image_count": 490,
+  "verified_image_count": 92,
+  "pending_image_count": 486,
   "models": [
     {
       "model": "HONOR X70",
@@ -736,10 +736,10 @@
     {
       "model": "OPPO A11S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://i.blogs.es/c6c270/oppoa11s/1024_2000.jpg",
+      "source_page": "https://www.xatakamovil.com/oppo/oppo-a11s-caracteristicas-precio-ficha-tecnica",
+      "source_name": "Xataka Móvil",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A32",
@@ -912,10 +912,10 @@
     {
       "model": "INFINIX HOT 40I",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://sammertechnology.co.ke/wp-content/uploads/2024/09/Infinix-Hot-40i-b.jpg",
+      "source_page": "https://sammertechnology.co.ke/product/infinix-hot-40i/",
+      "source_name": "Sammer Technology",
+      "status": "verified"
     },
     {
       "model": "INFINIX HOT S5",
@@ -968,18 +968,18 @@
     {
       "model": "SAMSUNG A42 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://i5.walmartimages.com.mx/mg/gm/3pp/asr/7c19dd6f-7496-4b36-bde6-c22b12b0c49a.45b93f4ff1b423098771a21a8875f709.jpeg",
+      "source_page": "https://www.walmart.com.mx/ip/smartphones/smartphone-galaxy-a42-6gb-128gb-negro-samsung-desbloqueado/00750229404547",
+      "source_name": "Walmart Mexico",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A70",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.cimri.io/image/1000x1000/samsung-galaxy-a70-128gb-siyah_867487855.jpg",
+      "source_page": "https://www.cimri.com/cep-telefonlari/en-ucuz-samsung-galaxy-a70-128gb-6-7-inc-32mp-cep-telefonu-siyah-fiyatlari%2C234695760",
+      "source_name": "Cimri",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A70S",
