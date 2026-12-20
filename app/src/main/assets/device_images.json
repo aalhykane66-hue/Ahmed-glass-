@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 430,
-  "pending_image_count": 148,
+  "verified_image_count": 437,
+  "pending_image_count": 141,
   "models": [
     {
       "model": "HONOR X70",
@@ -3712,58 +3712,58 @@
     {
       "model": "MOTOROLA G05",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://static01.galaxus.com/productimages/4/9/0/4/3/9/7/7/1/9/1/5/0/1/1/8/1/2/0/6365db4c-1cf2-4f22-878d-8c3e5ba1029a_cropped.jpg_sea.jpeg",
+      "source_page": "https://www.galaxus.nl/nl/s1/product/motorola-g05-128-gb-blauw-667-dubbele-sim-4g-smartphone-58975366",
+      "source_name": "Galaxus",
+      "status": "verified"
     },
     {
       "model": "MOTOROLA G15",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.atacadoconnect.com/produtos/1215717/smartphone-motorola-moto-g15-xt2521-5-256gb-8gb-ram-dual-sim-tela-6-7-cinza-grafite-caixa-slim-1215717-81089.webp",
+      "source_page": "https://atacadoconnect.com/produto/smartphones/smartphone-motorola-moto-g15-xt2521-5-256gb-8gb-ram-dual-sim-tela-67-cinza-grafite-caixa-slim/1215717",
+      "source_name": "Atacado Connect",
+      "status": "verified"
     },
     {
       "model": "MOTOROLA G35",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://i.ebayimg.com/00/s/MTUwMFgxNTAw/z/bZQAAOSwE5VnK5Yj/%24_57.JPG?set_id=880000500F",
+      "source_page": "https://www.ebay.com.au/itm/127121310175",
+      "source_name": "eBay",
+      "status": "verified"
     },
     {
       "model": "MOTOROLA G56",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://storage.ptmobil.cz/images/large/1d8e04e9de28a18635146a705267d8ca.jpg",
+      "source_page": "https://www.ptmobil.cz/23497-motorola-moto-g56-5g-8gb256gb-pantone-black-oyster.html",
+      "source_name": "PT-MOBIL",
+      "status": "verified"
     },
     {
       "model": "MOTOROLA E15",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://gomagcdn.ro/domains/moka-gsm.ro/files/product/large/telefon-motorola-moto-e14-octa-core-1-6-ghz-64-gb-2-gb-ram-lte-dual-sim-pastel-purple-copie-766600.jpg",
+      "source_page": "https://www.moka-gsm.ro/telefoane-mobile/telefon-motorola-moto-e15-octa-core-2-0-ghz-64-gb-2-gb-ram-lte-dual-sim-fresh-lavander.html",
+      "source_name": "Moka GSM",
+      "status": "verified"
     },
     {
       "model": "VIVO Y19S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mafrservices.com/pim-content/EGY/media/product/644420/1733133702/644420_main.jpg",
+      "source_page": "https://www.carrefouregypt.com/mafegy/en/smartphones/vivo-y19s-6gb-128gb-silver/p/644420",
+      "source_name": "Carrefour Egypt",
+      "status": "verified"
     },
     {
       "model": "VIVO Y29 4G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1747282584739/c4216d1f4627453893db53e721acad62.png",
+      "source_page": "https://www.vivo.com/th/products/param/y29-4g",
+      "source_name": "vivo official Thailand",
+      "status": "verified"
     },
     {
       "model": "VIVO Y28",
