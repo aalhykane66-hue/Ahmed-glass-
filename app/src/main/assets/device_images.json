@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 62,
-  "pending_image_count": 516,
+  "verified_image_count": 68,
+  "pending_image_count": 510,
   "models": [
     {
       "model": "HONOR X70",
@@ -168,10 +168,10 @@
     {
       "model": "TECNO SMART 10 PLUS",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://welectronics.com/images/stories/virtuemart/product/Infinix%20Smart%2010%20Plus%20black96.jpg",
+      "source_page": "https://welectronics.com/shop/gsm-phones/infinix-smart-10-plus-x6725b_c-128gb-8gb-ram-gsm-unlocked-phone-unisoc-t7250-detail",
+      "source_name": "Welectronics",
+      "status": "verified"
     },
     {
       "model": "INFINIX HOT 60",
@@ -336,10 +336,10 @@
     {
       "model": "SAM F41",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://i.gadgets360cdn.com/large/samsung_galaxy_f41_image_1602163095832.jpg?downsize=400%3A%2A",
+      "source_page": "https://www.gadgets360.com/mobiles/news/samsung-f41-price-in-india-rs-16999-launch-sale-date-october-16-flipkart-specifications-galaxy-2307219",
+      "source_name": "Gadgets 360",
+      "status": "verified"
     },
     {
       "model": "VI T1 PRO 5G",
@@ -352,10 +352,10 @@
     {
       "model": "TEC PHANTOM 9",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://mobera.in/cdn/shop/products/Tecno_Phantom_9.jpg?v=1707133610",
+      "source_page": "https://mobera.in/products/tecno-phantom-9-mobile-screen-guard",
+      "source_name": "MobERA",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A51",
@@ -480,18 +480,18 @@
     {
       "model": "VI V11I",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1542015960943/7519bd3973403be5c035c5f642329041.png",
+      "source_page": "https://www.vivo.com/my/product/productSpecification?id=58",
+      "source_name": "vivo Malaysia official",
+      "status": "verified"
     },
     {
       "model": "VI U1",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://wwwstatic.vivo.com.cn/vivoportal/files/image/detail/20190216/8bd7409fca9411b21df202a0c6d16648.png",
+      "source_page": "https://www.vivo.com.cn/vivo/param/u1",
+      "source_name": "vivo China official",
+      "status": "verified"
     },
     {
       "model": "OP A5S",
@@ -520,10 +520,10 @@
     {
       "model": "OP A12S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://mobilebazar.com.bd/assets/img/Oppo-A12s.jpg",
+      "source_page": "https://www.mobilebazar.com.bd/oppo/oppo-a12s/",
+      "source_name": "MobileBazar",
+      "status": "verified"
     },
     {
       "model": "OP A11K",
