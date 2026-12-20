@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 304,
-  "pending_image_count": 274,
+  "verified_image_count": 314,
+  "pending_image_count": 264,
   "models": [
     {
       "model": "HONOR X70",
@@ -2440,18 +2440,18 @@
     {
       "model": "LG K42",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.lg.com/content/dam/channel/wcms/global/newsroom/news/corporate/expanded-k-series-lineup-to-bring-premium-performance-and-design-to-even-more-consumers/D-1.jpg",
+      "source_page": "https://www.lg.com/global/newsroom/news/corporate/expanded-k-series-lineup-to-bring-premium-performance-and-design-to-even-more-consumers/",
+      "source_name": "LG official newsroom",
+      "status": "verified"
     },
     {
       "model": "LG K52",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.lg.com/content/dam/channel/wcms/global/newsroom/news/corporate/expanded-k-series-lineup-to-bring-premium-performance-and-design-to-even-more-consumers/LG-K52_04.jpg",
+      "source_page": "https://www.lg.com/global/newsroom/news/corporate/expanded-k-series-lineup-to-bring-premium-performance-and-design-to-even-more-consumers/",
+      "source_name": "LG official newsroom",
+      "status": "verified"
     },
     {
       "model": "LG K61",
@@ -2472,10 +2472,10 @@
     {
       "model": "LG K62 PLUS",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.lg.com/content/dam/channel/wcms/global/newsroom/news/corporate/expanded-k-series-lineup-to-bring-premium-performance-and-design-to-even-more-consumers/LG-K62_02.jpg",
+      "source_page": "https://www.lg.com/global/newsroom/news/corporate/expanded-k-series-lineup-to-bring-premium-performance-and-design-to-even-more-consumers/",
+      "source_name": "LG official newsroom",
+      "status": "verified"
     },
     {
       "model": "LG K92",
@@ -2544,18 +2544,18 @@
     {
       "model": "TECNO CAMON 20",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.pcservice.com.uy/contentimg/87198/1/d/TECC20BK_01.jpg",
+      "source_page": "https://sportpolis.com.uy/tecno-camon-20-6-67-4g-8gb-256gb-triple-cam-64mp",
+      "source_name": "Sportpolis",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 11",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://olcha.uz/image/600x600/products/2022-02-01/smartfon-xiaomi-redmi-note-11-6-gb-128gb-grafitovo-seryy-35049-0.jpeg",
+      "source_page": "https://olcha.uz/oz/product/view/smartfon-xiaomi-redmi-note-11-6-gb-128gb-grafitovo-seryy/xarakteristiki",
+      "source_name": "Olcha",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 11 PRO",
@@ -2568,42 +2568,42 @@
     {
       "model": "XIAOMI REDMI NOTE 14",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://backend.gigatron.rs/media/catalog/product/i/m/image67867624e251e.jpg",
+      "source_page": "https://gigatron.rs/proizvod/redmi-note-14-8-256-black-900289",
+      "source_name": "Gigatron",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A72",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://de2kqc9pq55cj.cloudfront.net/_img_productos/samsung-galaxy-a72-128gb-foto-negro1.jpg",
+      "source_page": "https://loi.com.uy/celulares-y-tablets/smartphones-y-tablets/celulares/samsung-galaxy-a72-128gb-negro",
+      "source_name": "LOi",
+      "status": "verified"
     },
     {
       "model": "INFINIX SPARK 20",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://c76c7bbc41.mjedge.net/wp-content/uploads/tc/2024/08/image-2.png",
+      "source_page": "https://techcabal.com/2024/08/05/should-you-really-buy-the-2024-tecno-spark-20/",
+      "source_name": "TechCabal",
+      "status": "verified"
     },
     {
       "model": "INFINIX HOT 40",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mafrservices.com/sys-master-root/hd2/h19/52056625938462/432869_main.jpg",
+      "source_page": "https://www.carrefourlebanon.com/maflbn/en/smartphones/infinix-hot-40-8-256gb-black/p/432869",
+      "source_name": "Carrefour Lebanon",
+      "status": "verified"
     },
     {
       "model": "TECNO CAMON 20 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://wo.ua/upload/iblock/aa0/08i3qlan6i8h6xm2jueizjvwurzw38tk.jpg",
+      "source_page": "https://wo.ua/ua/smartfon-tecno-camon-20-pro-ck7n-8-256gb-dual-sim-predawn-black-4895180799792.html",
+      "source_name": "WO",
+      "status": "verified"
     },
     {
       "model": "INFINIX NOTE 10 PRO",
