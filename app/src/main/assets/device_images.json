@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 171,
-  "pending_image_count": 407,
+  "verified_image_count": 177,
+  "pending_image_count": 401,
   "models": [
     {
       "model": "HONOR X70",
@@ -648,10 +648,10 @@
     {
       "model": "REALME 7I",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.nguyenkimmall.com/images/detailed/689/10047524-dien-thoai-realme-7i-xanh-cuc-bang-1.jpg",
+      "source_page": "https://www.nguyenkim.com/dien-thoai-realme-7i-xanh-cuc-bang.html",
+      "source_name": "Nguyen Kim",
+      "status": "verified"
     },
     {
       "model": "REALME 8I",
@@ -688,10 +688,10 @@
     {
       "model": "REALME 9SE 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://images.fonearena.com/blog/wp-content/uploads/2022/03/realme-9-5G-Speed-Edition-1024x983.jpg",
+      "source_page": "https://www.fonearena.com/blog/358331/realme-9-5g-speed-edition-price-india-specifications.html",
+      "source_name": "FoneArena",
+      "status": "verified"
     },
     {
       "model": "REALME C17",
@@ -1032,10 +1032,10 @@
     {
       "model": "HUAWEI Y60",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://static.jazp.com/uploads_700x600/202110/d1851cc8915d112e9658bf2b4fec8e55.jpeg",
+      "source_page": "https://uae.jazp.com/ae-en/Huawei-Nova-Y60-4GB-RAM-64GB-4G-Crush-Green/p/99925",
+      "source_name": "Jazp",
+      "status": "verified"
     },
     {
       "model": "HUAWEI NOVA Y60",
@@ -1272,10 +1272,10 @@
     {
       "model": "HUAWEI Y9",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://static-data2.manualslib.com/product-images/448/1791822/huawei-y9-2019-cell-phone.jpg",
+      "source_page": "https://www.manualslib.com/manual/1791822/Huawei-Y9-2019.html?page=16",
+      "source_name": "ManualsLib",
+      "status": "verified"
     },
     {
       "model": "HONOR 8X",
@@ -1536,18 +1536,18 @@
     {
       "model": "XIAOMI REDMI NOTE 13 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.webshopapp.com/shops/256009/files/447249219/xiaomi-xiaomi-redmi-note-13-5g-8gb-256gb.jpg",
+      "source_page": "https://www.techpunt.nl/en/xiaomi-redmi-note-13-5g-8gb-256gb.html",
+      "source_name": "TechPunt",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 13 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://oneclick.com.py/upload/produtos/06908088e6e30145fa475f000388a8ce.jpg",
+      "source_page": "https://oneclick.com.py/product/cod-46527-desc-smartphone-xiaomi-redmi-note-13-pro-eu-8-256gb-tela-6-67-cam-200-8-2mp-android-13-midnight-black-global",
+      "source_name": "One Click",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO X6",
