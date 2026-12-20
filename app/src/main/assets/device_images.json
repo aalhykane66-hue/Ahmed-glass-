@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 321,
-  "pending_image_count": 257,
+  "verified_image_count": 328,
+  "pending_image_count": 250,
   "models": [
     {
       "model": "HONOR X70",
@@ -2680,10 +2680,10 @@
     {
       "model": "HONOR X7D",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://electrosalam.ma/cdn/shop/files/120N_2.png?v=1762951081&width=1080",
+      "source_page": "https://electrosalam.ma/products/honor-x7d-8-256neuf-boite-fermee",
+      "source_name": "Electro Salam",
+      "status": "verified"
     },
     {
       "model": "HONOR 200 SMART",
@@ -2712,26 +2712,26 @@
     {
       "model": "TECNO CAMON 30",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://d13pvy8xd75yde.cloudfront.net/global/phones/camon/camon30/20231031.png",
+      "source_page": "https://www.tecno-mobile.com/pak/phones/tech-specs/techspecs/camon-30/",
+      "source_name": "TECNO official",
+      "status": "verified"
     },
     {
       "model": "TECNO CAMON 40",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mobilecity.vn/mobilecity-vn/images/2025/04/tecno-camon-40-trang-song-bang.jpg.webp",
+      "source_page": "https://mobilecity.vn/dien-thoai/tecno-camon-40-amoled-120hz-ai.html",
+      "source_name": "MobileCity",
+      "status": "verified"
     },
     {
       "model": "INFINIX NOTE 40",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://pimcdn.sharafdg.com/cdn-cgi/image/width%3D1000%2Cheight%3D1000%2Cfit%3Dpad%2Cformat%3Dwebp%2Cquality%3D70/images/S400888021_1?1742554013%3Fg=0",
+      "source_page": "https://oman.sharafdg.com/product/infinix-note-40-256gb-obsidian-black-4g-smartphone/",
+      "source_name": "Sharaf DG",
+      "status": "verified"
     },
     {
       "model": "INFINIX POVA 6 PRO",
@@ -2744,10 +2744,10 @@
     {
       "model": "INFINIX NOTE 50 4G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/98/MTA-181823290/infinix_infinix_note_50_4g_-_8gb-256gb_full02_h6ipxxlc.jpg",
+      "source_page": "https://www.blibli.com/p/infinix-note-50-4g-8gb-256gb/ps--KOA-24969-02530",
+      "source_name": "Blibli",
+      "status": "verified"
     },
     {
       "model": "INFINIX NOTE 50 PRO 4G",
@@ -2760,18 +2760,18 @@
     {
       "model": "INFINIX GT 20 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mobilecity.vn/mobilecity-vn/images/2024/05/infinix-gt20-pro-5g-mecha-blue.jpg",
+      "source_page": "https://mobilecity.vn/dien-thoai/infinix-gt-20-pro-5g-dimensity-8200-ultimate.html",
+      "source_name": "MobileCity",
+      "status": "verified"
     },
     {
       "model": "REALME 12",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.notebookcheck.org/uploads/tx_nbc2/realme_12_4G.jpg",
+      "source_page": "https://www.notebookcheck.org/Realme-12-4G.889152.0.html",
+      "source_name": "Notebookcheck",
+      "status": "verified"
     },
     {
       "model": "REALME 13",
