@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "description": "Verified image sources for AHMED GLASS phone models. Images are front-and-back product pairs; add further models only after exact model verification.",
+  "models": [
+    {
+      "model": "HONOR X70",
+      "image_type": "front_back_pair",
+      "image_url": "https://hshop.honorfile.com/pimages/product/6936520873876/800_800_7DF6CE94AD0AE76BDD5931BD7CB1C56324C00282502C8532mp.png",
+      "source_page": "https://www.honor.com/cn/m/product/10086529890796.html",
+      "source_name": "HONOR official store",
+      "status": "verified"
+    },
+    {
+      "model": "HONOR X9C",
+      "image_type": "front_back_pair",
+      "image_url": "https://www.honor.com/content/dam/honor/me-ar/product-list/smartphone/honor-x9c/honor-x9c-cyan.png",
+      "source_page": "https://www.honor.com/mea-ar/support/product-manual/",
+      "source_name": "HONOR official site",
+      "status": "verified"
+    },
+    {
+      "model": "HONOR GT PRO",
+      "image_type": "front_back_pair",
+      "image_url": "https://cdn.mobilecity.vn/mobilecity-vn/images/2025/04/honor-gt-pro-den.jpg",
+      "source_page": "https://mobilecity.vn/dien-thoai/honor-gt-pro-sieu-manh.html",
+      "source_name": "MobileCity product catalogue",
+      "status": "verified"
+    }
+  ]
+}
