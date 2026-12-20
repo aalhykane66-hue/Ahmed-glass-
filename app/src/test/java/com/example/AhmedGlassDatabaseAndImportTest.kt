@@ -205,6 +205,25 @@ class AhmedGlassDatabaseAndImportTest {
             verificationNote = ""
         ).getOrThrow()
 
+        val existingBaseGroupId = repository.saveGroup(
+            existingId = null,
+            code = "C1-ALL",
+            name = "مجموعة موجودة مسبقاً",
+            screenSizeInch = "",
+            dimensionsMm = "",
+            glassShape = "",
+            notes = ""
+        ).getOrThrow()
+        repository.savePhone(
+            existingId = null,
+            brand = "HONOR",
+            modelName = "X70",
+            aliases = "",
+            groupId = existingBaseGroupId,
+            isVerified = true,
+            verificationNote = ""
+        ).getOrThrow()
+
         val context = ApplicationProvider.getApplicationContext<Context>()
         val preview = context.assets.open("cartons_inventory-v2.json").use { input ->
             transferManager.parseAndValidateJson(input).getOrThrow()
@@ -213,7 +232,8 @@ class AhmedGlassDatabaseAndImportTest {
         assertEquals(1148, preview.totalRowsRead)
         assertEquals(0, preview.invalidRows.size)
         assertEquals(60, preview.standaloneGroups.size)
-        assertEquals(1143, preview.newModels.size)
+        assertEquals(1142, preview.newModels.size)
+        assertEquals(1, preview.duplicateExistingModels.size)
         assertEquals(5, preview.duplicateInFileCount)
 
         val execution = transferManager.commitImport(
@@ -231,6 +251,7 @@ class AhmedGlassDatabaseAndImportTest {
         assertEquals(60, stats.totalGroups)
         assertEquals(578, stats.verifiedModels)
         assertTrue(repository.searchPhones("OLD CUSTOM MODEL").first().isEmpty())
+        assertEquals(1, repository.searchPhones("HONOR X70").first().size)
 
         // HONOR X7B is intentionally present in two separate cartons/groups.
         val repeatedModel = repository.searchPhones("HONOR X7B").first()
