@@ -196,8 +196,8 @@ fun SearchScreen(
                     verticalAlignment = Alignment.CenterVertically
                 ) {
                     Text(
-                        text = if (query.isBlank()) "نتائج قاعدة البيانات (${results.size})"
-                        else "النتائج المطابقة (${results.size})",
+                        text = if (query.isBlank()) "نتائج قاعدة البيانات (${uniqueResults.size})"
+                        else "النتائج المطابقة (${uniqueResults.size})",
                         style = MaterialTheme.typography.labelLarge,
                         color = GlassTextSecondary
                     )
