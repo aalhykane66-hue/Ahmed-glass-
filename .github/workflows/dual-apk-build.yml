@@ -9,6 +9,8 @@ on:
       - feature/device-photo-gallery
     paths:
       - 'app/**'
+      - 'data/device_images.json'
+      - 'app/src/main/assets/device_images.json'
       - 'gradle/**'
       - 'build.gradle.kts'
       - 'settings.gradle.kts'
