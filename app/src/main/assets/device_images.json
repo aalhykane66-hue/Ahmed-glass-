@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 285,
-  "pending_image_count": 293,
+  "verified_image_count": 289,
+  "pending_image_count": 289,
   "models": [
     {
       "model": "HONOR X70",
@@ -2272,10 +2272,10 @@
     {
       "model": "XIAOMI BLACK SHARK 4S PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.tgdd.vn/Products/Images/42/252229/xiaomi-black-shark-4s-pro-1-600x600.jpg",
+      "source_page": "https://www.thegioididong.com/dtdd/xiaomi-black-shark-4s-pro",
+      "source_name": "The Gioi Di Dong",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO X4 PRO",
@@ -2288,10 +2288,10 @@
     {
       "model": "XIAOMI POCO F2 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.beebom.com/mobile/poco-f2-pro-front-and-back-2.png",
+      "source_page": "https://gadgets.beebom.com/mobile/poco-f2-pro",
+      "source_name": "Beebom Gadgets",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO F3",
@@ -2312,10 +2312,10 @@
     {
       "model": "XIAOMI POCO M2 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.mobiledokan.co/wp-content/uploads/2020/07/Xiaomi-Poco-M2-Pro-Green-and-Greener.jpg",
+      "source_page": "https://www.mobiledokan.co/product/xiaomi-poco-m2-pro/",
+      "source_name": "MobileDokan",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO M4 PRO 5G",
@@ -2328,10 +2328,10 @@
     {
       "model": "XIAOMI POCO M7 PRO 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://image.coolblue.nl/500x500/products/2166553",
+      "source_page": "https://www.coolblue.nl/product/962097/poco-m7-pro-256gb-zilver-5g.html",
+      "source_name": "Coolblue",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO X2",
