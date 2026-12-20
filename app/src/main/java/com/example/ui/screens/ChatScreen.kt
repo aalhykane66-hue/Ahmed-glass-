@@ -128,7 +128,7 @@ fun ChatScreen(chatViewModel: ChatViewModel = viewModel()) {
                         state.downloading -> {
                             Row(verticalAlignment = Alignment.CenterVertically) {
                                 CircularProgressIndicator(
-                                    progress = { state.downloadProgress / 100f },
+                                    progress = state.downloadProgress / 100f,
                                     modifier = Modifier.size(28.dp),
                                     strokeWidth = 3.dp
                                 )
