@@ -12,6 +12,7 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
 import com.example.data.transfer.DataTransferManager
+import com.example.util.SearchNormalizer
 
 @Database(
     entities = [CompatibilityGroupEntity::class, PhoneModelEntity::class],
@@ -68,6 +69,19 @@ abstract class AppDatabase : RoomDatabase() {
                             if (preferences.getBoolean(KEY_APPROVED_CARTONS_IMPORTED, false)) return@launch
 
                             try {
+                                val dao = dbInstance.glassCompatibilityDao()
+                                // Rebuild identity/search keys using the current normalizer.
+                                // The plus sign is significant in model names such as Redmi K40 Pro+.
+                                dao.getAllPhonesOnce().forEach { phone ->
+                                    val refreshed = phone.copy(
+                                        normalizedBrand = SearchNormalizer.normalizeSpaced(phone.brand),
+                                        normalizedModel = SearchNormalizer.normalizeSpaced(phone.modelName),
+                                        identityKey = SearchNormalizer.buildIdentityKey(phone.brand, phone.modelName),
+                                        searchBlob = SearchNormalizer.buildSearchBlob(phone.brand, phone.modelName, phone.aliases)
+                                    )
+                                    if (refreshed != phone) dao.updatePhone(refreshed)
+                                }
+
                                 val transferManager = DataTransferManager(dbInstance)
                                 val preview = appContext.assets.open(APPROVED_CARTONS_ASSET).use { input ->
                                     transferManager.parseAndValidateJson(input).getOrThrow()
