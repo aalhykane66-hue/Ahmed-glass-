@@ -166,7 +166,7 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
                 conversation = loaded.createConversation(
                     ConversationConfig(
                         systemInstruction = Contents.of(SYSTEM_INSTRUCTION),
-                        initialMessages = _state.value.messages.map {
+                        initialMessages = _state.value.messages.takeLast(20).map {
                             if (it.role == "user") Message.user(it.text) else Message.model(it.text)
                         }
                     )
@@ -199,6 +199,18 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
             saveHistory(updated)
             val response = StringBuilder()
             try {
+                if (updated.size > 40) {
+                    val previousConversation = conversation
+                    conversation = engine?.createConversation(
+                        ConversationConfig(
+                            systemInstruction = Contents.of(SYSTEM_INSTRUCTION),
+                            initialMessages = updated.dropLast(1).takeLast(20).map {
+                                if (it.role == "user") Message.user(it.text) else Message.model(it.text)
+                            }
+                        )
+                    )
+                    previousConversation?.close()
+                }
                 val databaseContext = buildDatabaseContext(text)
                 val prompt = when {
                     databaseContext != null -> "$databaseContext\n\nسؤال المستخدم: $text"
