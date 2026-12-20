@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 80,
-  "pending_image_count": 498,
+  "verified_image_count": 88,
+  "pending_image_count": 490,
   "models": [
     {
       "model": "HONOR X70",
@@ -720,18 +720,18 @@
     {
       "model": "OPPO A92S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://genk.mediacdn.vn/139269124445442048/2020/4/18/photo-1-15871936928201943964614.jpg",
+      "source_page": "https://genk.vn/oppo-a92s-ra-mat-mediatek-dimensity-800-ho-tro-5g-4-camera-sau-man-hinh-120hz-gia-tu-73-trieu-dong-20200418155242964.chn",
+      "source_name": "GenK",
+      "status": "verified"
     },
     {
       "model": "OPPO A76",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.jiostore.online/v2/jmd-asp/jdprod/wrkr/products/pictures/item/free/original/oppo/492849462/0/cp2Q2YJFpK-TNoTF0gvUj-OPPO-A76-Smartphone-492849462-i-1-1200Wx1200H.jpeg",
+      "source_page": "https://www.reliancedigital.in/product/oppo-a76-128-gb-6-gb-ram-glowing-black-smartphone-l0vc3j",
+      "source_name": "Reliance Digital",
+      "status": "verified"
     },
     {
       "model": "OPPO A11S",
@@ -824,34 +824,34 @@
     {
       "model": "TECNO SPARK 20",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://filterfree.ng/img/phones/tecno-spark-20/gravity-black.webp",
+      "source_page": "https://filterfree.ng/phones/tecno-spark-20/",
+      "source_name": "FilterFree",
+      "status": "verified"
     },
     {
       "model": "TECNO SPARK 20C",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://tecnomobile.pk/cdn/shop/files/TecnoSpark20C_grande.webp?v=1704216531",
+      "source_page": "https://tecnomobile.pk/products/tecno-spark-20c",
+      "source_name": "TECNO Mobile Pakistan",
+      "status": "verified"
     },
     {
       "model": "TECNO SPARK GO 2024",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.pakmobizone.pk/wp-content/uploads/2023/12/Tecno-Spark-Go-2024-Gravity-Black-1.png",
+      "source_page": "https://www.pakmobizone.pk/mobile-phone/tecno-spark-go-2024-gravity-black-64gb-4gb/",
+      "source_name": "PakMobiZone",
+      "status": "verified"
     },
     {
       "model": "INFINIX X6525",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://bestpricegh.com/cdn/shop/files/Frame1_28502de0-65bd-4a14-a2c4-b872c94caf35_2048x2048.png?v=1708521505",
+      "source_page": "https://bestpricegh.com/products/infinix-x6525-smart-8-64gb-3gb-ram",
+      "source_name": "BestPrice Ghana",
+      "status": "verified"
     },
     {
       "model": "INFINIX X655",
@@ -872,18 +872,18 @@
     {
       "model": "INFINIX SMART 8 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://ak-asset.jarir.com/akeneo-prod/asset/d/e/2/f/de2fbe73d50f4555d1d6032873744e44d31309fb_641139.jpg",
+      "source_page": "https://www.jarir.com/qa-en/infinix-smart-8-pro-smartphones-641139.html",
+      "source_name": "Jarir Bookstore",
+      "status": "verified"
     },
     {
       "model": "INFINIX SMART 8 PLUS",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://fhilmart.com/wp-content/uploads/2024/06/infinix-smart-8-plus.jpeg",
+      "source_page": "https://fhilmart.com/product/infinix-smart-8-plus-4gb-128gb/",
+      "source_name": "Fhilmart",
+      "status": "verified"
     },
     {
       "model": "INFINIX SMART 8 HD",
