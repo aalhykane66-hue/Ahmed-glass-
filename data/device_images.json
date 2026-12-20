@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 423,
-  "pending_image_count": 155,
+  "verified_image_count": 430,
+  "pending_image_count": 148,
   "models": [
     {
       "model": "HONOR X70",
@@ -3584,10 +3584,10 @@
     {
       "model": "REALME C67",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://bizweb.dktcdn.net/100/461/018/products/realme-c67-green-thumb-600x600-647aece7-f79f-42f2-87e4-e0fbc831c6e5.jpg?v=1702957894823",
+      "source_page": "https://didongvu.com/realme-c67-256gb",
+      "source_name": "DiDongVu",
+      "status": "verified"
     },
     {
       "model": "REALME C71",
@@ -3616,10 +3616,10 @@
     {
       "model": "OPPO A3",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.mobileana.com/wp-content/uploads/2024/08/Oppo-A3-4G-Purple.webp",
+      "source_page": "https://www.mobileana.com/oppo-a3-4g/",
+      "source_name": "MobileAna",
+      "status": "verified"
     },
     {
       "model": "OPPO A3X",
@@ -3664,26 +3664,26 @@
     {
       "model": "OPPO A5I",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://itmag.kz/upload/iblock/444/14/product_image_125414_1383238.jpg",
+      "source_page": "https://itmag.kz/p/125414-smartfon-oppo-a5i-4-128gb-starry-purple/",
+      "source_name": "ITMag",
+      "status": "verified"
     },
     {
       "model": "OPPO A5X",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.oppostore.com.au/cdn/shop/files/1.OPPOA5x_Productimages_MidnightBlue_Front_Back-Withoutlogo_PNG_20250325_f9fcd01f-9c60-46a7-8576-85a9ae84914c.png?v=1752555462&width=700",
+      "source_page": "https://www.oppostore.com.au/products/a5x",
+      "source_name": "OPPO Store Australia",
+      "status": "verified"
     },
     {
       "model": "OPPO A60",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.new-brz.net/app/public/models/A60-8-256GBBL/large/j/240806160043619166.jpg",
+      "source_page": "https://breezy.ua/smartphone/oppo-a60-256-gb-ripple-blue-a60-8256gbbl",
+      "source_name": "Breezy",
+      "status": "verified"
     },
     {
       "model": "OPPO A79",
@@ -3696,18 +3696,18 @@
     {
       "model": "OPPO A80",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://res.plaisio.gr/image/upload/d_Shared%3ANotFound%3Aproduct-notfound.jpg/Shared/Product/Images/4611616",
+      "source_page": "https://www.plaisio.gr/product/tilefonia-tablet-wearables/tilefona/smartphones/oppo-a80-8-256gb-5g-starry-black_4611616",
+      "source_name": "Plaisio",
+      "status": "verified"
     },
     {
       "model": "OPPO A98",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.media.amplience.net/i/xcite/542559-01",
+      "source_page": "https://www.xcite.com/ar-KW/oppo-a98-5g-8gb-ram-256gb-phone-cool-black/p",
+      "source_name": "Xcite",
+      "status": "verified"
     },
     {
       "model": "MOTOROLA G05",
