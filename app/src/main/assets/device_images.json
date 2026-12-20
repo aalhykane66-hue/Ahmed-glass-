@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 270,
-  "pending_image_count": 308,
+  "verified_image_count": 277,
+  "pending_image_count": 301,
   "models": [
     {
       "model": "HONOR X70",
@@ -2184,10 +2184,10 @@
     {
       "model": "XIAOMI 11T",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://chobs.mistoremx.com/data/gallery_album/156/original_img/1636678924818253052.webp",
+      "source_page": "https://mistoremx.com/goods.php?id=748",
+      "source_name": "Mi Store Mexico",
+      "status": "verified"
     },
     {
       "model": "XIAOMI 11T PRO",
@@ -2280,10 +2280,10 @@
     {
       "model": "XIAOMI POCO X4 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://i01.appmifile.com/v1/MI_18455B3E4DA706226CF7535A58E875F0267/pms_1646052496.20941902.png",
+      "source_page": "https://www.mi.com/tr/product/poco-x4-pro-5g/specs/",
+      "source_name": "Xiaomi official",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO F2 PRO",
@@ -2296,18 +2296,18 @@
     {
       "model": "XIAOMI POCO F3",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.ksyru0-fusion.fds.api.mi-img.com/b2c-mishop-pms/pms_1650510759.44997819.png",
+      "source_page": "https://www.po.co/ru/poco-f3/",
+      "source_name": "POCO official",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO F4 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://hifimediastore.com/cdn/shop/files/128GB_Plata_Moonlight_Silver_Dual_SIM_22021211RG_-_Hifi_Media_Store-1000836.jpg?v=1719096526&width=1200",
+      "source_page": "https://hifimediastore.com/en/products/xiaomi-poco-f4-5g-6gb-128gb-silver-moonlight-dual-sim-22021211rg-1",
+      "source_name": "Hifi Media Store",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO M2 PRO",
@@ -2320,10 +2320,10 @@
     {
       "model": "XIAOMI POCO M4 PRO 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.idealo.com/folder/Product/201695/4/201695453/s4_produktbild_max/xiaomi-poco-m4-pro-5g-128-go-noir.jpg",
+      "source_page": "https://www.idealo.fr/prix/201690861/xiaomi-poco-m4-pro-5g.html",
+      "source_name": "Idealo",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO M7 PRO 5G",
@@ -2336,18 +2336,18 @@
     {
       "model": "XIAOMI POCO X2",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.beebom.com/mobile/poco-x2-front-back-1.png",
+      "source_page": "https://gadgets.beebom.com/mobile/poco-x2",
+      "source_name": "Beebom Gadgets",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO X3",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.shopify.com/s/files/1/0231/3627/2464/products/POCO-X3-Product-Images-Blue.png?v=1628535740",
+      "source_page": "https://mistore.pk/products/poco-x3",
+      "source_name": "MiStore.pk",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO X3 GT",
