@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 106,
-  "pending_image_count": 472,
+  "verified_image_count": 111,
+  "pending_image_count": 467,
   "models": [
     {
       "model": "HONOR X70",
@@ -1024,10 +1024,10 @@
     {
       "model": "INFINIX NOTE 30I",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://api.2droida.ru/storage/products/4de076364d4f754b75b2e03120ec4bf0/2903/infinix-note-30i-8-128gb-obsidian-black--chernyy--ru-935803.jpg",
+      "source_page": "https://2droida.ru/product/infinix-note-30i-8-128gb-obsidian-black-chernyy-ru",
+      "source_name": "2DROIDA",
+      "status": "verified"
     },
     {
       "model": "HUAWEI Y60",
@@ -1040,18 +1040,18 @@
     {
       "model": "HUAWEI NOVA Y60",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://static.jazp.com/uploads_700x600/202110/d1851cc8915d112e9658bf2b4fec8e55.jpeg",
+      "source_page": "https://uae.jazp.com/ae-en/Huawei-Nova-Y60-4GB-RAM-64GB-4G-Crush-Green/p/99925",
+      "source_name": "Jazp",
+      "status": "verified"
     },
     {
       "model": "TECNO POVA 4 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://d13pvy8xd75yde.cloudfront.net/global/phones/pova4pro/yin.png",
+      "source_page": "https://www.tecno-mobile.com/id/phones/tech-specs/techspecs/pova-4-pro-3/",
+      "source_name": "TECNO official",
+      "status": "verified"
     },
     {
       "model": "REALME 14C",
@@ -1080,10 +1080,10 @@
     {
       "model": "OPPO A3 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.salla.sa/Brxezq/23e56fbb-ee8b-4c27-b4cf-04b63d630991-1000x1000-cyg7yrWXR83MUroJ60PHSFcbtCwhXMqSmKJuct6y.png",
+      "source_page": "https://naghamstore.sa/oppo-a3-pro/p120410653",
+      "source_name": "Nagham Store",
+      "status": "verified"
     },
     {
       "model": "OPPO A4",
@@ -1096,10 +1096,10 @@
     {
       "model": "OPPO A5 4G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.electronichouseegypt.com/cdn/shop/files/Oppo-A5-Dual-Sim-128GB6GB-Ram4G_5449_1.webp?v=1757758559",
+      "source_page": "https://www.electronichouseegypt.com/products/oppo-a5-256gb-8gb-ram-4g-lte-dual-sim-aurora-green",
+      "source_name": "Electronic House",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO C71",
