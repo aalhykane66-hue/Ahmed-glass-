@@ -6,6 +6,7 @@ import android.content.Context
 import android.net.Uri
 import android.os.Environment
 import androidx.lifecycle.AndroidViewModel
+import com.example.AhmedGlassApplication
 import com.google.ai.edge.litertlm.Backend
 import com.google.ai.edge.litertlm.Contents
 import com.google.ai.edge.litertlm.Conversation
@@ -197,7 +198,14 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
             saveHistory(updated)
             val response = StringBuilder()
             try {
-                checkNotNull(conversation).sendMessageAsync(text).collect { chunk ->
+                val databaseContext = buildDatabaseContext(text)
+                val prompt = when {
+                    databaseContext != null -> "$databaseContext\\n\\nسؤال المستخدم: $text"
+                    isCompatibilityQuestion(text) ->
+                        "لم أعثر على موديل مطابق في قاعدة البيانات المحلية الحالية. لا تخمّن توافقاً من خارج البيانات. سؤال المستخدم: $text"
+                    else -> text
+                }
+                checkNotNull(conversation).sendMessageAsync(prompt).collect { chunk ->
                     response.append(chunk.toString())
                     _state.update { it.copy(streamingText = response.toString()) }
                 }
@@ -228,6 +236,61 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
             saveHistory(emptyList())
         }
     }
+
+    private suspend fun buildDatabaseContext(question: String): String? {
+        val dao = (app as AhmedGlassApplication).database.glassCompatibilityDao()
+        val phones = dao.getAllPhonesOnce()
+        val groups = dao.getAllGroupsOnce()
+        val compactQuestion = compactForMatch(question)
+        val mentioned = phones.filter { phone ->
+            val candidates = buildList {
+                add(phone.modelName)
+                add("${phone.brand} ${phone.modelName}")
+                addAll(phone.aliases.split(',', ';', '/', '|'))
+            }
+            candidates.any { candidate ->
+                val compactCandidate = compactForMatch(candidate)
+                compactCandidate.length >= 3 && compactQuestion.contains(compactCandidate)
+            }
+        }
+        if (mentioned.isEmpty()) return null
+
+        val matchedGroupIds = mentioned.mapNotNull { it.groupId }.toSet()
+        val relevantPhones = (
+            phones.filter { it.groupId != null && it.groupId in matchedGroupIds } +
+                mentioned.filter { it.groupId == null }
+            ).distinctBy { it.id }
+        val groupById = groups.associateBy { it.id }
+
+        return buildString {
+            appendLine("بيانات مرجعية مستخرجة مباشرة من قاعدة بيانات AHMED GLASS المحلية:")
+            relevantPhones.groupBy { it.groupId }.forEach { (groupId, members) ->
+                if (groupId == null) {
+                    appendLine("موديلات غير مربوطة بمجموعة توافق:")
+                } else {
+                    val group = groupById[groupId]
+                    appendLine("مجموعة التوافق: ${group?.code ?: groupId} - ${group?.name.orEmpty()}")
+                }
+                members.forEach { phone ->
+                    val verification = if (phone.isVerified) "مؤكد" else "غير مؤكد"
+                    appendLine("- ${phone.brand} ${phone.modelName} (حالة التسجيل: $verification)")
+                }
+            }
+            appendLine("قاعدة مهمة: التوافق يكون فقط بين الموديلات الموجودة داخل مجموعة التوافق نفسها. المجموعات المختلفة غير متوافقة مع بعضها حتى لو كانت ضمن الكارتونة نفسها.")
+            appendLine("لا تستنتج توافقاً بين مجموعتين مختلفتين، ولا تضف موديلات غير موجودة في البيانات أعلاه.")
+        }
+    }
+
+    private fun isCompatibilityQuestion(question: String): Boolean {
+        val value = question.lowercase()
+        return listOf(
+            "توافق", "متوافق", "الكارتون", "كارتون", "كارتونة",
+            "الگلاس", "گلاس", "glass", "compatible", "compatibility"
+        ).any { value.contains(it) }
+    }
+
+    private fun compactForMatch(value: String): String =
+        value.lowercase().filter { it.isLetterOrDigit() }
 
     private fun readHistory(): List<AssistantMessage> = try {
         val json = JSONArray(preferences.getString(HISTORY_KEY, "[]"))
