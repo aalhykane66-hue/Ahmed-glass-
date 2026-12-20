@@ -3,7 +3,7 @@
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
   "verified_image_count": 534,
-  "pending_image_count": 12,
+  "pending_image_count": 10,
   "models": [
     {
       "model": "HONOR X70",
@@ -1328,10 +1328,10 @@
     {
       "model": "SAMSUNG A81",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.e-shop.gr/images/TEL/ART2/TEL.092546_1.jpg",
+      "source_page": "https://www.e-shop.gr/kinito-samsung-galaxy-note10-lite-n770-128gb-6gb-aurora-glow-p-TEL.092546",
+      "source_name": "Samsung Galaxy Note10 Lite (early A81 name)",
+      "status": "needs_review"
     },
     {
       "model": "SAMSUNG C55",
@@ -2376,10 +2376,10 @@
     {
       "model": "XIAOMI POCO X4",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.new-brz.net/app/public/models/REDMINOTE11PRO-6128GGR/large/j/230905160014234565.jpg",
+      "source_page": "https://breezy.kz/smartphone/xiaomi-redmi-note-11-pro-128-gb-graphite-grey-redminote11pro-6128ggr",
+      "source_name": "Xiaomi Redmi Note 11 Pro (Poco X4 planned rebrand)",
+      "status": "needs_review"
     },
     {
       "model": "XIAOMI POCO X4 PRO 5G",
@@ -4630,5 +4630,5 @@
       "status": "verified"
     }
   ],
-  "needs_review_image_count": 32
+  "needs_review_image_count": 34
 }
