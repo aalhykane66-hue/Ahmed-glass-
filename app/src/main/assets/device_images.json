@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 410,
-  "pending_image_count": 168,
+  "verified_image_count": 417,
+  "pending_image_count": 161,
   "models": [
     {
       "model": "HONOR X70",
@@ -2128,10 +2128,10 @@
     {
       "model": "REALME GT 5 240W",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://bludiode.com/44297-large_default/realme-gt5-240w-24gb1tb-white.jpg",
+      "source_page": "https://bludiode.com/en/realme/realme-gt5-240w-24gb1tb-white-23728/",
+      "source_name": "BluDiode",
+      "status": "verified"
     },
     {
       "model": "OPPO RENO 13F 4G/5G",
@@ -2480,10 +2480,10 @@
     {
       "model": "LG K92",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://mob4g.com/wp-content/uploads/2020/11/LG-K92-5G.jpg",
+      "source_page": "https://mob4g.com/specs/lg-k92-5g/",
+      "source_name": "Mob4G",
+      "status": "verified"
     },
     {
       "model": "ONEPLUS 3",
@@ -3424,10 +3424,10 @@
     {
       "model": "OPPO A18",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://mymobile.com.au/cdn/shop/files/oppo-a18-cph2591-4g-ram-425456.jpg?v=1765519600&width=1445",
+      "source_page": "https://mymobile.com.au/products/oppo-a18-cph2591-4g-ram-1",
+      "source_name": "MyMobile",
+      "status": "verified"
     },
     {
       "model": "OPPO A5 2020",
@@ -3480,10 +3480,10 @@
     {
       "model": "XIAOMI REDMI A2 PLUS",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://api.priceinkenya.com/media/131399/conversions/redmia2plus-original.webp",
+      "source_page": "https://www.priceinkenya.com/compare/112577-xiaomi-redmi-a2-plus/112578-tecno-pop-7-pro",
+      "source_name": "Price in Kenya",
+      "status": "verified"
     },
     {
       "model": "TECNO KC8",
@@ -3520,10 +3520,10 @@
     {
       "model": "OPPO A57",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.fonezone.ae/cdn/shop/files/oopoa57rg_d68cb331-30d7-4d56-a241-c1a5a829ab49.jpg?v=1691982785&width=1946",
+      "source_page": "https://www.fonezone.ae/products/oppo-a57-dual-sim-64gb-4gb-rose-gold",
+      "source_name": "Fonezone",
+      "status": "verified"
     },
     {
       "model": "REALME 5I",
@@ -3544,18 +3544,18 @@
     {
       "model": "VIVO Y20S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://silamparitv.disway.id/upload/eb7cea46b9519f407d3e3dc0e78406a6.jpeg",
+      "source_page": "https://silamparitv.disway.id/gadget/read/23126/vivo-y20s-ponsel-mid-range-dengan-triple-kamera-canggih-dan-penyimpanan-luas",
+      "source_name": "Silampari TV",
+      "status": "verified"
     },
     {
       "model": "VIVO Y21",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://eu-exstatic-vivofs.vivo.com/8Xa6evfY85lu15Pb/1634135313240/387983283791bd428bf40ae478c72a8c.png",
+      "source_page": "https://www.vivo.com/es/products/param/y21",
+      "source_name": "vivo official",
+      "status": "verified"
     },
     {
       "model": "INFINIX POVA 6",
