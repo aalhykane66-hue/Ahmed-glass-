@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 512,
-  "pending_image_count": 66,
+  "verified_image_count": 520,
+  "pending_image_count": 58,
   "models": [
     {
       "model": "HONOR X70",
@@ -4360,66 +4360,66 @@
     {
       "model": "SAMSUNG A08",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://alsheikhstores.com/cdn/shop/files/Al_Sheikh_Stores_Samsung_A08_4G_LTE_-_Dual_SIM_-_Local_Warranty_-_Dark_Blue.jpg?v=1791276529&width=980",
+      "source_page": "https://alsheikhstores.com/products/samsung-a08-lte",
+      "source_name": "Al Sheikh Stores",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG F05",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.beebom.com/mobile/samsung-galaxy-f05/samsung-galaxy-f05-front-and-back.png",
+      "source_page": "https://gadgets.beebom.com/mobile/samsung-galaxy-f05",
+      "source_name": "Beebom Gadgets",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG F70E",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://static.mobilemasr.com/public/items/69c403aadfb9e_1774453674.png",
+      "source_page": "https://mobilemasr.com/en/guide/samsung-galaxy-f70e",
+      "source_name": "MobileMasr",
+      "status": "verified"
     },
     {
       "model": "VIVO Y19E IND",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://vsprod.vijaysales.com/media/catalog/product/2/3/238942_1_.jpg?fit=bounds&height=500&optimize=medium&width=500",
+      "source_page": "https://www.vijaysales.com/p/238942/vivo-y19e-4g-4gb-ram-64gb-storage-titanium-silver",
+      "source_name": "Vijay Sales",
+      "status": "verified"
     },
     {
       "model": "HONOR X5C",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mafrservices.com/pim-content/UAE/media/product/2262043/1760101807/2262043_main.jpg",
+      "source_page": "https://www.carrefouruae.com/mafuae/en/smartphones/honor-x5c-4-64gb-ds-4g-black/p/2262043",
+      "source_name": "Carrefour UAE",
+      "status": "verified"
     },
     {
       "model": "HONOR PLAY 30 PLUS",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://hshop.honorfile.com/pimages/product/XC6936520802227/800_800_188EB53C48A3EAE773DA3F129233E1916BB86D947050B101mp.png",
+      "source_page": "https://www.honor.com/cn/m/product/10086979278485.html",
+      "source_name": "HONOR official",
+      "status": "verified"
     },
     {
       "model": "HONOR X7",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.media.amplience.net/i/xcite/645098-01?fmt=auto&img404=default&qlt=75&w=2048",
+      "source_page": "https://www.xcite.com/honor-x7-128gb-4gb-ram-phone-blue/p",
+      "source_name": "Xcite",
+      "status": "verified"
     },
     {
       "model": "HONOR X7A",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://de2kqc9pq55cj.cloudfront.net/_img_productos/honor-x7a-128gb-foto-gris1.jpg",
+      "source_page": "https://loi.com.uy/celulares-y-tablets/smartphones-y-tablets/celulares/honor-x7a-128gb-silver",
+      "source_name": "LOi",
+      "status": "verified"
     },
     {
       "model": "HONOR PLAY 10",
