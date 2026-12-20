@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 38,
-  "pending_image_count": 540,
+  "verified_image_count": 46,
+  "pending_image_count": 532,
   "models": [
     {
       "model": "HONOR X70",
@@ -408,10 +408,10 @@
     {
       "model": "VI Y 93",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1561531735258/50c63d49ea942f5927b14bb2ace52c94.jpg",
+      "source_page": "https://www.vivo.com/id/products",
+      "source_name": "vivo official product catalogue",
+      "status": "verified"
     },
     {
       "model": "VI Y 93S",
@@ -424,58 +424,58 @@
     {
       "model": "VI Y 95",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1543819429717/e3edfbfe7e977460ff3d99ca93bfd46a.png",
+      "source_page": "https://www.vivo.com/bd/product/productSpecification?id=191",
+      "source_name": "vivo Bangladesh official",
+      "status": "verified"
     },
     {
       "model": "VI Y 90",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://spec.pk/uploads/2022/10/Y90-1.jpg",
+      "source_page": "https://spec.pk/vivo-y90",
+      "source_name": "Spec.pk",
+      "status": "verified"
     },
     {
       "model": "VI Y 91",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1554955099863/28c9a56b55a31a5cfd42b3ef7813f38a.png",
+      "source_page": "https://www.vivo.com/la/products/param/y91",
+      "source_name": "vivo Laos official",
+      "status": "verified"
     },
     {
       "model": "VI Y 91C",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn-files.kimovil.com/default/0003/04/thumb_203187_default_big.png",
+      "source_page": "https://www.kimovil.com/en/where-to-buy-vivo-y91c",
+      "source_name": "Kimovil",
+      "status": "verified"
     },
     {
       "model": "VI Y 91C 2020",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://img.mobygeek.com/resize/730x-/2020/02/07/vivo-y91c-2020-colours-ab0f.jpg",
+      "source_page": "https://mobygeek.com/mobile/vivo-y91c-2020-silently-arrives-with-helio-p22-soc-4-000mah-battery-11624",
+      "source_name": "MobyGeek",
+      "status": "verified"
     },
     {
       "model": "VI Y 91I(INDIA)",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1544595910271/51f4de98b0d655cafc5491bbb96048c4.png",
+      "source_page": "https://www.vivo.com/th/products",
+      "source_name": "vivo official product catalogue",
+      "status": "verified"
     },
     {
       "model": "VI Y 1S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://asia-exshopstatic-vivofs.vivo.com/KuCZNhz3cVxH4yrP/my/1615532928065/1d9283e4c6042ab2dbc61d2b6d92696a.png_w860-h860.webp",
+      "source_page": "https://mshop.vivo.com/my/product/2041",
+      "source_name": "vivo Official Store",
+      "status": "verified"
     },
     {
       "model": "VI V11I",
