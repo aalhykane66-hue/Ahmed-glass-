@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 54,
-  "pending_image_count": 524,
+  "verified_image_count": 62,
+  "pending_image_count": 516,
   "models": [
     {
       "model": "HONOR X70",
@@ -560,34 +560,34 @@
     {
       "model": "SAM A10",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://welectronics.com/images/stories/virtuemart/product/SamsungGalaxyA10blk19.jpg",
+      "source_page": "https://welectronics.com/shop/gsm-phones/samsung-galaxy-a10-sm-a105g-ds-black-32gb-2gb-ram-gsm-unlocked-phone-exynos-7884-detail",
+      "source_name": "Welectronics",
+      "status": "verified"
     },
     {
       "model": "SAM A10S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.nguyenkimmall.com/images/detailed/610/10043094-dien-thoai-samsung-sm-a107f-ds-32gb-den-1.jpg",
+      "source_page": "https://www.nguyenkim.com/samsung-galaxy-a10s-den.html",
+      "source_name": "Nguyen Kim",
+      "status": "verified"
     },
     {
       "model": "SAM M10",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://mimelon.com/uploads/catalog/Product/i113.jpg",
+      "source_page": "https://mimelon.com/samsung-galaxy-m10-dual-sim-16gb-2gb-ram-4g-lte-charcoal-black-1",
+      "source_name": "Mimelon",
+      "status": "verified"
     },
     {
       "model": "SAM M01S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.tgdd.vn/Products/Images/42/223598/600-samsung-galaxy-m01s-600x600.jpg",
+      "source_page": "https://www.thegioididong.com/dtdd/samsung-galaxy-m01s",
+      "source_name": "The Gioi Di Dong",
+      "status": "verified"
     },
     {
       "model": "INF X626",
@@ -608,34 +608,34 @@
     {
       "model": "INF S4",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.phonemore.com/content/2019/jpg/11985.jpg",
+      "source_page": "https://www.maiscelular.com.br/noticias/infinix-s4-vem-com-tela-de-62-polegadas-e-camera-frontal-de-32mp/3335",
+      "source_name": "MaisCelular",
+      "status": "verified"
     },
     {
       "model": "INF SMART HD",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://rhegzor.com/public/uploads/all/kiKwulf9Q4bxtWOpOlBIp0Xmcwp4SVFBm7IAAOkU.jpg",
+      "source_page": "https://rhegzor.com/product/infinix-smart-hd-2021-32gb-ciwkk",
+      "source_name": "Rhegzor",
+      "status": "verified"
     },
     {
       "model": "INF SMART 3 PLUS",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://techvorm.com/wp-content/uploads/2019/04/Infinix-Smart-3-Plus-1.jpg",
+      "source_page": "https://techvorm.com/infinix-smart-3-plus-with-6-21inch-hd-drop-notch-display-triple-rear-cameras-launched-at-rs-6999",
+      "source_name": "TechVorm",
+      "status": "verified"
     },
     {
       "model": "IT S15",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://mobilebazar.com.bd/assets/img/Itel-S15.jpg",
+      "source_page": "https://www.mobilebazar.com.bd/itel/itel-s15/",
+      "source_name": "MobileBazar",
+      "status": "verified"
     },
     {
       "model": "REALME 6 PRO",
