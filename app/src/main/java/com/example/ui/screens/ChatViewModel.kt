@@ -242,7 +242,9 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
         val dao = (app as AhmedGlassApplication).database.glassCompatibilityDao()
         val phones = dao.getAllPhonesOnce()
         val groups = dao.getAllGroupsOnce()
-        val compactQuestion = compactForMatch(question)
+        val normalizedQuestion = normalizeDigits(question.lowercase())
+        val compactQuestion = compactForMatch(normalizedQuestion)
+
         val mentioned = phones.filter { phone ->
             val candidates = buildList {
                 add(phone.modelName)
@@ -254,31 +256,89 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
                 compactCandidate.length >= 3 && compactQuestion.contains(compactCandidate)
             }
         }
-        if (mentioned.isEmpty()) return null
 
-        val matchedGroupIds = mentioned.mapNotNull { it.groupId }.toSet()
+        val cartonNumbers = Regex(
+            """(?:الكارتون|كارتون|كارتونة|carton)\\s*(?:رقم)?\\s*#?([0-9]+)""",
+            RegexOption.IGNORE_CASE
+        ).findAll(normalizedQuestion).mapNotNull { it.groupValues.getOrNull(1)?.toIntOrNull() }
+            .distinct().toList()
+        val cartonGroups = if (cartonNumbers.isEmpty()) {
+            emptyList()
+        } else {
+            groups.filter { group ->
+                cartonNumbers.any { number ->
+                    group.code.equals("C$number-A", true) ||
+                        group.code.equals("C$number-B", true) ||
+                        group.code.equals("C$number-ALL", true)
+                }
+            }
+        }
+
+        val matchedGroupIds = (mentioned.mapNotNull { it.groupId } + cartonGroups.map { it.id }).toSet()
+        if (mentioned.isEmpty() && cartonGroups.isEmpty()) return null
+
         val relevantPhones = (
             phones.filter { it.groupId != null && it.groupId in matchedGroupIds } +
                 mentioned.filter { it.groupId == null }
             ).distinctBy { it.id }
         val groupById = groups.associateBy { it.id }
+        val phonesByGroup = relevantPhones.groupBy { it.groupId }
 
         return buildString {
             appendLine("بيانات مرجعية مستخرجة مباشرة من قاعدة بيانات AHMED GLASS المحلية:")
+            cartonNumbers.forEach { cartonNumber ->
+                val groupsInCarton = cartonGroups.filter { it.code.startsWith("C$cartonNumber-", true) }
+                if (groupsInCarton.isEmpty()) {
+                    appendLine("لم يتم العثور على الكارتون رقم $cartonNumber في قاعدة البيانات.")
+                } else {
+                    val totalInCarton = groupsInCarton.sumOf { phonesByGroup[it.id]?.size ?: 0 }
+                    appendLine("الكارتون رقم $cartonNumber يحتوي على $totalInCarton إدخال موديل موزعة على ${groupsInCarton.size} مجموعة:")
+                    groupsInCarton.forEach { group ->
+                        val members = phonesByGroup[group.id].orEmpty()
+                        appendLine("مجموعة ${group.code.substringAfterLast('-')} (${members.size} موديل):")
+                        members.forEach { phone ->
+                            val verification = if (phone.isVerified) "مؤكد" else "غير مؤكد"
+                            appendLine("- ${phone.brand} ${phone.modelName} (حالة التسجيل: $verification)")
+                        }
+                    }
+                }
+            }
+
             relevantPhones.groupBy { it.groupId }.forEach { (groupId, members) ->
                 if (groupId == null) {
-                    appendLine("موديلات غير مربوطة بمجموعة توافق:")
-                } else {
+                    appendLine("موديلات مذكورة في السؤال لكنها غير مربوطة بمجموعة توافق:")
+                    members.forEach { phone -> appendLine("- ${phone.brand} ${phone.modelName}") }
+                } else if (cartonGroups.none { it.id == groupId }) {
                     val group = groupById[groupId]
-                    appendLine("مجموعة التوافق: ${group?.code ?: groupId} - ${group?.name.orEmpty()}")
-                }
-                members.forEach { phone ->
-                    val verification = if (phone.isVerified) "مؤكد" else "غير مؤكد"
-                    appendLine("- ${phone.brand} ${phone.modelName} (حالة التسجيل: $verification)")
+                    appendLine("مجموعة التوافق ${group?.code ?: groupId} - ${group?.name.orEmpty()} (${members.size} موديل):")
+                    members.forEach { phone ->
+                        val verification = if (phone.isVerified) "مؤكد" else "غير مؤكد"
+                        appendLine("- ${phone.brand} ${phone.modelName} (حالة التسجيل: $verification)")
+                    }
                 }
             }
             appendLine("قاعدة مهمة: التوافق يكون فقط بين الموديلات الموجودة داخل مجموعة التوافق نفسها. المجموعات المختلفة غير متوافقة مع بعضها حتى لو كانت ضمن الكارتونة نفسها.")
             appendLine("لا تستنتج توافقاً بين مجموعتين مختلفتين، ولا تضف موديلات غير موجودة في البيانات أعلاه.")
+        }
+    }
+
+    private fun normalizeDigits(value: String): String = buildString {
+        value.forEach { char ->
+            append(
+                when (char) {
+                    '٠' -> '0'
+                    '١' -> '1'
+                    '٢' -> '2'
+                    '٣' -> '3'
+                    '٤' -> '4'
+                    '٥' -> '5'
+                    '٦' -> '6'
+                    '٧' -> '7'
+                    '٨' -> '8'
+                    '٩' -> '9'
+                    else -> char
+                }
+            )
         }
     }
 
