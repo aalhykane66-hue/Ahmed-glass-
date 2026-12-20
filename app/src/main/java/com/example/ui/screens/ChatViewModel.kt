@@ -258,7 +258,7 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
         }
 
         val cartonNumbers = Regex(
-            """(?:الكارتون|كارتون|كارتونة|carton)\\s*(?:رقم)?\\s*#?([0-9]+)""",
+            """(?:الكارتون|كارتون|كارتونة|carton)\s*(?:رقم)?\s*#?([0-9]+)""",
             RegexOption.IGNORE_CASE
         ).findAll(normalizedQuestion).mapNotNull { it.groupValues.getOrNull(1)?.toIntOrNull() }
             .distinct().toList()
