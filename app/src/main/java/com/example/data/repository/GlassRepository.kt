@@ -34,7 +34,7 @@ class GlassRepository(
         query: String,
         brandFilter: String? = null,
         verificationFilter: VerificationFilter = VerificationFilter.ALL,
-        limit: Int = 150
+        limit: Int = 2000
     ): Flow<List<PhoneWithGroup>> {
         val tokens = SearchNormalizer.tokenizeQuery(query)
         val whereClauses = mutableListOf<String>()
