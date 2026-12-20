@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 134,
-  "pending_image_count": 444,
+  "verified_image_count": 141,
+  "pending_image_count": 437,
   "models": [
     {
       "model": "HONOR X70",
@@ -1280,34 +1280,34 @@
     {
       "model": "HONOR 8X",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://img.gkbcdn.com/s3/p/2019-02-21/global-version-huawei-honor-8x-6-5-inch-4gb-128gb-smartphone-black-1571977217096.jpg",
+      "source_page": "https://www.geekbuying.com/item/Global-Version-HUAWEI-Honor-8X-6-5-Inch-4GB-128GB-Smartphone-Black-414019.html",
+      "source_name": "Geekbuying",
+      "status": "verified"
     },
     {
       "model": "INFINIX HOT 10",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.tjmart.pk/image/cache/catalog/products/smart-phones/Infinix/Infinix-Hot-10-4G-6GB-128GB-Moonlight-Jade-With-Official-Warranty%20/478b-infinix-hot10-pricein-pakistan-qmart.pk-0-1-1000x1000-800x800.jpg",
+      "source_page": "https://www.tjmart.pk/infinix-hot-10-4g-6gb-128gb-moonlight-jade-with-official-warranty",
+      "source_name": "TJmart",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A71",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.nguyenkimmall.com/images/detailed/629/10044940-dien-thoai-samsung-sm-a715f-ds-128gb-den-1_kgp8-rq.jpg",
+      "source_page": "https://www.nguyenkim.com/samsung-galaxy-a71-den.html",
+      "source_name": "Nguyen Kim",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A72 4G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://media.power-cdn.net/images/h-e6f49df7efd6160d8925e4446aafc2a4/products/1138358/1138358_9_600x600_t_g.webp",
+      "source_page": "https://www.power.fi/puhelimet-ja-kamerat/puhelimet/samsung-galaxy-a72-4g-128-gt-awesome-black/p-1138358/",
+      "source_name": "Power",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A72 5G",
@@ -1320,10 +1320,10 @@
     {
       "model": "SAMSUNG A73",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://img.bobshop.co.za/image/upload/f_auto%2Cc_fit%2Cw_900%2Ch_900%2Cd_notfound.png/user_images/195/2510195/240421141204_samsung-galaxy-a73-5g.webp",
+      "source_page": "https://www.bobshop.co.za/samsung-a73-5g-128gb-dual-sim-grey/p/669464803",
+      "source_name": "Bob Shop",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A81",
@@ -1344,18 +1344,18 @@
     {
       "model": "SAMSUNG M51",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://media.ixbt.site/fit-in/963x/https%3A/www.ixbt.com/img/n1/news/2020/7/2/sams_large.jpg",
+      "source_page": "https://www.ixbt.com/news/2020/08/25/7000-super-amoled-64-nfc-3-5-samsung-galaxy-m51.html",
+      "source_name": "iXBT",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG M53 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cellphones.com.vn/sforum/wp-content/uploads/2022/04/gsmarena_004-1.jpg",
+      "source_page": "https://cellphones.com.vn/sforum/samsung-am-tham-ra-mat-galaxy-m53-5g-dien-thoai-dau-tien-thuoc-m-series-co-camera-do-phan-giai-108mp",
+      "source_name": "CellphoneS",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG M54 5G",
