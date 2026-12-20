@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 111,
-  "pending_image_count": 467,
+  "verified_image_count": 116,
+  "pending_image_count": 462,
   "models": [
     {
       "model": "HONOR X70",
@@ -592,10 +592,10 @@
     {
       "model": "INF X626",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://asia-exshopstatic-vivofs.vivo.com/KuCZNhz3cVxH4yrP/my/1615532928065/1d9283e4c6042ab2dbc61d2b6d92696a.png_w860-h860.webp",
+      "source_page": "https://www.vivo.com/in/product/productSpecification?id=387",
+      "source_name": "vivo official product image",
+      "status": "verified"
     },
     {
       "model": "INF X627",
@@ -984,18 +984,18 @@
     {
       "model": "SAMSUNG A70S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://welectronics.com/images/stories/virtuemart/product/SamsungGalaxyA70sBLK9.jpg",
+      "source_page": "https://welectronics.com/shop/gsm-phones/samsung-galaxy-a70s-128gb-8gb-ram-qualcomm-sdm675-snapdragon-675-gsm-unlocked-phone-detail",
+      "source_name": "Welectronics",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG M42 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.triveniworld.com/cdn/shop/products/samsung-galaxy-m42-5g-6gb-128gb-refurbished-triveni-world-3.jpg?v=1736268157",
+      "source_page": "https://www.triveniworld.com/products/samsung-galaxy-m42-5g-6gb-128gb-refurbished",
+      "source_name": "Triveni World",
+      "status": "verified"
     },
     {
       "model": "INFINIX NOTE 11",
@@ -1088,10 +1088,10 @@
     {
       "model": "OPPO A4",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.mobiledokan.com/media/oppo-a4-image.webp",
+      "source_page": "https://www.mobiledokan.com/mobile/oppo-a4/gallery",
+      "source_name": "MobileDokan",
+      "status": "verified"
     },
     {
       "model": "OPPO A5 4G",
@@ -1128,10 +1128,10 @@
     {
       "model": "SAMSUNG A56",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.allphones.com.au/media/catalog/product/s/a/samsung-galaxy-a56-5g-128gb-black-5.jpg?image-type=image&store=allphones",
+      "source_page": "https://www.allphones.com.au/samsung-galaxy-a56-5g-128gb-black",
+      "source_name": "Allphones",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG M56",
