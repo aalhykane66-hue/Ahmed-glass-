@@ -8,7 +8,7 @@ package com.example.util
 object SearchNormalizer {
 
     private val DIACRITICS_REGEX = Regex("[\\u064B-\\u065F\\u0670\\u0640]")
-    private val NON_ALPHANUMERIC_AR_EN = Regex("[^a-z0-9\\u0621-\\u064A]")
+    private val NON_ALPHANUMERIC_AR_EN = Regex("[^a-z0-9+\\u0621-\\u064A]")
     private val MULTI_SPACE_REGEX = Regex("\\s+")
 
     fun normalizeArabicAndDigits(input: String): String {
