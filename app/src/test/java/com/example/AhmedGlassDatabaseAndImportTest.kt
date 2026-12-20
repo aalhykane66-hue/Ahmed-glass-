@@ -190,22 +190,24 @@ class AhmedGlassDatabaseAndImportTest {
         assertEquals(1148, preview.totalRowsRead)
         assertEquals(0, preview.invalidRows.size)
         assertEquals(60, preview.standaloneGroups.size)
-        assertEquals(1148, preview.newModels.size)
-        assertEquals(0, preview.duplicateInFileCount)
+        assertEquals(1143, preview.newModels.size)
+        assertEquals(5, preview.duplicateInFileCount)
 
         val execution = transferManager.commitImport(preview, DuplicateStrategy.SKIP).getOrThrow()
-        assertEquals(1148, execution.insertedModels)
+        assertEquals(1143, execution.insertedModels)
+        assertEquals(5, execution.skippedDuplicates)
         assertEquals(60, execution.createdGroups)
         assertEquals(0, execution.invalidCount)
 
         val stats = repository.observeStats().first()
-        assertEquals(1148, stats.totalModels)
+        assertEquals(578, stats.totalModels)
         assertEquals(60, stats.totalGroups)
-        assertEquals(1148, stats.verifiedModels)
+        assertEquals(578, stats.verifiedModels)
 
         // HONOR X7B is intentionally present in two separate cartons/groups.
         val repeatedModel = repository.searchPhones("HONOR X7B").first()
         assertEquals(2, repeatedModel.size)
+        assertEquals(1, repeatedModel.groupBy { it.phone.identityKey }.size)
         assertEquals(setOf("C11-A", "C23-B"), repeatedModel.mapNotNull { it.group?.code }.toSet())
     }
 
