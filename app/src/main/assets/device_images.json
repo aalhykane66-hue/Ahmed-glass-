@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 529,
-  "pending_image_count": 49,
+  "verified_image_count": 542,
+  "pending_image_count": 36,
   "models": [
     {
       "model": "HONOR X70",
@@ -392,10 +392,10 @@
     {
       "model": "SAMSUNG S20 LITE",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://img.techload.com.br/2026/samsung-galaxy-s20-fe-0.jpg",
+      "source_page": "https://techload.com.br/samsung-galaxy-s20-fe/",
+      "source_name": "Techload",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG M31S",
@@ -2936,10 +2936,10 @@
     {
       "model": "INFINIX SPARK 6",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://d13pvy8xd75yde.cloudfront.net/global/phones/SPARK6/4.png",
+      "source_page": "https://www.tecno-mobile.com/ae/phones/tech-specs/techspecs/spark-6-13/",
+      "source_name": "TECNO official",
+      "status": "verified"
     },
     {
       "model": "INFINIX POVA 7",
@@ -4256,10 +4256,10 @@
     {
       "model": "HUAWEI NOVA Y72",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://ignitingcellular.co.za/cdn/shop/files/NovaY72.png?v=1763553761",
+      "source_page": "https://ignitingcellular.co.za/products/huawei-nova-y72-128gb-dual-sim-black",
+      "source_name": "Igniting Cellular",
+      "status": "verified"
     },
     {
       "model": "HONOR X5C PLUS",
@@ -4480,10 +4480,10 @@
     {
       "model": "REALME 9 3",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2025/07/realme-9-4g-meteor-black-preto.png",
+      "source_page": "https://tecnoblog.net/produtos/realme-9-4g/",
+      "source_name": "Tecnoblog",
+      "status": "verified"
     },
     {
       "model": "REALME C8",
@@ -4520,26 +4520,26 @@
     {
       "model": "HONOR X8 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://doc.smarty.cz/pic/FSRF300401-600-600.webp",
+      "source_page": "https://www.smarty.cz/HONOR-X8-5G-Midnight-Black-4p1921",
+      "source_name": "Smarty",
+      "status": "verified"
     },
     {
       "model": "REALME NARZO 30",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.triveniworld.com/cdn/shop/products/realme-narzo-30-4gb-64gb-refurbished-triveni-world.jpg?v=1736277951&width=1946",
+      "source_page": "https://www.triveniworld.com/products/realme-narzo-30-4gb-64gb-refurbished",
+      "source_name": "Triveni World",
+      "status": "verified"
     },
     {
       "model": "REALME P3",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.jiostore.online/v2/jmd-asp/jdprod/wrkr/products/pictures/item/free/original/W9J92y0dD1-realmep35g-494582319-i-1-1200wx1200h.jpeg",
+      "source_page": "https://www.reliancedigital.in/product/realme-p3-5g-128-gb-8-gb-ram-pink-mobile-phone-mciyqj-9268684",
+      "source_name": "Reliance Digital",
+      "status": "verified"
     },
     {
       "model": "REALME Q3S",
@@ -4576,42 +4576,42 @@
     {
       "model": "OPPO K10X",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://buy2fix.co.uk/cdn/shop/products/MPH9450JS.jpg?v=1701146429",
+      "source_page": "https://buy2fix.co.uk/en-za/products/oppo-k10x-5g-8gb-128gb-64mp-camera-chinese-version-triple-rear-cameras-side-fingerprint-identification-6-59-inch-coloros-12-1-qualcomm-snapdragon-695-octa-core-up-to-2-2ghz-network-5g-support-google-playaurora",
+      "source_name": "Buy2fix",
+      "status": "verified"
     },
     {
       "model": "OPPO K9S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.techspecs.info/uploads/Oppo_K9s_960d681e98.jpg",
+      "source_page": "https://www.techspecs.info/oppo-k9s/",
+      "source_name": "TechSpecs",
+      "status": "verified"
     },
     {
       "model": "OPPO RENO 4Z 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.ecofone.fr/media/catalog/product/cache/5971c9a572d4164fe62a52956ba993d5/_/i/_image_wr4z51noi.jpg",
+      "source_page": "https://www.ecofone.fr/oppo-reno4-z-5g-128-go-noir-reconditionne.html",
+      "source_name": "Ecofone",
+      "status": "verified"
     },
     {
       "model": "INFINIX SMART 10 HD",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://api.priceinkenya.com/media/141885/conversions/infinix-smart-10-hd-crystal-green-original.webp",
+      "source_page": "https://www.priceinkenya.com/product/113567-infinix-smart-10-hd",
+      "source_name": "Price in Kenya",
+      "status": "verified"
     },
     {
       "model": "TECNO CAMON 30 4G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mobilecity.vn/mobilecity-vn/images/2024/04/tecno-camon-30-4g-nau.jpg.webp",
+      "source_page": "https://mobilecity.vn/dien-thoai/tecno-camon-30-4g-helio-g99-ultimate.html",
+      "source_name": "MobileCity",
+      "status": "verified"
     },
     {
       "model": "TECNO CAMON 30 5G",
@@ -4624,10 +4624,10 @@
     {
       "model": "HONOR X8D",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn2.cellphones.com.vn/x/media/catalog/product/h/o/honor-x8d-2_2.jpg",
+      "source_page": "https://cellphones.com.vn/dien-thoai-honor-x8d-cu-da-kich-hoat.html",
+      "source_name": "CellphoneS",
+      "status": "verified"
     }
   ]
 }
