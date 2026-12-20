@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 396,
-  "pending_image_count": 182,
+  "verified_image_count": 402,
+  "pending_image_count": 176,
   "models": [
     {
       "model": "HONOR X70",
@@ -3392,34 +3392,34 @@
     {
       "model": "INFINIX SMART 5",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.sybazzar.com/public/840-840/files/3405EEE0E30D0E9-smart.jpg",
+      "source_page": "https://www.sybazzar.com/detail/infinix-smart-5-66hd-waterdrop-sunlight-display-3gb-ram-64-gb-rom-5000mah-battery",
+      "source_name": "SY Bazzar",
+      "status": "verified"
     },
     {
       "model": "INFINIX SMART 7",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://welectronics.com/images/stories/virtuemart/product/InfinixSmart7blk8.jpg",
+      "source_page": "https://welectronics.com/shop/gsm-phones/infinix-smart-7-polar-black-64gb-4gb-ram-gsm-unlocked-phone-detail",
+      "source_name": "Welectronics",
+      "status": "verified"
     },
     {
       "model": "OPPO A15",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.techspecs.info/uploads/Oppo_A15_3fe83f45ea.jpg",
+      "source_page": "https://www.techspecs.info/oppo-a15/",
+      "source_name": "TechSpecs",
+      "status": "verified"
     },
     {
       "model": "OPPO A16",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.phonespot.pl/hpeciai/6828bf6f4dc82d6c3215c4967b798e66/eng_pl_OPPO-A16-3-32GB-6-52-Black-CPH2269-Condition-Perfect-4080_1.jpg",
+      "source_page": "https://www.phonespot.pl/en/products/oppo-a16-3-32gb-6-52-black-cph2269-condition-perfect-4080.html",
+      "source_name": "PhoneSpot",
+      "status": "verified"
     },
     {
       "model": "OPPO A18",
@@ -3432,18 +3432,18 @@
     {
       "model": "OPPO A5 2020",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://d1iv6qgcmtzm6l.cloudfront.net/products/lg_L2QAWoSZvQ30glhDRwxdXCyG6za7xZvOu0ksSyQf.jpg",
+      "source_page": "https://www.telemart.pk/oppo-a5-2020-4gb-128gb-dual-sim-with-official-warranty.html",
+      "source_name": "Telemart",
+      "status": "verified"
     },
     {
       "model": "OPPO A9 2020",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://img.telemart.ua/222534-410466/oppo-a9-2020-4128gb-cph1941-marine-green.jpg",
+      "source_page": "https://telemart.ua/products/oppo-a9-2020-4128gb-cph1941-space-purple/",
+      "source_name": "Telemart",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI 9A",
