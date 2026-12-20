@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 155,
-  "pending_image_count": 423,
+  "verified_image_count": 163,
+  "pending_image_count": 415,
   "models": [
     {
       "model": "HONOR X70",
@@ -1312,10 +1312,10 @@
     {
       "model": "SAMSUNG A72 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://images.kaina24.lt/43/79/samsung-galaxy-a72-5g-4.jpg",
+      "source_page": "https://www.kaina24.lt/ru/p/samsung-galaxy-a72-5g/",
+      "source_name": "Kaina24",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A73",
@@ -1368,10 +1368,10 @@
     {
       "model": "SAMSUNG M55S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://spec.pk/uploads/2024/09/Samsung-Galaxy-M55s.jpg",
+      "source_page": "https://spec.pk/samsung-galaxy-m55s",
+      "source_name": "Spec.pk",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG M62",
@@ -1424,10 +1424,10 @@
     {
       "model": "VIVO Y36 4G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1683776663537/da9db5b65a99fb097430b7d3cfd08aeb.png",
+      "source_page": "https://www.vivo.com/sa/ar/products/param/y36",
+      "source_name": "vivo official",
+      "status": "verified"
     },
     {
       "model": "VIVO Y36 5G",
@@ -1440,10 +1440,10 @@
     {
       "model": "VIVO Y77T 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://static.toiimg.com/thumb/resizemode-4%2Cmsid-102841319%2Cwidth-1200%2Cheight-900/102841319.jpg",
+      "source_page": "https://gadgetsnow.indiatimes.com/mobiles/vivo-y77t-with-50mp-camera-5000-mah-battery-launched/articleshow/102841319.cms",
+      "source_name": "Gadgets Now",
+      "status": "verified"
     },
     {
       "model": "VIVO Y78T 5G",
@@ -1472,34 +1472,34 @@
     {
       "model": "VIVO T1 5G CHINA",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://asia-exshopstatic-vivofs.vivo.com/KuCZNhz3cVxH4yrP/my/1692415449822/b7137784c951b68f7534462645275ba8.png_w860-h860.webp",
+      "source_page": "https://mshop.vivo.com/my/product/2128?skuId=8375",
+      "source_name": "vivo Malaysia official",
+      "status": "verified"
     },
     {
       "model": "VIVO IQOO Z5",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://wwwstatic.vivo.com.cn/vivoportal/files/image/detail/20210923/1df9f3f4af954d3bcb01cba76d715247.png",
+      "source_page": "https://www.vivo.com.cn/vivo/param/iqooz5",
+      "source_name": "iQOO official",
+      "status": "verified"
     },
     {
       "model": "VIVO IQOO Z7X",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1681463041106/b60e4e951a38eae85ae42e6d48035753.png",
+      "source_page": "https://www.iqoo.com/th/products/param/z7x-5g",
+      "source_name": "iQOO Thailand official",
+      "status": "verified"
     },
     {
       "model": "VIVO IQOO Z8X",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://i.ebayimg.com/images/g/k5IAAOSwA9JmbOln/s-l1200.jpg",
+      "source_page": "https://www.ebay.com/itm/365393404237",
+      "source_name": "eBay product listing",
+      "status": "verified"
     },
     {
       "model": "VIVO IQOO Z7 CHINA",
