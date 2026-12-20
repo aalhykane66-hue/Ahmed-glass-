@@ -5,22 +5,33 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.PhoneAndroid
+import androidx.compose.material.icons.filled.Close
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.window.Dialog
+import org.json.JSONObject
 import coil.compose.AsyncImage
 import com.example.ui.theme.GlassCardHigh
 import com.example.ui.theme.GlassTextPrimary
@@ -31,25 +42,49 @@ private data class DeviceImage(
     val source: String
 )
 
-/**
- * Verified image pairs currently added to the first import batch.
- * Each source image shows the phone's front and rear in one product photo.
- * Additional models are added only after their exact model identity is checked.
- */
-private val verifiedDeviceImages = mapOf(
-    "HONOR X70" to DeviceImage(
-        pairUrl = "https://hshop.honorfile.com/pimages/product/6936520873876/800_800_7DF6CE94AD0AE76BDD5931BD7CB1C56324C00282502C8532mp.png",
-        source = "متجر HONOR الرسمي"
-    ),
-    "HONOR X9C" to DeviceImage(
-        pairUrl = "https://www.honor.com/content/dam/honor/me-ar/product-list/smartphone/honor-x9c/honor-x9c-cyan.png",
-        source = "موقع HONOR الرسمي"
-    ),
-    "HONOR GT PRO" to DeviceImage(
-        pairUrl = "https://cdn.mobilecity.vn/mobilecity-vn/images/2025/04/honor-gt-pro-den.jpg",
-        source = "كتالوج صور متجر MobileCity"
-    )
-)
+private fun loadVerifiedDeviceImages(context: android.content.Context): Map<String, DeviceImage> {
+    val json = context.assets.open("device_images.json").bufferedReader(Charsets.UTF_8).use { it.readText() }
+    val models = JSONObject(json).getJSONArray("models")
+    return buildMap {
+        for (index in 0 until models.length()) {
+            val item = models.getJSONObject(index)
+            if (item.optString("status") != "verified") continue
+            val model = item.optString("model").uppercase().replace(Regex("\\s+"), " ").trim()
+            val url = item.optString("image_url").takeIf { it.startsWith("https://") } ?: continue
+            put(model, DeviceImage(url, item.optString("source_name", "مصدر الصورة")))
+        }
+    }
+
+    if (image != null && showZoom) {
+        Dialog(onDismissRequest = { showZoom = false }) {
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .background(Color.Black, RoundedCornerShape(18.dp))
+                    .padding(8.dp)
+            ) {
+                AsyncImage(
+                    model = image.pairUrl,
+                    contentDescription = "صورة مكبرة للواجهة والظهر لهاتف $brand $modelName",
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .heightIn(max = 620.dp),
+                    contentScale = ContentScale.Fit
+                )
+                IconButton(
+                    onClick = { showZoom = false },
+                    modifier = Modifier.align(Alignment.TopEnd)
+                ) {
+                    Icon(
+                        imageVector = Icons.Default.Close,
+                        contentDescription = "إغلاق الصورة المكبرة",
+                        tint = Color.White
+                    )
+                }
+            }
+        }
+    }
+}
 
 @Composable
 fun PhoneImageGallery(
@@ -57,14 +92,18 @@ fun PhoneImageGallery(
     modelName: String,
     modifier: Modifier = Modifier
 ) {
-    val image = remember(brand, modelName) {
+    val context = LocalContext.current
+    val images = remember(context) {
+        runCatching { loadVerifiedDeviceImages(context) }.getOrDefault(emptyMap())
+    }
+    val image = remember(brand, modelName, images) {
         val fullName = "$brand $modelName"
             .uppercase()
             .replace(Regex("\\s+"), " ")
             .trim()
-        verifiedDeviceImages[fullName]
-            ?: verifiedDeviceImages[modelName.uppercase().trim()]
+        images[fullName] ?: images[modelName.uppercase().trim()]
     }
+    var showZoom by remember(image) { mutableStateOf(false) }
 
     Card(
         modifier = modifier.fillMaxWidth(),
@@ -86,7 +125,10 @@ fun PhoneImageGallery(
                 AsyncImage(
                     model = image.pairUrl,
                     contentDescription = "الصورة الأمامية والخلفية لهاتف $brand $modelName",
-                    modifier = Modifier.fillMaxWidth().height(250.dp),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(250.dp)
+                        .clickable { showZoom = true },
                     contentScale = ContentScale.Fit
                 )
                 Text(
