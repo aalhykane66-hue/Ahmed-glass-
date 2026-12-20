@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 378,
-  "pending_image_count": 200,
+  "verified_image_count": 384,
+  "pending_image_count": 194,
   "models": [
     {
       "model": "HONOR X70",
@@ -3256,26 +3256,26 @@
     {
       "model": "SAMSUNG A03",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://i0.wp.com/gadgetflix.com.ng/wp-content/uploads/2022/07/MPHSAM2303503__7.jpg?fit=1600%2C1600&ssl=1",
+      "source_page": "https://gadgetflix.com.ng/product/samsung-galaxy-a03-6-5-inch-4gb-ram-64gb-rom-android-11-42mp2mp-main-camera-5mp-selfie-dual-sim-black/",
+      "source_name": "Gadgetflix",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A03S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://a-static.mlcdn.com.br/%7Bw%7Dx%7Bh%7D/smartphone-samsung-galaxy-a03s-64gb-preto-4g-4gb-ram-tela-65-cam-tripla-selfie-5mp/primetek/022284/4fbf708dcee6e447b5a2b26d83fe66dd.jpeg",
+      "source_page": "https://www.magazineluiza.com.br/smartphone-samsung-galaxy-a03s-64gb-preto-4g-4gb-ram-tela-65-cam-tripla-selfie-5mp/p/efd8ee1b3d/te/ga03/",
+      "source_name": "Magazine Luiza",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A03 CORE",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://s1.eestatic.com/2021/11/16/actualidad/627697971_215136308_1706x1230.jpg",
+      "source_page": "https://www.elespanol.com/elandroidelibre/moviles-android/20211116/nuevo-samsung-galaxy-a03-core-movil-sencillo/627687452_0.html",
+      "source_name": "El Español",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A04",
@@ -3288,18 +3288,18 @@
     {
       "model": "SAMSUNG A04S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cellmart.pk/wp-content/uploads/2024/07/auiwfhawufihaoghubaguhioalk.jpg",
+      "source_page": "https://cellmart.pk/samsung-galaxy-a04s-4gb-128gb-price-in-pakistan/",
+      "source_name": "CellMart",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A04E",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://imgprd.martinsatacado.com.br/catalogoimg/349009/01_349009_01.jpg?ims=1000x&v=150120261335",
+      "source_page": "https://www.martinsatacado.com.br/produto/smartphone-samsung-galaxy-a04e-preto-tela-6-5-4gwi-fi-android-12-2-cam-traseira-132mp-cam-frontal-5mp-64gb-ibytepb_55506",
+      "source_name": "Martins Atacado",
+      "status": "verified"
     },
     {
       "model": "REALME 5",
@@ -3528,10 +3528,10 @@
     {
       "model": "REALME 5I",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://imgaz1.staticbg.com/thumb/large/oaupload/ser1/banggood/images/93/3B/583449c3-ea57-4400-809f-fe56d2809347.jpg",
+      "source_page": "https://www.lowcychin.pl/realme-5i/",
+      "source_name": "LowcyChin",
+      "status": "verified"
     },
     {
       "model": "TECNO POP 7",
