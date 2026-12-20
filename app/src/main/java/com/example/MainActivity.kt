@@ -27,7 +27,6 @@ import androidx.compose.material.icons.outlined.Build
 import androidx.compose.material.icons.outlined.Layers
 import androidx.compose.material.icons.outlined.Search
 import androidx.compose.material.icons.outlined.Storage
-import androidx.compose.material.icons.outlined.SmartToy
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
@@ -296,7 +295,7 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                 route = AppRoutes.ASSISTANT,
                 label = "المساعد الذكي",
                 selectedIcon = Icons.Filled.SmartToy,
-                unselectedIcon = Icons.Outlined.SmartToy,
+                unselectedIcon = Icons.Filled.SmartToy,
                 testTag = "nav_assistant"
             ),
             TopLevelDestination(
