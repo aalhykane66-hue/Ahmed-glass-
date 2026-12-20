@@ -35,20 +35,28 @@ class AhmedGlassApplication : Application() {
     override fun onCreate() {
         super.onCreate()
         applicationScope.launch {
-            FirestoreCatalogSync(database).downloadPublishedCatalog()
-                .onSuccess { downloadedModels ->
-                    Log.i(
-                        "AHMED_GLASS_SYNC",
-                        "Cloud catalog sync completed. Downloaded $downloadedModels phone models."
-                    )
-                }
-                .onFailure { error ->
-                    Log.w(
-                        "AHMED_GLASS_SYNC",
-                        "Cloud catalog sync failed; existing local data was preserved.",
-                        error
-                    )
-                }
+            try {
+                FirestoreCatalogSync(database).downloadPublishedCatalog()
+                    .onSuccess { downloadedModels ->
+                        Log.i(
+                            "AHMED_GLASS_SYNC",
+                            "Cloud catalog sync completed. Downloaded $downloadedModels phone models."
+                        )
+                    }
+                    .onFailure { error ->
+                        Log.w(
+                            "AHMED_GLASS_SYNC",
+                            "Cloud catalog sync failed; existing local data was preserved.",
+                            error
+                        )
+                    }
+            } catch (error: Exception) {
+                Log.w(
+                    "AHMED_GLASS_SYNC",
+                    "Cloud services are unavailable; continuing with the local database.",
+                    error
+                )
+            }
         }
     }
 }
