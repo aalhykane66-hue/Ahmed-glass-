@@ -74,6 +74,7 @@ import com.example.ui.screens.GroupPhonesDetailPane
 import com.example.ui.screens.ManagementScreen
 import com.example.ui.screens.ReverseSearchScreen
 import com.example.ui.screens.SearchScreen
+import com.example.ui.screens.PhoneImageSearchDialog
 import com.example.ui.screens.SplashScreen
 import com.example.ui.theme.AhmedGlassTheme
 import com.example.ui.theme.GlassBgDeep
@@ -208,6 +209,8 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
     val backupPreview by viewModel.backupPreview.collectAsStateWithLifecycle()
     val isBusy by viewModel.isBusy.collectAsStateWithLifecycle()
 
+    var phoneImageSearchQuery by remember { mutableStateOf<String?>(null) }
+
     var showPhoneEditor by remember { mutableStateOf(false) }
     var editingPhone by remember { mutableStateOf<PhoneModelEntity?>(null) }
     var preselectedGroupIdForNewPhone by remember { mutableStateOf<Long?>(null) }
@@ -219,6 +222,13 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
     var deletingGroup by remember { mutableStateOf<CompatibilityGroupEntity?>(null) }
     var showClearDemoConfirm by remember { mutableStateOf(false) }
     var showClearAllConfirm by remember { mutableStateOf(false) }
+
+    phoneImageSearchQuery?.let { modelName ->
+        PhoneImageSearchDialog(
+            modelName = modelName,
+            onDismiss = { phoneImageSearchQuery = null }
+        )
+    }
 
     LaunchedEffect(Unit) {
         viewModel.messages.collect { message ->
@@ -445,6 +455,7 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                                     navController.navigate(AppRoutes.PHONE_DETAIL)
                                 }
                             },
+                            onViewImages = { phoneImageSearchQuery = it },
                             onQuickAddPhone = { openPhoneEditor(null, null) },
                             onEditPhone = { phone -> openPhoneEditor(phone) },
                             onToggleVerification = { id -> if (BuildConfig.IS_ADMIN) viewModel.togglePhoneVerification(id) },
