@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 289,
-  "pending_image_count": 289,
+  "verified_image_count": 296,
+  "pending_image_count": 282,
   "models": [
     {
       "model": "HONOR X70",
@@ -2384,18 +2384,18 @@
     {
       "model": "XIAOMI POCO X4 PRO 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.danimani.sk/image/cache/catalog/produkty/Xiaomi/POCOX4Pro/LaserBlack/1-800x800.jpg",
+      "source_page": "https://www.danimani.sk/poco-x4-pro-5g-6gb-128gb-laser-black-121338.html",
+      "source_name": "Danimani",
+      "status": "verified"
     },
     {
       "model": "HUAWEI HONOR X8A",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://smartphoneshop.co.za/cdn/shop/files/Honorx8aphone.png?v=1699004939&width=1100",
+      "source_page": "https://smartphoneshop.co.za/products/honor-x8a-8gb-ram-128gb-rom-dual-sim-midnight-black",
+      "source_name": "Smartphone Shop",
+      "status": "verified"
     },
     {
       "model": "HONOR X8 2022",
@@ -2408,26 +2408,26 @@
     {
       "model": "HONOR X10",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://1.bp.blogspot.com/-gkLm9tD7xrc/XsUuVwlLyuI/AAAAAAABYvk/-6dJ5K0uSMIPooP1s9bf56gbYpmPp9hPwCLcBGAsYHQ/s1600/honor-x10-5g-2.png",
+      "source_page": "https://www.gizguide.com/2020/05/honor-x10-5g-specs-official.html",
+      "source_name": "GizGuide",
+      "status": "verified"
     },
     {
       "model": "HONOR 10X LITE",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://api-rayashop.freetls.fastly.net/media/catalog/product/cache/4e49ac3a70c0b98a165f3fa6633ffee1/1/0/10xlitebundle-black_3pf2ubaf0lofvxvu.jpg?format=webp&width=700",
+      "source_page": "https://www.rayashop.com/en/honor-10x-lite-dual-sim-128gb-4gb-ram-4g-lte-midnight-black-96",
+      "source_name": "RayaShop",
+      "status": "verified"
     },
     {
       "model": "HUAWEI P SMART 2021",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://i.allo.ua/media/catalog/product/cache/3/image/710x600/602f0fa2c1f0d1ba5e241f914e856ff9/p/e/peppa_passport_midnight_112.webp",
+      "source_page": "https://allo.ua/ua/products/mobile/huawei-p-smart-2021-4-128gb-midnight-black-chernyj.html",
+      "source_name": "ALLO",
+      "status": "verified"
     },
     {
       "model": "HUAWEI Y7A",
@@ -2456,18 +2456,18 @@
     {
       "model": "LG K61",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://welectronics.com/images/stories/virtuemart/product/LGK61titan2.jpg",
+      "source_page": "https://welectronics.com/shop/gsm-phones/lg-k61-titanium-128gb-4gb-ram-mediatek-mt6765-helio-p35-48-mp-gsm-unlocked-phone-detail",
+      "source_name": "Welectronics",
+      "status": "verified"
     },
     {
       "model": "LG K62",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://compress.ru/img/post/2020/09/24/lg-k62-line.jpg",
+      "source_page": "https://compress.ru/post/20200924-lg-k62",
+      "source_name": "КомпьютерПресс",
+      "status": "verified"
     },
     {
       "model": "LG K62 PLUS",
