@@ -41,19 +41,21 @@ import org.json.JSONObject
 
 private data class DeviceImage(
     val pairUrl: String,
-    val source: String
+    val source: String,
+    val needsReview: Boolean
 )
 
-private fun loadVerifiedDeviceImages(context: Context): Map<String, DeviceImage> {
+private fun loadDeviceImages(context: Context): Map<String, DeviceImage> {
     val json = context.assets.open("device_images.json")
         .bufferedReader(Charsets.UTF_8)
         .use { it.readText() }
     val models = JSONObject(json).getJSONArray("models")
-    val verified = mutableMapOf<String, DeviceImage>()
+    val images = mutableMapOf<String, DeviceImage>()
 
     for (index in 0 until models.length()) {
         val item = models.getJSONObject(index)
-        if (item.optString("status") != "verified") continue
+        val status = item.optString("status")
+        if (status != "verified" && status != "needs_review") continue
 
         val model = item.optString("model")
             .uppercase()
@@ -63,12 +65,13 @@ private fun loadVerifiedDeviceImages(context: Context): Map<String, DeviceImage>
             .takeIf { it.startsWith("https://") }
             ?: continue
 
-        verified[model] = DeviceImage(
+        images[model] = DeviceImage(
             pairUrl = url,
-            source = item.optString("source_name", "مصدر الصورة")
+            source = item.optString("source_name", "مصدر الصورة"),
+            needsReview = status == "needs_review"
         )
     }
-    return verified
+    return images
 }
 
 @Composable
@@ -79,7 +82,7 @@ fun PhoneImageGallery(
 ) {
     val context = LocalContext.current
     val images = remember(context) {
-        runCatching { loadVerifiedDeviceImages(context) }.getOrDefault(emptyMap())
+        runCatching { loadDeviceImages(context) }.getOrDefault(emptyMap())
     }
     val image = remember(brand, modelName, images) {
         val fullName = "$brand $modelName"
