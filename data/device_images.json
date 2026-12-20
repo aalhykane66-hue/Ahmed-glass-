@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 548,
-  "pending_image_count": 30,
+  "verified_image_count": 550,
+  "pending_image_count": 28,
   "models": [
     {
       "model": "HONOR X70",
@@ -3184,10 +3184,10 @@
     {
       "model": "TCL CL9",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://a-static.mlcdn.com.br/800x560/smartphone-tcl-l9-16gb-preto-4g-quad-core-1gb-ram-tela-534-cam-13mp-selfie-8mp-dual-chip/magazineluiza/155543900/81e424bf82f1de672502b98b61d9d77e.jpg",
+      "source_page": "https://www.magazineluiza.com.br/smartphone-tcl-l9-16gb-preto-4g-quad-core-1gb-ram-tela-534-cam-13mp-selfie-8mp-dual-chip/p/155543900/te/stcl/",
+      "source_name": "Magazine Luiza",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A12",
@@ -4616,10 +4616,10 @@
     {
       "model": "TECNO CAMON 30 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://m.media-amazon.com/images/I/61EaKUo%2BMIL._AC_UF1000%2C1000_QL80_DpWeblab_.jpg",
+      "source_page": "https://www.amazon.sa/-/en/Tecno-Speaker-Smartphone-5000mAh-Basaltic/dp/B0D1CVCZFN",
+      "source_name": "Amazon Saudi Arabia",
+      "status": "verified"
     },
     {
       "model": "HONOR X8D",
