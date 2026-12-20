@@ -22,10 +22,12 @@ import androidx.compose.material.icons.filled.Build
 import androidx.compose.material.icons.filled.Layers
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Storage
+import androidx.compose.material.icons.filled.SmartToy
 import androidx.compose.material.icons.outlined.Build
 import androidx.compose.material.icons.outlined.Layers
 import androidx.compose.material.icons.outlined.Search
 import androidx.compose.material.icons.outlined.Storage
+import androidx.compose.material.icons.outlined.SmartToy
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
@@ -75,6 +77,7 @@ import com.example.ui.screens.ManagementScreen
 import com.example.ui.screens.ReverseSearchScreen
 import com.example.ui.screens.SearchScreen
 import com.example.ui.screens.PhoneImageSearchDialog
+import com.example.ui.screens.ChatScreen
 import com.example.ui.screens.SplashScreen
 import com.example.ui.theme.AhmedGlassTheme
 import com.example.ui.theme.GlassBgDeep
@@ -103,6 +106,7 @@ private object AppRoutes {
     const val GROUP_DETAIL = "group_detail"
     const val MANAGE = "manage"
     const val DATA = "data"
+    const val ASSISTANT = "assistant"
 }
 
 private data class TopLevelDestination(
@@ -287,6 +291,13 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                 selectedIcon = Icons.Filled.Layers,
                 unselectedIcon = Icons.Outlined.Layers,
                 testTag = "nav_groups"
+            ),
+            TopLevelDestination(
+                route = AppRoutes.ASSISTANT,
+                label = "المساعد الذكي",
+                selectedIcon = Icons.Filled.SmartToy,
+                unselectedIcon = Icons.Outlined.SmartToy,
+                testTag = "nav_assistant"
             ),
             TopLevelDestination(
                 route = AppRoutes.MANAGE,
@@ -520,6 +531,10 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                                 navController.navigate(AppRoutes.PHONE_DETAIL)
                             }
                         )
+                    }
+
+                    composable(AppRoutes.ASSISTANT) {
+                        ChatScreen()
                     }
 
                     composable(AppRoutes.MANAGE) {
