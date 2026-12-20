@@ -373,6 +373,7 @@ class DataTransferManager(
                     preview.newModels
                 }
 
+                val entitiesToInsert = ArrayList<PhoneModelEntity>(modelsToInsert.size)
                 for (item in modelsToInsert) {
                     val groupId = ensureGroup(
                         code = item.groupCode,
@@ -382,23 +383,27 @@ class DataTransferManager(
                         glassShape = item.glassShape,
                         notes = ""
                     )
-                    val entity = PhoneModelEntity(
-                        brand = item.brand,
-                        normalizedBrand = SearchNormalizer.normalizeSpaced(item.brand),
-                        modelName = item.modelName,
-                        normalizedModel = SearchNormalizer.normalizeSpaced(item.modelName),
-                        aliases = item.aliases,
-                        identityKey = SearchNormalizer.buildIdentityKey(item.brand, item.modelName),
-                        searchBlob = SearchNormalizer.buildSearchBlob(item.brand, item.modelName, item.aliases),
-                        groupId = groupId,
-                        isVerified = if (groupId != null) item.isVerified else false,
-                        verificationNote = item.verificationNote,
-                        isDemo = false,
-                        createdAt = now,
-                        updatedAt = now
+                    entitiesToInsert.add(
+                        PhoneModelEntity(
+                            brand = item.brand,
+                            normalizedBrand = SearchNormalizer.normalizeSpaced(item.brand),
+                            modelName = item.modelName,
+                            normalizedModel = SearchNormalizer.normalizeSpaced(item.modelName),
+                            aliases = item.aliases,
+                            identityKey = SearchNormalizer.buildIdentityKey(item.brand, item.modelName),
+                            searchBlob = SearchNormalizer.buildSearchBlob(item.brand, item.modelName, item.aliases),
+                            groupId = groupId,
+                            isVerified = if (groupId != null) item.isVerified else false,
+                            verificationNote = item.verificationNote,
+                            isDemo = false,
+                            createdAt = now,
+                            updatedAt = now
+                        )
                     )
-                    dao.insertPhone(entity)
-                    inserted++
+                }
+                if (entitiesToInsert.isNotEmpty()) {
+                    dao.insertPhonesReplace(entitiesToInsert)
+                    inserted += entitiesToInsert.size
                 }
 
                 if (duplicateStrategy == DuplicateStrategy.UPDATE && !replaceExisting) {
