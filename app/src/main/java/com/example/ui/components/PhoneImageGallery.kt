@@ -1,17 +1,19 @@
 package com.example.ui.components
 
+import android.content.Context
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.PhoneAndroid
 import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.filled.PhoneAndroid
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Icon
@@ -19,71 +21,54 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.window.Dialog
-import org.json.JSONObject
 import coil.compose.AsyncImage
 import com.example.ui.theme.GlassCardHigh
 import com.example.ui.theme.GlassTextPrimary
 import com.example.ui.theme.GlassTextSecondary
+import org.json.JSONObject
 
 private data class DeviceImage(
     val pairUrl: String,
     val source: String
 )
 
-private fun loadVerifiedDeviceImages(context: android.content.Context): Map<String, DeviceImage> {
-    val json = context.assets.open("device_images.json").bufferedReader(Charsets.UTF_8).use { it.readText() }
+private fun loadVerifiedDeviceImages(context: Context): Map<String, DeviceImage> {
+    val json = context.assets.open("device_images.json")
+        .bufferedReader(Charsets.UTF_8)
+        .use { it.readText() }
     val models = JSONObject(json).getJSONArray("models")
-    return buildMap {
-        for (index in 0 until models.length()) {
-            val item = models.getJSONObject(index)
-            if (item.optString("status") != "verified") continue
-            val model = item.optString("model").uppercase().replace(Regex("\\s+"), " ").trim()
-            val url = item.optString("image_url").takeIf { it.startsWith("https://") } ?: continue
-            put(model, DeviceImage(url, item.optString("source_name", "مصدر الصورة")))
-        }
-    }
+    val verified = mutableMapOf<String, DeviceImage>()
 
-    if (image != null && showZoom) {
-        Dialog(onDismissRequest = { showZoom = false }) {
-            Box(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .background(Color.Black, RoundedCornerShape(18.dp))
-                    .padding(8.dp)
-            ) {
-                AsyncImage(
-                    model = image.pairUrl,
-                    contentDescription = "صورة مكبرة للواجهة والظهر لهاتف $brand $modelName",
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .heightIn(max = 620.dp),
-                    contentScale = ContentScale.Fit
-                )
-                IconButton(
-                    onClick = { showZoom = false },
-                    modifier = Modifier.align(Alignment.TopEnd)
-                ) {
-                    Icon(
-                        imageVector = Icons.Default.Close,
-                        contentDescription = "إغلاق الصورة المكبرة",
-                        tint = Color.White
-                    )
-                }
-            }
-        }
+    for (index in 0 until models.length()) {
+        val item = models.getJSONObject(index)
+        if (item.optString("status") != "verified") continue
+
+        val model = item.optString("model")
+            .uppercase()
+            .replace(Regex("\\s+"), " ")
+            .trim()
+        val url = item.optString("image_url")
+            .takeIf { it.startsWith("https://") }
+            ?: continue
+
+        verified[model] = DeviceImage(
+            pairUrl = url,
+            source = item.optString("source_name", "مصدر الصورة")
+        )
     }
+    return verified
 }
 
 @Composable
@@ -132,7 +117,7 @@ fun PhoneImageGallery(
                     contentScale = ContentScale.Fit
                 )
                 Text(
-                    text = "المصدر: ${image.source}",
+                    text = "المصدر: ${image.source} • اضغط على الصورة للتكبير",
                     style = MaterialTheme.typography.labelSmall,
                     color = GlassTextSecondary
                 )
@@ -156,6 +141,36 @@ fun PhoneImageGallery(
                             color = GlassTextSecondary
                         )
                     }
+                }
+            }
+        }
+    }
+
+    if (image != null && showZoom) {
+        Dialog(onDismissRequest = { showZoom = false }) {
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .background(Color.Black, RoundedCornerShape(18.dp))
+                    .padding(8.dp)
+            ) {
+                AsyncImage(
+                    model = image.pairUrl,
+                    contentDescription = "صورة مكبرة للواجهة والظهر لهاتف $brand $modelName",
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .heightIn(max = 620.dp),
+                    contentScale = ContentScale.Fit
+                )
+                IconButton(
+                    onClick = { showZoom = false },
+                    modifier = Modifier.align(Alignment.TopEnd)
+                ) {
+                    Icon(
+                        imageVector = Icons.Default.Close,
+                        contentDescription = "إغلاق الصورة المكبرة",
+                        tint = Color.White
+                    )
                 }
             }
         }
