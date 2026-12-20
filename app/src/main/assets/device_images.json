@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 242,
-  "pending_image_count": 336,
+  "verified_image_count": 249,
+  "pending_image_count": 329,
   "models": [
     {
       "model": "HONOR X70",
@@ -920,10 +920,10 @@
     {
       "model": "INFINIX HOT S5",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://shopke.co.ke/assets/uploads/Infinix-S5-Blue.jpg",
+      "source_page": "https://shopke.co.ke/product/infinix-s5-64gb-4gb",
+      "source_name": "ShopKe",
+      "status": "verified"
     },
     {
       "model": "ZTE AXON 60",
@@ -1664,10 +1664,10 @@
     {
       "model": "HONOR 8C",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://scr.wfcdn.de/19389/Honor-8C-1539081770-0-0.jpg",
+      "source_page": "https://winfuture.de/news%2C105434.html",
+      "source_name": "WinFuture",
+      "status": "verified"
     },
     {
       "model": "HONOR 400 LIGHTE",
@@ -1712,10 +1712,10 @@
     {
       "model": "APPLE IPHONE XS MAX",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://greenphones.no/cdn/shop/products/ymir-iphone-xsmax-gold.jpg?v=1755310300",
+      "source_page": "https://greenphones.no/products/iphone-xs-max",
+      "source_name": "Greenphones",
+      "status": "verified"
     },
     {
       "model": "APPLE IPHONE 11 PRO MAX",
@@ -1736,10 +1736,10 @@
     {
       "model": "INFINIX SMART 20",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://welectronics.com/images/stories/virtuemart/product/InfinixSmart20black5.jpg",
+      "source_page": "https://welectronics.com/shop/gsm-phones/infinix-smart-20-shadow-black-64gb-4gb-ram-gsm-unlocked-phone-mediatek-helio-g81-ultimate-detail",
+      "source_name": "Welectronics",
+      "status": "verified"
     },
     {
       "model": "TECNO SPARK 50",
@@ -1776,10 +1776,10 @@
     {
       "model": "XIAOMI REDMI NOTE 13 PRO 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://ak-asset.jarir.com/akeneo-prod/asset/f/a/b/3/fab30da2bce641b4f6df5c162d16edcdf320a1d4_630111.jpg",
+      "source_page": "https://www.jarir.com/qa-en/xiaomi-redmi-note-13-pro-5g-smartphones-630111.html",
+      "source_name": "Jarir Bookstore",
+      "status": "verified"
     },
     {
       "model": "APPLE IPHONE 14 PRO MAX",
@@ -1816,10 +1816,10 @@
     {
       "model": "XIAOMI REDMI K30 ULTRA",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://unboxinggeeks.com/wp-content/uploads/2021/01/%D8%B4%D8%A7%D9%88%D9%85%D9%8A-%D8%B1%D9%8A%D8%AF%D9%85%D9%8A-K30-ultra.jpg",
+      "source_page": "https://unboxinggeeks.com/product/%D9%85%D9%88%D8%A7%D8%B5%D9%81%D8%A7%D8%AA-%D9%87%D8%A7%D8%AA%D9%81-%D8%B4%D8%A7%D9%88%D9%85%D9%8A-%D8%B1%D9%8A%D8%AF%D9%85%D9%8A-%D9%83%D9%8A-30-%D8%A3%D9%84%D8%AA%D8%B1%D8%A7/",
+      "source_name": "Unboxing Geeks",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI K30S",
@@ -1960,10 +1960,10 @@
     {
       "model": "XIAOMI REDMI NOTE 9 PRO MAX",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.beebom.com/mobile/redmi-note-9-pro-max-front-back.png",
+      "source_page": "https://gadgets.beebom.com/mobile/redmi-note-9-pro-max",
+      "source_name": "Beebom Gadgets",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 9S",
