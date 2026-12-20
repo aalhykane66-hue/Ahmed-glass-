@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 402,
-  "pending_image_count": 176,
+  "verified_image_count": 410,
+  "pending_image_count": 168,
   "models": [
     {
       "model": "HONOR X70",
@@ -3448,34 +3448,34 @@
     {
       "model": "XIAOMI REDMI 9A",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://mauricomputacion.com.ar/images/productos/21857.webp",
+      "source_page": "https://www.mauricomputacion.com.ar/catalogo/21857-xiaomi%2Bredmi%2B9a%2B2gb%2Bram%2B32gb%2Bgranite%2Bgray",
+      "source_name": "Mauri Computación",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI 9C",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://getwired.co.ke/wp-content/uploads/2021/02/redmi-9c-4.jpg",
+      "source_page": "https://getwired.co.ke/xiaomi-redmi-9c-64gb-midnight-gray/",
+      "source_name": "GetWired",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI 10A",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn2.cellphones.com.vn/x/media/catalog/product/p/m/pms_1650393969.95824253.png",
+      "source_page": "https://cellphones.com.vn/xiaomi-redmi-10a.html",
+      "source_name": "CellphoneS",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI A1",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.eourmart.com/cdn/shop/products/BlackA1B.png?v=1665225702&width=1445",
+      "source_page": "https://www.eourmart.com/products/redmi-a1-black-2gb-ram-32gb-storage",
+      "source_name": "eOURmart",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI A2 PLUS",
@@ -3496,26 +3496,26 @@
     {
       "model": "TECNO SPARK 4",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.tunisianet.com.tn/142066-large/tecno-spark-4-bleu.jpg",
+      "source_page": "https://www.tunisianet.com.tn/smartphone-tunisie/38039-tecno-spark-4-bleu.html",
+      "source_name": "Tunisianet",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG M13",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://static.android.com.pl/uploads/2023/07/samsung-galaxy-m13.jpg",
+      "source_page": "https://android.com.pl/tech/614370-jaki-smartfon-samsung-do-1000-zl/",
+      "source_name": "Android.com.pl",
+      "status": "verified"
     },
     {
       "model": "OPPO A17",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.stephanis.com.cy/media/products/OPP_3010A9C1D465D.jpg",
+      "source_page": "https://www.stephanis.com.cy/en/products/384840",
+      "source_name": "Stephanis",
+      "status": "verified"
     },
     {
       "model": "OPPO A57",
@@ -3536,10 +3536,10 @@
     {
       "model": "TECNO POP 7",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.legit.co.za/cdn/shop/files/2012010087443.png?v=1688623386",
+      "source_page": "https://www.legit.co.za/products/tecno-pop-7-64gb-dual-sim-34465201",
+      "source_name": "LEGiT",
+      "status": "verified"
     },
     {
       "model": "VIVO Y20S",
