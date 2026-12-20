@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 255,
-  "pending_image_count": 323,
+  "verified_image_count": 263,
+  "pending_image_count": 315,
   "models": [
     {
       "model": "HONOR X70",
@@ -2024,10 +2024,10 @@
     {
       "model": "VIVO V40 LITE (IDN)",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://down-id.img.susercontent.com/file/sg-11134201-7rdy6-m148bpjlk47l6b",
+      "source_page": "https://shop.vivo.com/id/product/2149?skuId=8599",
+      "source_name": "vivo Indonesia official product listing",
+      "status": "verified"
     },
     {
       "model": "VIVO V40 SE",
@@ -2080,50 +2080,50 @@
     {
       "model": "VIVO IQOO Z9 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://in-exstatic-vivofs.vivo.com/gdHFRinHEMrj3yPG/1710220886904/5baa6e1fe56ead8c3cebee68dcef6162.png",
+      "source_page": "https://www.iqoo.com/in/product/productCompare",
+      "source_name": "iQOO official",
+      "status": "verified"
     },
     {
       "model": "REALME 14",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://static.comunicae.com/photos/notas/1262474/14_5G_PDP_Mecha_Silver_front-and-back.png",
+      "source_page": "https://notasdeprensa.es/1262474/realme-14-5g-mejora-la-estetica-de-los",
+      "source_name": "Comunicae",
+      "status": "verified"
     },
     {
       "model": "REALME GT NEO 5",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mobilecity.vn/mobilecity-vn/images/2023/02/realme-gt-neo-5-5g-trang.jpg.webp",
+      "source_page": "https://mobilecity.vn/dien-thoai/realme-gt-neo-5-pin-5000-mah-sac-150w.html",
+      "source_name": "MobileCity",
+      "status": "verified"
     },
     {
       "model": "REALME GT NEO 5 SE",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://technave.com/data/files/article/202304040331037423.png",
+      "source_page": "https://technave.com/gadget/realme-GT-Neo-5-SE-release-SD-7-Gen-2-5500mAh-battery-and-144Hz-AMOLED-from-RM1345-34006.html",
+      "source_name": "TechNave",
+      "status": "verified"
     },
     {
       "model": "REALME GT 3",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://d2e6ccujb3mkqf.cloudfront.net/b1e0307b-6e4f-45c1-84d5-59bba001e547-1_e5c1a1cd-5787-4271-b0f4-08f229a669df.jpg",
+      "source_page": "https://www.backmarket.co.uk/en-gb/p/realme-gt3",
+      "source_name": "Back Market",
+      "status": "verified"
     },
     {
       "model": "REALME GT 5",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.giztop.com/media/catalog/product/cache/97cc1143d2e20f2b0c8ea91aaa12053c/r/e/realme_gt_5-.png",
+      "source_page": "https://www.giztop.com/realme-gt-5.html",
+      "source_name": "Giztop",
+      "status": "verified"
     },
     {
       "model": "REALME GT 5 240W",
@@ -2136,10 +2136,10 @@
     {
       "model": "OPPO RENO 13F 4G/5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://s.isanook.com/hi/0/ui/321/1608251/reno13_f_1.jpg",
+      "source_page": "https://www.sanook.com/hitech/1608251/",
+      "source_name": "Sanook",
+      "status": "verified"
     },
     {
       "model": "XIAOMI MI 10",
