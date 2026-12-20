@@ -299,7 +299,8 @@ class DataTransferManager(
 
     suspend fun commitImport(
         preview: ImportPreview,
-        duplicateStrategy: DuplicateStrategy
+        duplicateStrategy: DuplicateStrategy,
+        replaceExisting: Boolean = false
     ): Result<ImportExecutionResult> = withContext(Dispatchers.IO) {
         try {
             var inserted = 0
@@ -308,6 +309,9 @@ class DataTransferManager(
             var createdGroups = 0
 
             database.withTransaction {
+                if (replaceExisting) {
+                    dao.clearAllData()
+                }
                 val now = System.currentTimeMillis()
                 val existingGroups = dao.getAllGroupsOnce()
                     .associateBy { it.normalizedCode }
