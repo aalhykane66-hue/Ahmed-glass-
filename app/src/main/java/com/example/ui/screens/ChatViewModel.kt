@@ -200,7 +200,7 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
             try {
                 val databaseContext = buildDatabaseContext(text)
                 val prompt = when {
-                    databaseContext != null -> "$databaseContext\\n\\nسؤال المستخدم: $text"
+                    databaseContext != null -> "$databaseContext\n\nسؤال المستخدم: $text"
                     isCompatibilityQuestion(text) ->
                         "لم أعثر على موديل مطابق في قاعدة البيانات المحلية الحالية. لا تخمّن توافقاً من خارج البيانات. سؤال المستخدم: $text"
                     else -> text
