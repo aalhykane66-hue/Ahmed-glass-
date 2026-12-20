@@ -327,6 +327,7 @@ fun DemoBadge(modifier: Modifier = Modifier) {
 @Composable
 fun PhoneResultCard(
     item: PhoneWithGroup,
+    groupLocations: List<String> = emptyList(),
     isSelected: Boolean = false,
     onClick: () -> Unit,
     onEdit: (() -> Unit)? = null,
@@ -459,7 +460,8 @@ fun PhoneResultCard(
                     hasGroup = group != null,
                     isVerified = phone.isVerified
                 )
-                if (group != null) {
+                val locations = groupLocations.ifEmpty { listOfNotNull(group?.code) }
+                if (locations.isNotEmpty()) {
                     Surface(
                         shape = RoundedCornerShape(50),
                         color = GlassElectricBlue.copy(alpha = 0.22f),
@@ -477,7 +479,8 @@ fun PhoneResultCard(
                                 modifier = Modifier.size(13.dp)
                             )
                             Text(
-                                text = "مجموعة: ${group.code}",
+                                text = if (locations.size > 1) "الكراتين: ${locations.joinToString("، ")}"
+                                else "مجموعة: ${locations.first()}",
                                 style = MaterialTheme.typography.labelSmall,
                                 color = GlassTextPrimary
                             )
