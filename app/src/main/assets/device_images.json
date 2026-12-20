@@ -1,0 +1,4633 @@
+{
+  "schema_version": 1,
+  "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
+  "total_unique_models": 578,
+  "verified_image_count": 3,
+  "pending_image_count": 575,
+  "models": [
+    {
+      "model": "HONOR X70",
+      "image_type": "front_back_pair",
+      "image_url": "https://hshop.honorfile.com/pimages/product/GB10014040064201/group/800_800_2AE044A686C27AA72F9A6F3DB09463145F19C4347796D02Emp.png",
+      "source_page": "https://www.honor.com/cn/m/product/10086315602131.html",
+      "source_name": "متجر HONOR الرسمي",
+      "status": "verified"
+    },
+    {
+      "model": "HONOR GT PRO",
+      "image_type": "front_back_pair",
+      "image_url": "https://cdn.mobilecity.vn/mobilecity-vn/images/2025/04/honor-gt-pro-den.jpg",
+      "source_page": "https://mobilecity.vn/dien-thoai/honor-gt-pro-sieu-manh.html",
+      "source_name": "MobileCity product catalogue",
+      "status": "verified"
+    },
+    {
+      "model": "HONOR X9C",
+      "image_type": "front_back_pair",
+      "image_url": "https://mini-io-api.texnomart.uz/catalog/product/3579/357995/205514/539627e2-6847-4c4d-af87-704b19bc03af.webp",
+      "source_page": "https://texnomart.uz/ru/product/detail/357995/",
+      "source_name": "Texnomart product listing",
+      "status": "verified"
+    },
+    {
+      "model": "HUAWEI Y9S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HUAWEI Y9 PRIME 2019",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR 9X",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR 9X PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HUAWEI P SMART Z",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX SPARK 30",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX SPARK 30C",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX SMART 9",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO POP 9",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX SPARK GO 2025",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX HOT 50",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX SPARK GO 1",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX HOT 50I",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO SPARK GO 2",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX SMART 10",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO SPARK 40",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO SPARK 40C",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO SMART 10 PLUS",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX HOT 60",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX HOT 60I",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A35",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A55",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG M55",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAM A20",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAM A30",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAM A50",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAM A30S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAM A40S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAM A50S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAM M10S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAM M21",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAM M21 2021",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAM M21S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAM M30",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAM M30S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAM M31",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAM M31 PRIME",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAM M50",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAM F41",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VI T1 PRO 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TEC PHANTOM 9",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A51",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A52",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A53",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG S20 FE",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG S20 LITE",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG M31S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VI Y 93",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VI Y 93S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VI Y 95",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VI Y 90",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VI Y 91",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VI Y 91C",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VI Y 91C 2020",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VI Y 91I(INDIA)",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VI Y 1S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VI V11I",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VI U1",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OP A5S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OP A7",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OP A12",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OP A12S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OP A11K",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME 3",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME 3I",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME 3 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAM A10",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAM A10S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAM M10",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAM M01S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INF X626",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INF X627",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INF S4",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INF SMART HD",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INF SMART 3 PLUS",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "IT S15",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME 6 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME 7I",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME 8I",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME 9 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME 9 5G SPEED",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME 9 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME 9SE 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME C17",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME NARZO 50",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A96",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A92S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A76",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A11S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A32",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A33 2020",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A36",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A53 2020",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A53 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A53 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A54 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A55 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG F52 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO POP 8",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO SPARK 20",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO SPARK 20C",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO SPARK GO 2024",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX X6525",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX X655",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX X656",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX SMART 8 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX SMART 8 PLUS",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX SMART 8 HD",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX SMART 8",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX HOT 9",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX HOT 40I",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX HOT S5",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "ZTE AXON 60",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "ZTE AXON 60 LITE",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "ONEPLUS ACE RACING",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "ONEPLUS NORD CE 2 LITE 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A42 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A42 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A70",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A70S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG M42 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX NOTE 11",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX NOTE 12",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX NOTE 12 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX NOTE 30I",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HUAWEI Y60",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HUAWEI NOVA Y60",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO POVA 4 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME 14C",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME 14R",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME 17C",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A3 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A4",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A5 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO C71",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO C75",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "UMIDIGI G100X",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A56",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG M56",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG F56",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG S24 FE",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG S25 FE",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A37",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX HOT 50 PRO 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR X7B",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR X7C",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR X9",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX GT 30 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "RM NOTE 12 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "POCO X5 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "RM NOTE 12 PRO PLUS",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO X8 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR 600",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR 600 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HUAWEI Y8S 2019",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HUAWEI Y9",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR 8X",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX HOT 10",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A71",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A72 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A72 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A73",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A81",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG C55",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG M51",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG M53 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG M54 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG M55S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG M62",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG F54 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG F55",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG F62",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG NOTE 10 LITE",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y27S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y36 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y36 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y77T 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y78T 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y100",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y100T 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO T1 5G CHINA",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO IQOO Z5",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO IQOO Z7X",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO IQOO Z8X",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO IQOO Z7 CHINA",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y77 CHINA",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y78",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 13 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 13 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 13 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO X6",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO X6 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO X7 PRO 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO F5",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO RENO 11F 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 14S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAM A57",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAM A27",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 15 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO RENO 14 PRO 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO RENO 14 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "NOTHING 4A",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO F7",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR X8B",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR 8C",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR 400 LIGHTE",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR 200 LIGHTE",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "APPLE IPHONE 13 PRO MAX",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "APPLE IPHONE 14 PLUS",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "APPLE IPHONE 12 PRO MAX",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "APPLE IPHONE XS MAX",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "APPLE IPHONE 11 PRO MAX",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR X6C",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX SMART 20",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO SPARK 50",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "ITEL CITY 200",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX HOT 70",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 13 PRO 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 13 PRO 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "APPLE IPHONE 14 PRO MAX",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "APPLE IPHONE 15 PRO MAX",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI K30",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI K30 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI K30 ULTRA",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI K30S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI K40",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI K40 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI K40 PRO+",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI K40S 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI K50",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI K50 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 10 LITE",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 10 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 10 PRO MAX",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 11 5G CHINA",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 11 PRO 4G/5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 11 PRO PLUS",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 11E PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 11T 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 12 PRO 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 9 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 9 PRO MAX",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 9S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A80",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A90",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG M52 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO T3 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO V30 LITE 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO V30 SE",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO V40 LITE (IDN)",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO V40 SE",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO V50 LITE",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y100 (IDN)",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y100 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y200E",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y300",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO IQOO Z9 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME 14",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME GT NEO 5",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME GT NEO 5 SE",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME GT 3",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME GT 5",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME GT 5 240W",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO RENO 13F 4G/5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI MI 10",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI MI 10T",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI MI 10T LITE",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI MI 10T PRO 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI MI 11I 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI 11T",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI 11T PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI MI 11X",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI MI 11X PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI 12T",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI 12T PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI 13T",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI 13T PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI BLACK SHARK 4",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI BLACK SHARK 4 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI BLACK SHARK 4S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI BLACK SHARK 4S PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO X4 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO F2 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO F3",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO F4 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO M2 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO M4 PRO 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO M7 PRO 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO X2",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO X3",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO X3 GT",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO X3 NFC",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO X3 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO X4",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO X4 PRO 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HUAWEI HONOR X8A",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR X8 2022",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR X10",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR 10X LITE",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HUAWEI P SMART 2021",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HUAWEI Y7A",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "LG K42",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "LG K52",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "LG K61",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "LG K62",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "LG K62 PLUS",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "LG K92",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "ONEPLUS 3",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "ONEPLUS ACE 2",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "ONEPLUS NORD 3",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "ONEPLUS NORD 4",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "ONEPLUS NORD CE 3",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "ONEPLUS NORD CE 4 LITE",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "ONEPLUS NORD CE4",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO CAMON 20",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 11",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 11 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 14",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A72",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX SPARK 20",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX HOT 40",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO CAMON 20 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX NOTE 10 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HUAWEI Y9A",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX NOTE 30 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "ONEPLUS 10T",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO RENO 12F 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO RENO 13F 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A21",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A21S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y200",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR X7D",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR 200 SMART",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR 400 SMART",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "MO G75 (Motorola)",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO CAMON 30",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO CAMON 40",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX NOTE 40",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX POVA 6 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX NOTE 50 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX NOTE 50 PRO 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX GT 20 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME 12",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME 13",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO CAMON 16",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO CAMON 17 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO CAMON 18",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO POVA 5",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO SPARK 10 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO SPARK 20 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO SPARK 30 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX HOT 11S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX HOT 11S NFC",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX HOT 12 PLAY",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX HOT 20",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX HOT 20 PLAY",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX HOT 20S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX HOT 30",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX HOT 30 PLAY",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX HOT 40 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX HOT 50 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX GT 60",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX GT 60S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX SPARK 6",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX POVA 7",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAM 71",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAM 72",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR 400",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR 400 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "APPLE IPHONE 17 PRO MAX",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "APPLE IPHONE 18 PRO MAX",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "APPLE IPHONE 16 PRO MAX",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI K40 GAMING",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO K50 GAMING",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 12 TURBO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 12 PRO PLUS",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 12 PRO 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 12 EXPLORER",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 12 DISCOVERY",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 13 CHINA",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI NOTE 13R PRO 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO CAMON 20 PRIME",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO CAMON 20 PRO 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO CAMON 20S PRO 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO CAMON 30 PREMIER 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO CAMON 30 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI MI F4 GT 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO F3 GT 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO X5 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO X5 PRO 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO M6 PRO 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO X6 NEO 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX NOTE 30 VIP",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX GT 10 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TCL CL9",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A12",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A13 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A13 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A23",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG F13",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG M02",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A02",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A02S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A03",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A03S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A03 CORE",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A04",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A04S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A04E",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME 5",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME C11 2021",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME C15",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME C3",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME C21Y",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y20",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y20I",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR X6B",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR X5B",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX HOT 8",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX SMART 4",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX SMART 5",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX SMART 7",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A15",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A16",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A18",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A5 2020",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A9 2020",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI 9A",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI 9C",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI 10A",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI A1",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI A2 PLUS",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO KC8",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO SPARK 4",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG M13",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A17",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A57",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME 5I",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO POP 7",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y20S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y21",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX POVA 6",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME C55",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME C65",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME C67",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME C71",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME C75",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME NOTE 12",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A3",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A3X",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A40",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A5",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A5 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A58 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A5I",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A5X",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A60",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A79",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A80",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A98",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "MOTOROLA G05",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "MOTOROLA G15",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "MOTOROLA G35",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "MOTOROLA G56",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "MOTOROLA E15",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y19S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y29 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y28",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y21D",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO C81",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO C81X",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO C81 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO C85",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI A7 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI A7",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI 15A",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI REDMI 15C 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX NOTE 7",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX NOTE 8",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX NOTE 10",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX NOTE 11 PRO",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX NOTE 11S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX X690",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX X693",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO POVA 2",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO POVA 3",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A05",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A05S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A06",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A06S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A07",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG F06",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG F7",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG M05",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG M06",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG M07",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG M17E",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME C51",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME C51 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME C53",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME C61",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME C63",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX NOTE 50",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX NOTE 60",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX NOTE 60X",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX NOTE 70",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX NOTE 80",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME NARZO N53",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME 13C",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME 13C 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME 13R",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME NOTE 13R",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO POP 20",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO SPARK GO 3",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO SPARK 40 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y04",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y05",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y19E",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y29S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX HOT 60I 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "ITEL CITY 100",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO C65",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "XIAOMI POCO M6 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "NOKIA C31",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TCL 40 SE",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HUAWEI NOVA Y70",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HUAWEI NOVA Y70 PLUS",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HUAWEI NOVA Y71",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HUAWEI NOVA Y72",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR X5C PLUS",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR X5D",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR X6D",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR PLAY 3",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR X50",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR 500 SMART",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "ZTE BLADE A35",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "ZTE BLADE A55",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO APLUS X7",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO X7A",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO PLAY 10",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO PLAY 10A",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG A08",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG F05",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG F70E",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO Y19E IND",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR X5C",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR PLAY 30 PLUS",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR X7",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR X7A",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR PLAY 10",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR PLAY 10A",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO A55",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX HOT 9C",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX HOT 10A",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO K2020",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO A9 2020",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME 9 3",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME C8",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "SAMSUNG M11",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME BYPOF 7",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "VIVO N20S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR X8 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME NARZO 30",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME P3",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME Q3S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME Q5 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "REALME V25",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO K10 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO K10X",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO K9S",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "OPPO RENO 4Z 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "INFINIX SMART 10 HD",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO CAMON 30 4G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "TECNO CAMON 30 5G",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    },
+    {
+      "model": "HONOR X8D",
+      "image_type": "front_back_pair",
+      "image_url": null,
+      "source_page": null,
+      "source_name": null,
+      "status": "pending"
+    }
+  ]
+}
