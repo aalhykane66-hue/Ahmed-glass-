@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 232,
-  "pending_image_count": 346,
+  "verified_image_count": 238,
+  "pending_image_count": 340,
   "models": [
     {
       "model": "HONOR X70",
@@ -1992,34 +1992,34 @@
     {
       "model": "SAMSUNG M52 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.eberry.cz/skycms/public/images/700/047/large/samsmm526bzkgeuzc1.jpg",
+      "source_page": "https://www.eberry.cz/mobilni-telefon-samsung-galaxy-m52-5g-8gb-128gb-cerny-rozbaleno-24-mesicu-zaruka",
+      "source_name": "eBerry",
+      "status": "verified"
     },
     {
       "model": "VIVO T3 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mobilecity.vn/mobilecity-vn/images/2024/03/vivo-t3-5g-xanh-dam.jpg",
+      "source_page": "https://mobilecity.vn/dien-thoai/vivo-t3-5g-dimensity-7200.html",
+      "source_name": "MobileCity",
+      "status": "verified"
     },
     {
       "model": "VIVO V30 LITE 4G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.kalvo.com/uploads/img/gallery/60213-vivo-v30-lite-4g-2.jpg",
+      "source_page": "https://pt.kalvo.com/vivo-v30-lite-4g-103612.html",
+      "source_name": "Kalvo",
+      "status": "verified"
     },
     {
       "model": "VIVO V30 SE",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://de-gdpr-exstatic-vivofs.vivo.com/sFhAQhTYYDsNOJz1/1711957612635/83fb5312ece2174165f6337f1b7380d3.png",
+      "source_page": "https://www.vivo.com/co/products/param/v30-se",
+      "source_name": "vivo Colombia official",
+      "status": "verified"
     },
     {
       "model": "VIVO V40 LITE (IDN)",
@@ -2040,10 +2040,10 @@
     {
       "model": "VIVO V50 LITE",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.beebom.com/mobile/vivo-v50-lite-4g-front-and-back-2.png",
+      "source_page": "https://gadgets.beebom.com/mobile/vivo-v50-lite",
+      "source_name": "Beebom Gadgets",
+      "status": "verified"
     },
     {
       "model": "VIVO Y100 (IDN)",
@@ -2056,10 +2056,10 @@
     {
       "model": "VIVO Y100 4G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1711018985932/1931930bf29a8378a2721ef400663bf8.png",
+      "source_page": "https://www.vivo.com/id/products/param/y100-4g",
+      "source_name": "vivo Indonesia official",
+      "status": "verified"
     },
     {
       "model": "VIVO Y200E",
