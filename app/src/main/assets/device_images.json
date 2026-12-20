@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 550,
-  "pending_image_count": 28,
+  "verified_image_count": 553,
+  "pending_image_count": 25,
   "models": [
     {
       "model": "HONOR X70",
@@ -3968,10 +3968,10 @@
     {
       "model": "SAMSUNG F7",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://technave.com/data/files/article/202510061004212955.jpg",
+      "source_page": "https://technave.com/gadget/Samsung-Galaxy-F07-Price-in-Malaysia-Specs-44391.html",
+      "source_name": "TechNave",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG M05",
@@ -4328,18 +4328,18 @@
     {
       "model": "OPPO APLUS X7",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://data.clickforshop.it/imgprodotto/oppo-ax7-smartphone-6-2-hd-dual-sim-ram-4-gb-memoria-64-gb-android-8-1-colore-glaze-blue_298289_zoom.jpg",
+      "source_page": "https://www.clickforshop.it/oppo-ax7-smartphone-6-2-hd-dual-sim-ram-4-gb-memoria-64-gb-android-8-1-colore-glaze-blue-P82676.htm",
+      "source_name": "ClickForShop",
+      "status": "verified"
     },
     {
       "model": "OPPO X7A",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://data.clickforshop.it/imgprodotto/oppo-ax7-smartphone-6-2-hd-dual-sim-ram-4-gb-memoria-64-gb-android-8-1-colore-glaze-blue_298289_zoom.jpg",
+      "source_page": "https://www.clickforshop.it/oppo-ax7-smartphone-6-2-hd-dual-sim-ram-4-gb-memoria-64-gb-android-8-1-colore-glaze-blue-P82676.htm",
+      "source_name": "ClickForShop",
+      "status": "verified"
     },
     {
       "model": "OPPO PLAY 10",
