@@ -185,7 +185,26 @@ class AhmedGlassDatabaseAndImportTest {
 
 
     @Test
-    fun `approved 44-carton inventory imports every model and isolates groups`() = runBlocking {
+    fun `approved 44-carton inventory replaces old data and isolates groups`() = runBlocking {
+        val oldGroupId = repository.saveGroup(
+            existingId = null,
+            code = "OLD-GROUP",
+            name = "مجموعة قديمة",
+            screenSizeInch = "",
+            dimensionsMm = "",
+            glassShape = "",
+            notes = ""
+        ).getOrThrow()
+        repository.savePhone(
+            existingId = null,
+            brand = "OLD",
+            modelName = "CUSTOM MODEL",
+            aliases = "",
+            groupId = oldGroupId,
+            isVerified = true,
+            verificationNote = ""
+        ).getOrThrow()
+
         val context = ApplicationProvider.getApplicationContext<Context>()
         val preview = context.assets.open("cartons_inventory-v2.json").use { input ->
             transferManager.parseAndValidateJson(input).getOrThrow()
@@ -197,7 +216,11 @@ class AhmedGlassDatabaseAndImportTest {
         assertEquals(1143, preview.newModels.size)
         assertEquals(5, preview.duplicateInFileCount)
 
-        val execution = transferManager.commitImport(preview, DuplicateStrategy.SKIP).getOrThrow()
+        val execution = transferManager.commitImport(
+            preview,
+            DuplicateStrategy.SKIP,
+            replaceExisting = true
+        ).getOrThrow()
         assertEquals(1143, execution.insertedModels)
         assertEquals(5, execution.skippedDuplicates)
         assertEquals(60, execution.createdGroups)
@@ -207,6 +230,7 @@ class AhmedGlassDatabaseAndImportTest {
         assertEquals(578, stats.totalModels)
         assertEquals(60, stats.totalGroups)
         assertEquals(578, stats.verifiedModels)
+        assertTrue(repository.searchPhones("OLD CUSTOM MODEL").first().isEmpty())
 
         // HONOR X7B is intentionally present in two separate cartons/groups.
         val repeatedModel = repository.searchPhones("HONOR X7B").first()
