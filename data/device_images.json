@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 46,
-  "pending_image_count": 532,
+  "verified_image_count": 54,
+  "pending_image_count": 524,
   "models": [
     {
       "model": "HONOR X70",
@@ -496,26 +496,26 @@
     {
       "model": "OP A5S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn1.productnation.co/stg/sites/5/5ea10fef9cf2c.jpeg",
+      "source_page": "https://productnation.co/id/product/oppo-a5s",
+      "source_name": "ProductNation",
+      "status": "verified"
     },
     {
       "model": "OP A7",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://spec.pk/uploads/2022/10/Oppo-A7-price-in-pakistan-by-mobileoye-pk_.jpg",
+      "source_page": "https://spec.pk/oppo-a7",
+      "source_name": "Spec.pk",
+      "status": "verified"
     },
     {
       "model": "OP A12",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.phonehouse.es/res/products-image/1/0/2/0/2/1/1020215-3071159.jpg?auto=format&h=800&q=40&trim=auto&w=800",
+      "source_page": "https://www.phonehouse.es/movil/oppo/a12-64gb-4gb-ram.html",
+      "source_name": "Phone House",
+      "status": "verified"
     },
     {
       "model": "OP A12S",
@@ -528,34 +528,34 @@
     {
       "model": "OP A11K",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://1.bp.blogspot.com/-CoA7xYJuf4w/XvF2fC2IKnI/AAAAAAAAoCM/Sh1FTFiP-FEtFkpGaIHoXLW26kDx5q70wCLcBGAsYHQ/s400/Oppo%2BA11k%2BLaunched%2BWith%2B13%2BMP%2BDual%2BRear%2BCameras%2B-%2BFeatures%252C%2BSpecifications%2Band%2BPrices.png",
+      "source_page": "https://www.egadgetsinfo.com/2020/06/oppo-a11k-launched-with-13-mp-dual-rear-camers-features-specifications-prices.html",
+      "source_name": "eGadgetsInfo",
+      "status": "verified"
     },
     {
       "model": "REALME 3",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://welectronics.com/images/stories/virtuemart/product/realme3blue5.jpg",
+      "source_page": "https://welectronics.com/shop/gsm-phones/realme-3-rmx1825-blue-4gb-ram-64gb-rom-mediatek-mt6771-helio-p60-gsm-unlocked-phone-detail",
+      "source_name": "Welectronics",
+      "status": "verified"
     },
     {
       "model": "REALME 3I",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.beebom.com/mobile/realme-3i-front-and-back1.png",
+      "source_page": "https://gadgets.beebom.com/compare/lava-x3-vs-realme-3i",
+      "source_name": "Beebom Gadgets",
+      "status": "verified"
     },
     {
       "model": "REALME 3 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.theunbiasedblog.com/wp-content/uploads/2019/04/imgonline-com-ua-twotoone-px9lh9BuqsK60mu.jpg",
+      "source_page": "https://www.theunbiasedblog.com/2019/04/realme-3-pro-launch.html",
+      "source_name": "The Unbiased Blog",
+      "status": "verified"
     },
     {
       "model": "SAM A10",
@@ -640,10 +640,10 @@
     {
       "model": "REALME 6 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.beebom.com/mobile/realme-6-pro-front-and-back-2.png",
+      "source_page": "https://gadgets.beebom.com/mobile/realme-6-pro",
+      "source_name": "Beebom Gadgets",
+      "status": "verified"
     },
     {
       "model": "REALME 7I",
