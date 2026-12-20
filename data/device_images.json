@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 23,
-  "pending_image_count": 555,
+  "verified_image_count": 31,
+  "pending_image_count": 547,
   "models": [
     {
       "model": "HONOR X70",
@@ -232,18 +232,18 @@
     {
       "model": "SAM A50",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.donanimhaber.com/images/images/haber/108270/src/Orta-sinifa-ekrandan-parmak-izi-okuma-ozelligi-geldi-Karsinizda-Samsung-Galaxy-A50108270_0_0.jpg",
+      "source_page": "https://www.donanimhaber.com/Orta-sinifa-ekrandan-parmak-izi-okuma-ozelligi-geldi-Karsinizda-Samsung-Galaxy-A50--108270",
+      "source_name": "DonanımHaber",
+      "status": "verified"
     },
     {
       "model": "SAM A30S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.tunisianet.com.tn/139887-large/smartphone-samsung-galaxy-a30s-4-go-64-go-vert.jpg",
+      "source_page": "https://www.tunisianet.com.tn/smartphone-tunisie/37623-smartphone-samsung-galaxy-a30s-4-go-64-go-vert.html",
+      "source_name": "Tunisianet",
+      "status": "verified"
     },
     {
       "model": "SAM A40S",
@@ -256,26 +256,26 @@
     {
       "model": "SAM A50S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mobilniki.net/i/4596/samsunggalaxya50s_23140.jpg",
+      "source_page": "https://www.mobilniki.net/samsung-galaxy-a50s",
+      "source_name": "Mobilniki",
+      "status": "verified"
     },
     {
       "model": "SAM M10S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.tgdd.vn/Products/Images/42/209540/samsung-galaxy-m10s-blue-600x600.jpg",
+      "source_page": "https://www.thegioididong.com/dtdd/samsung-galaxy-m10s",
+      "source_name": "The Gioi Di Dong",
+      "status": "verified"
     },
     {
       "model": "SAM M21",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://images.fonearena.com/blog/wp-content/uploads/2020/03/Samsung-Galaxy-M21-1.jpg",
+      "source_page": "https://www.fonearena.com/blog/311300/samsung-galaxy-m21-price-cut-india.html",
+      "source_name": "FoneArena",
+      "status": "verified"
     },
     {
       "model": "SAM M21 2021",
@@ -288,26 +288,26 @@
     {
       "model": "SAM M21S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2025/03/Galaxy-M21s-Azul.png",
+      "source_page": "https://tecnoblog.net/produtos/samsung-galaxy-m21s/",
+      "source_name": "Tecnoblog",
+      "status": "verified"
     },
     {
       "model": "SAM M30",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://media.tatacroma.com/Croma%20Assets/Communication/Mobiles/Images/221018_0_zar90l.png",
+      "source_page": "https://www.croma.com/samsung-galaxy-m30-6gb-ram-128gb-black-/p/221018",
+      "source_name": "Croma",
+      "status": "verified"
     },
     {
       "model": "SAM M30S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://devicehd.com/img_dir/smartphones/samsung-galaxy-m30s-1.png",
+      "source_page": "https://devicehd.com/smartphones/cn/product/63e96260ff7af4b68a304d70/",
+      "source_name": "DeviceHD",
+      "status": "verified"
     },
     {
       "model": "SAM M31",
