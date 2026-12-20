@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 116,
-  "pending_image_count": 462,
+  "verified_image_count": 126,
+  "pending_image_count": 452,
   "models": [
     {
       "model": "HONOR X70",
@@ -1152,10 +1152,10 @@
     {
       "model": "SAMSUNG S24 FE",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://object.pscloud.io/cms/cms/Photo/img_0_77_6161_0_1_XfulNe.webp",
+      "source_page": "https://www.sulpak.kz/g/smartfoniy-samsung-galaxy-s24-fe-5g-256gb-gray",
+      "source_name": "Sulpak",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG S25 FE",
@@ -1184,10 +1184,10 @@
     {
       "model": "HONOR X7B",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://images.fonearena.com/blog/wp-content/uploads/2024/04/HONOR-X7b.jpg",
+      "source_page": "https://www.fonearena.com/blog/420953/honor-x7b-price-specifications.html",
+      "source_name": "FoneArena",
+      "status": "verified"
     },
     {
       "model": "HONOR X7C",
@@ -1200,34 +1200,34 @@
     {
       "model": "HONOR X9",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.allmarket.ge/2405/68/04/74/44ce111935a040f68bc2d8a46856e169/92115-744533.png",
+      "source_page": "https://allmarket.ge/ka/product/92115-mobiluri-teleponi-honor-x9_-6gb_-128gb_-dual-sim_-midnight-black",
+      "source_name": "Allmarket",
+      "status": "verified"
     },
     {
       "model": "INFINIX GT 30 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_767965-MLA85400485389_052025-F.jpg",
+      "source_page": "https://www.mercadolibre.com.mx/blog/reviews/infinix-gt-30-30-pro-5g-dual-sim",
+      "source_name": "Mercado Libre",
+      "status": "verified"
     },
     {
       "model": "RM NOTE 12 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://chobs.mistoremx.com/images/202306/goods_img/0_P_1686184297683.jpg",
+      "source_page": "https://mistoremx.com/goods.php?id=1163",
+      "source_name": "Mi Store Mexico",
+      "status": "verified"
     },
     {
       "model": "POCO X5 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://i01.appmifile.com/v1/MI_18455B3E4DA706226CF7535A58E875F0267/pms_1675228872.08449147.png?q=85&thumb=1",
+      "source_page": "https://www.mi.com/nl/product/poco-x5-pro-5g/buy/",
+      "source_name": "Xiaomi official",
+      "status": "verified"
     },
     {
       "model": "RM NOTE 12 PRO PLUS",
@@ -1240,18 +1240,18 @@
     {
       "model": "XIAOMI POCO X8 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.phonelectrics.com/cdn/shop/files/PocoX8Pro-2.jpg?v=1774580664&width=1946",
+      "source_page": "https://www.phonelectrics.com/products/poco-x8-pro-512gb",
+      "source_name": "Phonelectrics",
+      "status": "verified"
     },
     {
       "model": "HONOR 600",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mafrservices.com/pim-content/UAE/media/product/2295714/1776416400/2295714_main.jpg",
+      "source_page": "https://www.carrefouruae.com/mafuae/en/smartphones/honor-600-8-256gb-5g-black/p/2295714",
+      "source_name": "Carrefour UAE",
+      "status": "verified"
     },
     {
       "model": "HONOR 600 PRO",
@@ -3136,18 +3136,18 @@
     {
       "model": "XIAOMI POCO X5 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://i01.appmifile.com/v1/MI_18455B3E4DA706226CF7535A58E875F0267/pms_1675228872.08449147.png?q=85&thumb=1",
+      "source_page": "https://www.mi.com/nl/product/poco-x5-pro-5g/buy/",
+      "source_name": "Xiaomi official",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO X5 PRO 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://i01.appmifile.com/v1/MI_18455B3E4DA706226CF7535A58E875F0267/pms_1675228872.08449147.png?q=85&thumb=1",
+      "source_page": "https://www.mi.com/nl/product/poco-x5-pro-5g/buy/",
+      "source_name": "Xiaomi official",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO M6 PRO 4G",
