@@ -96,9 +96,13 @@ abstract class AppDatabase : RoomDatabase() {
                                     "Expected $EXPECTED_GROUPS compatibility groups, found ${preview.standaloneGroups.size}."
                                 }
 
-                                // Remove only built-in demo records. Keep any real user data and merge safely.
-                                dbInstance.glassCompatibilityDao().clearDemoData()
-                                val result = transferManager.commitImport(preview, DuplicateStrategy.SKIP).getOrThrow()
+                                // The user approved this inventory as the complete replacement for the old database.
+                                // Clear and import inside one Room transaction so a failed import rolls back safely.
+                                val result = transferManager.commitImport(
+                                    preview,
+                                    DuplicateStrategy.SKIP,
+                                    replaceExisting = true
+                                ).getOrThrow()
                                 require(result.invalidCount == 0) { "Import reported ${result.invalidCount} invalid rows." }
                                 preferences.edit().putBoolean(KEY_APPROVED_CARTONS_IMPORTED, true).apply()
                                 Log.i(TAG, "Approved cartons imported: ${result.insertedModels} added, ${result.skippedDuplicates} already present, ${result.createdGroups} groups created.")
