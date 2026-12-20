@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 437,
-  "pending_image_count": 141,
+  "verified_image_count": 440,
+  "pending_image_count": 138,
   "models": [
     {
       "model": "HONOR X70",
@@ -3576,10 +3576,10 @@
     {
       "model": "REALME C65",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.powerplanetonline.com/cdnassets/realme_c65_4g_negro_01_l.jpg",
+      "source_page": "https://www.powerplanetonline.com/fr/realme-c65-4g-8go256go-noir-telephone-portable",
+      "source_name": "Powerplanetonline",
+      "status": "verified"
     },
     {
       "model": "REALME C67",
@@ -3768,18 +3768,18 @@
     {
       "model": "VIVO Y28",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1719369496579/361d9f0b7c88e6e42fe449b707b9c80e.png",
+      "source_page": "https://www.vivo.com/iq/ar/products/y28",
+      "source_name": "vivo Iraq official",
+      "status": "verified"
     },
     {
       "model": "VIVO Y21D",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://med.csmobiles.com/1830161-product_main_2x/vivo-y21d-4gb-128gb-6-68-lcd-6500mah-purpura.jpg",
+      "source_page": "https://csmobiles.com/pt/telemoveis/225149-vivo-y21d-4gb-128gb-6-68-lcd-6500mah-purpura-6932204521460.html",
+      "source_name": "CSMobiles",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO C81",
