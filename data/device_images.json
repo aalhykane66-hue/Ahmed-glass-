@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 328,
-  "pending_image_count": 250,
+  "verified_image_count": 336,
+  "pending_image_count": 242,
   "models": [
     {
       "model": "HONOR X70",
@@ -2752,10 +2752,10 @@
     {
       "model": "INFINIX NOTE 50 PRO 4G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://qaranphone.com/wp-content/uploads/2025/03/Infinix-Note-50-Pro-4G-1.webp",
+      "source_page": "https://qaranphone.com/mobiles/infinix-note-50-pro-4g-specs-price/",
+      "source_name": "QaranPhone",
+      "status": "verified"
     },
     {
       "model": "INFINIX GT 20 PRO",
@@ -2776,10 +2776,10 @@
     {
       "model": "REALME 13",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.donanimhaber.com/images/images/haber/180459/src/realme-13-4g-uygun-fiyatla-yuksek-performans-sunmayi-hedefliyor180459_0.jpg",
+      "source_page": "https://www.donanimhaber.com/realme-13-4g-uygun-fiyatla-yuksek-performans-sunmayi-hedefliyor--180459",
+      "source_name": "DonanımHaber",
+      "status": "verified"
     },
     {
       "model": "TECNO CAMON 16",
@@ -2800,42 +2800,42 @@
     {
       "model": "TECNO CAMON 18",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://i.miot.ua/u/CatalogueImage/tecno-camon-18-ch6n-6128gb-dual-sim-dusk-grey-4895180773358-431341_.jpg",
+      "source_page": "https://miot.ua/ru/tecno-camon-18-ch6n-6128gb-dual-sim-dusk-grey-4895180773358-3030128/p43134/",
+      "source_name": "Miot",
+      "status": "verified"
     },
     {
       "model": "TECNO POVA 5",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://files.tecnoblog.net/wp-content/uploads/2025/04/Tecno-Pova-5-Mecha-Black.png",
+      "source_page": "https://tecnoblog.net/produtos/tecno-pova-5/",
+      "source_name": "Tecnoblog",
+      "status": "verified"
     },
     {
       "model": "TECNO SPARK 10 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://minapi.beemarket.uz/prod-media/productImages/thumbnails/medium/17182579202NdNU7B2kgIl.webp",
+      "source_page": "https://market.beeline.uz/smartfony/tecno-spark-10-pro-starry-black-8256-gb",
+      "source_name": "BeeMarket",
+      "status": "verified"
     },
     {
       "model": "TECNO SPARK 20 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://d13pvy8xd75yde.cloudfront.net/global/spark-20-pro/product/hei.png",
+      "source_page": "https://www.tecno-mobile.com/et-en/phones/tech-specs/techspecs/spark-20-pro/",
+      "source_name": "TECNO official",
+      "status": "verified"
     },
     {
       "model": "TECNO SPARK 30 4G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.priceinkenya.com/_ipx/b_%23ffffff%2Cf_png%2Cq_75%2Cfit_contain%2Cs_300x300/https%3A/api.priceinkenya.com/media/138311/conversions/Tecno-Spark-30-a-medium.webp",
+      "source_page": "https://www.priceinkenya.com/product/112943-tecno-spark-30",
+      "source_name": "Price in Kenya",
+      "status": "verified"
     },
     {
       "model": "INFINIX HOT 11S",
@@ -2848,10 +2848,10 @@
     {
       "model": "INFINIX HOT 11S NFC",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.infinix.pl/cdn/shop/products/black_8da7b956-e978-4aa1-8388-3dcd5aeab346.png?v=1652803951",
+      "source_page": "https://www.infinix.pl/products/hot-11s-nfc",
+      "source_name": "Infinix official",
+      "status": "verified"
     },
     {
       "model": "INFINIX HOT 12 PLAY",
