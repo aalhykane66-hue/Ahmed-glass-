@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 141,
-  "pending_image_count": 437,
+  "verified_image_count": 148,
+  "pending_image_count": 430,
   "models": [
     {
       "model": "HONOR X70",
@@ -928,10 +928,10 @@
     {
       "model": "ZTE AXON 60",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.3dnews.ru/assets/external/illustrations/2024/05/08/1104494/gsmarena_005.jpg",
+      "source_page": "https://3dnews.ru/1104494/anonsirovani-smartfoni-axon-60-i-axon-60-lite-na-chipah-unisoc",
+      "source_name": "3DNews",
+      "status": "verified"
     },
     {
       "model": "ZTE AXON 60 LITE",
@@ -952,10 +952,10 @@
     {
       "model": "ONEPLUS NORD CE 2 LITE 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.mi4canada.com/wp-content/uploads/2022/05/Nord-ce2-lite-Black.jpg",
+      "source_page": "https://www.mi4canada.com/oneplus-nord-ce-2-lite-5g-8gb-128gb-dual-sim-black-dusk-global-version/",
+      "source_name": "Mi4Canada",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A42 4G",
@@ -1144,10 +1144,10 @@
     {
       "model": "SAMSUNG F56",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://helpix.ru/samsung/galaxy_f56_5g/pic/05.jpg",
+      "source_page": "https://helpix.ru/samsung/galaxy_f56_5g/",
+      "source_name": "Helpix",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG S24 FE",
@@ -1336,10 +1336,10 @@
     {
       "model": "SAMSUNG C55",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.beebom.com/mobile/2024/04/Samsung-Galaxy-C55-1.png",
+      "source_page": "https://gadgets.beebom.com/mobile/samsung-galaxy-c55-5g",
+      "source_name": "Beebom Gadgets",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG M51",
@@ -1360,10 +1360,10 @@
     {
       "model": "SAMSUNG M54 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://samsungbrshop.vtexassets.com/arquivos/ids/205986-600-auto?aspect=true&height=auto&v=638152230996570000&width=600",
+      "source_page": "https://shop.samsung.com/br/galaxy-m54-5g/p",
+      "source_name": "Samsung Brazil official",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG M55S",
@@ -1376,18 +1376,18 @@
     {
       "model": "SAMSUNG M62",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mafrservices.com/sys-master-root/h3c/hd0/13200873029662/1790861_main.jpg",
+      "source_page": "https://www.carrefouruae.com/mafuae/en/smartphones/samsung-m62-8-128gb-ds-4g-black/p/1790861",
+      "source_name": "Carrefour UAE",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG F54 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.techspecs.info/_next/image/?q=75&url=https%3A%2F%2Fwww.techspecs.info%2Fuploads%2FSamsung_Galaxy_F54_Specifcation_46a86d7736.jpg&w=828",
+      "source_page": "https://www.techspecs.info/samsung-galaxy-f54/",
+      "source_name": "TechSpecs",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG F55",
