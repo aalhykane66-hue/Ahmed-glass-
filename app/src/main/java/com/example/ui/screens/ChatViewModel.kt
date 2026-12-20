@@ -219,7 +219,7 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
                     else -> text
                 }
                 checkNotNull(conversation).sendMessageAsync(prompt).collect { chunk ->
-                    response.append(chunk.text)
+                    response.append(chunk.toString())
                     _state.update { it.copy(streamingText = response.toString()) }
                 }
                 val completed = updated + AssistantMessage("assistant", response.toString())
