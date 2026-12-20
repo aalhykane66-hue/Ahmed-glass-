@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 443,
-  "pending_image_count": 135,
+  "verified_image_count": 449,
+  "pending_image_count": 129,
   "models": [
     {
       "model": "HONOR X70",
@@ -2944,10 +2944,10 @@
     {
       "model": "INFINIX POVA 7",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://d13pvy8xd75yde.cloudfront.net/phones/lj8k/pova7%E7%B3%BB%E7%B1%BB800%E5%9B%BE/LJ6.png",
+      "source_page": "https://www.tecno-mobile.com/phones/tech-specs/techspecs/pova-7/",
+      "source_name": "TECNO official",
+      "status": "verified"
     },
     {
       "model": "SAM 71",
@@ -3016,10 +3016,10 @@
     {
       "model": "XIAOMI POCO K50 GAMING",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.bdstall.com/product-image/giant_226868.jpg",
+      "source_page": "https://www.bdstall.com/details/xiaomi-redmi-k50-gaming-93849/",
+      "source_name": "BDStall",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 12 TURBO",
@@ -3064,18 +3064,18 @@
     {
       "model": "XIAOMI REDMI NOTE 13 CHINA",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://simplybuy.pl/cdn/shop/files/14126_Redmi_Note_13_5G-white-1-1600px_25281_2529.png?v=1705321328",
+      "source_page": "https://simplybuy.pl/products/redmi-note-13-5g",
+      "source_name": "SimplyBuy",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 13R PRO 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://simplybuy.pl/cdn/shop/files/14126_Redmi_Note_13_5G-white-1-1600px_25281_2529.png?v=1705321328",
+      "source_page": "https://simplybuy.pl/products/redmi-note-13-5g",
+      "source_name": "SimplyBuy",
+      "status": "verified"
     },
     {
       "model": "TECNO CAMON 20 PRIME",
@@ -3488,10 +3488,10 @@
     {
       "model": "TECNO KC8",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.phoneplacekenya.com/wp-content/uploads/2019/09/Tecno-Spark-4-c_result.jpg",
+      "source_page": "https://www.phoneplacekenya.com/product/tecno-spark-4/",
+      "source_name": "Phone Place Kenya",
+      "status": "verified"
     },
     {
       "model": "TECNO SPARK 4",
@@ -3560,10 +3560,10 @@
     {
       "model": "INFINIX POVA 6",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn5.coppel.com/mkp/74624401-1.jpg",
+      "source_page": "https://www.coppel.com/pdp/celular-tecno-pova-6-256-gb-8-gb-ram-meteorite-gris-mkp-74624401",
+      "source_name": "Coppel",
+      "status": "verified"
     },
     {
       "model": "REALME C55",
