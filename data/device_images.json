@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 263,
-  "pending_image_count": 315,
+  "verified_image_count": 270,
+  "pending_image_count": 308,
   "models": [
     {
       "model": "HONOR X70",
@@ -2144,42 +2144,42 @@
     {
       "model": "XIAOMI MI 10",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://xistore-spb.ru/image/cache/catalog/Mi/Xiaomi%20Mi%2010/Xiaomi%20Mi%2010%20Ice%20Sea%20Blue%20%28%E2%95%A8%D0%A1%E2%95%A8%E2%95%95%E2%95%A4%D0%90%E2%95%A4%D0%9E%E2%95%A8%E2%95%96%E2%95%A8%E2%95%9B%E2%95%A8%E2%96%93%E2%95%A4%D0%9B%E2%95%A8%E2%95%95%E2%95%A0%D0%96%29/1-600x600.png",
+      "source_page": "https://xistore-spb.ru/smartfony/mi-seriya/mi-10/xiaomi_mi_10_12_256gb_ice_sea_blue_b_ryuzovyj",
+      "source_name": "XiStore",
+      "status": "verified"
     },
     {
       "model": "XIAOMI MI 10T",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://mstore.cdn.shoprenter.hu/custom/mstore/image/data/product/xiaomi-mi-10t-pro-5g-8-128-okostelefon/mi-10t-cosmic-black-01.jpg.webp?lastmod=1720618422.1741959893",
+      "source_page": "https://mstore.hu/xiaomi-mi-10t-5g-8-128-okostelefon-cosmic-black-1573",
+      "source_name": "MStore",
+      "status": "verified"
     },
     {
       "model": "XIAOMI MI 10T LITE",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.orange.pl/medias/sys_master/root/images/h41/h21/10305974960158/1-mobile.png",
+      "source_page": "https://www.orange.pl/esklep/smartfony/xiaomi/xiaomi-mi-10t-lite-5g-6-64gb",
+      "source_name": "Orange Poland",
+      "status": "verified"
     },
     {
       "model": "XIAOMI MI 10T PRO 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://spacenet.tn/46309-large_default/smartphone-xiaomi-mi-10t-pro-8go256go-silver.jpg",
+      "source_page": "https://spacenet.tn/smartphone-tunisie/38119-smartphone-xiaomi-mi-10t-pro-8go256go-silver.html",
+      "source_name": "SpaceNet",
+      "status": "verified"
     },
     {
       "model": "XIAOMI MI 11I 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://media.materiel.net/r900/products/MN0005833909_1.jpg",
+      "source_page": "https://www.materiel.net/produit/202105060064.html",
+      "source_name": "Materiel.net",
+      "status": "verified"
     },
     {
       "model": "XIAOMI 11T",
@@ -2200,18 +2200,18 @@
     {
       "model": "XIAOMI MI 11X",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://fundamental.in/wp-content/uploads/2021/09/71dzpD1c85S._SL1500_.jpg",
+      "source_page": "https://fundamental.in/shop/mobiles/smart-phones/mi-11x-5g/",
+      "source_name": "Fundamental",
+      "status": "verified"
     },
     {
       "model": "XIAOMI MI 11X PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.tgdd.vn/Products/Images/42/236226/xiaomi-mi-11x-pro-600x600.jpg",
+      "source_page": "https://www.thegioididong.com/dtdd/xiaomi-mi-11x-pro",
+      "source_name": "The Gioi Di Dong",
+      "status": "verified"
     },
     {
       "model": "XIAOMI 12T",
