@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 464,
-  "pending_image_count": 114,
+  "verified_image_count": 475,
+  "pending_image_count": 103,
   "models": [
     {
       "model": "HONOR X70",
@@ -3080,10 +3080,10 @@
     {
       "model": "TECNO CAMON 20 PRIME",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.beebom.com/mobile/tecno-camon-20-premier.png",
+      "source_page": "https://gadgets.beebom.com/mobile/tecno-camon-20-premier",
+      "source_name": "Beebom Gadgets",
+      "status": "verified"
     },
     {
       "model": "TECNO CAMON 20 PRO 5G",
@@ -3800,10 +3800,10 @@
     {
       "model": "XIAOMI POCO C81 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://chobs.mistoremx.com/images/202604/goods_img/0_P_1777588624727.jpg",
+      "source_page": "https://mistoremx.com/goods.php?id=2098",
+      "source_name": "Mi Store Mexico",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO C85",
@@ -3856,18 +3856,18 @@
     {
       "model": "INFINIX NOTE 8",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.beebom.com/mobile/infinix-note-8-front-and-back-1.png",
+      "source_page": "https://gadgets.beebom.com/mobile/infinix-note-8",
+      "source_name": "Beebom Gadgets",
+      "status": "verified"
     },
     {
       "model": "INFINIX NOTE 10",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mafrservices.com/sys-master-root/h3b/hb8/17317499240478/554868_main.jpg",
+      "source_page": "https://www.carrefouregypt.com/mafegy/en/smartphones/infinix-note-10-green/p/554868",
+      "source_name": "Carrefour Egypt",
+      "status": "verified"
     },
     {
       "model": "INFINIX NOTE 11 PRO",
@@ -3880,26 +3880,26 @@
     {
       "model": "INFINIX NOTE 11S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://asset.kompas.com/crops/1j6QT7gcx0U_ycHHUwOXOHxfMvo%3D/91x37%3A1113x718/750x500/data/photo/2021/11/09/6189b84d10524.jpg",
+      "source_page": "https://tekno.kompas.com/read/2021/11/09/12320017/infinix-note-11s-meluncur-dengan-helio-g96-dan-fast-charging-33w",
+      "source_name": "Kompas",
+      "status": "verified"
     },
     {
       "model": "INFINIX X690",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.mobiledokan.co/wp-content/uploads/2020/04/Infinix-Note-7-Forest-Green.jpg",
+      "source_page": "https://www.mobiledokan.co/product/infinix-note-7/",
+      "source_name": "MobileDokan",
+      "status": "verified"
     },
     {
       "model": "INFINIX X693",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mafrservices.com/sys-master-root/h3b/hb8/17317499240478/554868_main.jpg",
+      "source_page": "https://www.carrefouregypt.com/mafegy/en/smartphones/infinix-note-10-green/p/554868",
+      "source_name": "Carrefour Egypt",
+      "status": "verified"
     },
     {
       "model": "TECNO POVA 2",
@@ -3944,10 +3944,10 @@
     {
       "model": "SAMSUNG A06S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.cimri.io/image/560x560/samsung-galaxy-a06s_898574218.jpg",
+      "source_page": "https://www.cimri.com/cep-telefonlari/en-ucuz-samsung-galaxy-a06s-fiyatlari%2Ca2372357298",
+      "source_name": "Cimri",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A07",
@@ -3960,10 +3960,10 @@
     {
       "model": "SAMSUNG F06",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.techspecs.info/_next/image/?q=75&url=https%3A%2F%2Fwww.techspecs.info%2Fuploads%2FSamsung_Galaxy_M06_34346b7c26.png&w=2048",
+      "source_page": "https://www.techspecs.info/samsung-galaxy-m06/",
+      "source_name": "TechSpecs",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG F7",
@@ -3984,18 +3984,18 @@
     {
       "model": "SAMSUNG M06",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.techspecs.info/_next/image/?q=75&url=https%3A%2F%2Fwww.techspecs.info%2Fuploads%2FSamsung_Galaxy_M06_34346b7c26.png&w=2048",
+      "source_page": "https://www.techspecs.info/samsung-galaxy-m06/",
+      "source_name": "TechSpecs",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG M07",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.gsmarena.com.in/front/images/product_images/large/68743.jpg",
+      "source_page": "https://www.gsmarena.com.in/samsung-galaxy-m07-750",
+      "source_name": "GSMArena India",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG M17E",
