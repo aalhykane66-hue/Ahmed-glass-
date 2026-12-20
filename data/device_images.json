@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 336,
-  "pending_image_count": 242,
+  "verified_image_count": 343,
+  "pending_image_count": 235,
   "models": [
     {
       "model": "HONOR X70",
@@ -2736,10 +2736,10 @@
     {
       "model": "INFINIX POVA 6 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://tecnomobile.pk/cdn/shop/files/TecnoPova6Pro_9a2d0cc5-78cd-462a-812c-b1ec41885695_1200x.png?v=1712484275",
+      "source_page": "https://tecnomobile.pk/products/tecno-pova-6-pro",
+      "source_name": "TecnoMobile.pk",
+      "status": "verified"
     },
     {
       "model": "INFINIX NOTE 50 4G",
@@ -2792,10 +2792,10 @@
     {
       "model": "TECNO CAMON 17 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://d13pvy8xd75yde.cloudfront.net/global/phones/camon17pro/CG8-blue.png",
+      "source_page": "https://www.tecno-mobile.com/ph/phones/tech-specs/techspecs/camon-17-pro-13/",
+      "source_name": "TECNO official",
+      "status": "verified"
     },
     {
       "model": "TECNO CAMON 18",
@@ -2856,10 +2856,10 @@
     {
       "model": "INFINIX HOT 12 PLAY",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://olcha.uz/image/original/products/2022-09-07/infinix-hot-12-play-4128-gb-dnevnoy-zelenyy-115603-0.jpeg",
+      "source_page": "https://olcha.uz/ru/product/view/infinix-hot-12-play-4128-gb-dnevnoy-zelenyy",
+      "source_name": "Olcha",
+      "status": "verified"
     },
     {
       "model": "INFINIX HOT 20",
@@ -2888,34 +2888,34 @@
     {
       "model": "INFINIX HOT 30",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.connectphone.tn/wp-content/uploads/2023/06/Infinix-Hot-30.jpg",
+      "source_page": "https://www.connectphone.tn/shop/infinix-hot-30-8-128go-noir/",
+      "source_name": "Connectphone",
+      "status": "verified"
     },
     {
       "model": "INFINIX HOT 30 PLAY",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://i5.walmartimages.com.mx/mg/gm/3pp/asr/2ddc3e5f-9ef8-48c8-a1a1-78224babe7f3.dfa15c694188a4cf399c4562095dcd4d.webp?odnBg=ffffff&odnHeight=2000&odnWidth=2000",
+      "source_page": "https://www.bodegaaurrera.com.mx/ip/smartphones/celular-infinix-hot30-play-8-8gb-ram-128gb-mirage-black-infinix-hot-30-play/00489518079908",
+      "source_name": "Bodega Aurrera",
+      "status": "verified"
     },
     {
       "model": "INFINIX HOT 40 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.idcmayoristas.com/wp-content/uploads/2024/10/Telefono-Celular-Infinix-Hot-40-Pro-008270-1-2.png",
+      "source_page": "https://www.idcmayoristas.com/producto/telefono-celular-infinix-hot-40-pro-16gb-ram-008270-laptops-quito/",
+      "source_name": "IDC Mayoristas",
+      "status": "verified"
     },
     {
       "model": "INFINIX HOT 50 4G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.techspecs.info/_next/image/?q=75&url=https%3A%2F%2Fwww.techspecs.info%2Fuploads%2FINFINIX_HOT_50_4_G_114521_1_c7807a8499.png&w=828",
+      "source_page": "https://www.techspecs.info/infinix-hot-50-4g/",
+      "source_name": "TechSpecs",
+      "status": "verified"
     },
     {
       "model": "INFINIX GT 60",
