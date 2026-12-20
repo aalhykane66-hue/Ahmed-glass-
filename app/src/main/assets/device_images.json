@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 103,
-  "pending_image_count": 475,
+  "verified_image_count": 106,
+  "pending_image_count": 472,
   "models": [
     {
       "model": "HONOR X70",
@@ -248,10 +248,10 @@
     {
       "model": "SAM A40S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn11.bigcommerce.com/s-mivyx18b6b/images/stencil/1280x1280/products/2072/1303742/62e586d1fef2951aba98e5150a2c54ec6b5fd521__06878.1734071973.jpg?c=1",
+      "source_page": "https://www.aallyandsons.com/cellphone-samsung-galaxy-a40s-black-64gb/",
+      "source_name": "A. Ally & Sons",
+      "status": "verified"
     },
     {
       "model": "SAM A50S",
@@ -280,10 +280,10 @@
     {
       "model": "SAM M21 2021",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://mobileprokenya.odoo.com/web/image/product.template/1973/image_1024?unique=a39430e",
+      "source_page": "https://mobileprokenya.odoo.com/shop/samsung-galaxy-m21-2021-smartphone-1973",
+      "source_name": "Mobile Pro Kenya",
+      "status": "verified"
     },
     {
       "model": "SAM M21S",
@@ -864,10 +864,10 @@
     {
       "model": "INFINIX X656",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://yantranepal.com/wp-content/uploads/2023/03/Infinix-Note-7-Lite-4GB-64GB-1.jpg",
+      "source_page": "https://yantranepal.com/infinix-note-7-lite-price-nepal/",
+      "source_name": "Yantra Nepal",
+      "status": "verified"
     },
     {
       "model": "INFINIX SMART 8 PRO",
