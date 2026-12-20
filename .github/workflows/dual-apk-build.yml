@@ -6,6 +6,7 @@ on:
     branches:
       - main
       - secure-admin-uid
+      - feature/device-photo-gallery
     paths:
       - 'app/**'
       - 'gradle/**'
