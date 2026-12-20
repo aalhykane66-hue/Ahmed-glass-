@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 68,
-  "pending_image_count": 510,
+  "verified_image_count": 75,
+  "pending_image_count": 503,
   "models": [
     {
       "model": "HONOR X70",
@@ -656,34 +656,34 @@
     {
       "model": "REALME 8I",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.reuse.mx/cdn/shop/files/Disenosintitulo-2026-02-04T083531.033.png?v=1770215827&width=1000",
+      "source_page": "https://www.reuse.mx/products/realme-8i-128gb-negro-reacondicionado",
+      "source_name": "Reuse Mexico",
+      "status": "verified"
     },
     {
       "model": "REALME 9 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.beebom.com/mobile/realme-9-5g-front-and-back-2.png",
+      "source_page": "https://gadgets.beebom.com/mobile/realme-9-5g",
+      "source_name": "Beebom Gadgets",
+      "status": "verified"
     },
     {
       "model": "REALME 9 5G SPEED",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://media.tatacroma.com/Croma%20Assets/Communication/Mobiles/Images/249669_asd1at.png",
+      "source_page": "https://www.croma.com/realme-9-speed-edition-5g-8gb-ram-128gb-starry-glow-/p/249669",
+      "source_name": "Croma",
+      "status": "verified"
     },
     {
       "model": "REALME 9 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.beebom.com/mobile/2024/07/Realme-9-Pro.png",
+      "source_page": "https://gadgets.beebom.com/compare/realme-9-pro-vs-realme-9-pro-plus",
+      "source_name": "Beebom Gadgets",
+      "status": "verified"
     },
     {
       "model": "REALME 9SE 5G",
@@ -696,26 +696,26 @@
     {
       "model": "REALME C17",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.phonebunch.com/news-images/2020/09/Realme-C17-2-phonebunch.jpg",
+      "source_page": "https://www.phonebunch.com/news/realme-c17-launch-price-specifications_4709.html",
+      "source_name": "PhoneBunch",
+      "status": "verified"
     },
     {
       "model": "REALME NARZO 50",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.triveniworld.com/cdn/shop/files/realme-narzo-50-speed-black-4gb-ram-64gb-storage-helio-g96-processor-or-50mp-ai-triple-camera-or-120hz-ultra-smooth-display-triveni-world-1.jpg?v=1736291536&width=1946",
+      "source_page": "https://www.triveniworld.com/products/realme-narzo-50-speed-black-4gb-ram-64gb-storage-helio-g96-processor-50mp-ai-triple-camera-120hz-ultra-smooth-display",
+      "source_name": "Triveni World",
+      "status": "verified"
     },
     {
       "model": "OPPO A96",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://root-nation.com/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2022/09/oppo-a96-zrodlo-oppo-2-1455x1536-1.jpg.webp",
+      "source_page": "https://root-nation.com/en/gadgets-en/smartphones-en/en-oppo-a96-review/",
+      "source_name": "Root Nation",
+      "status": "verified"
     },
     {
       "model": "OPPO A92S",
