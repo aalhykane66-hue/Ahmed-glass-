@@ -24,6 +24,12 @@ abstract class AppDatabase : RoomDatabase() {
 
     companion object {
         const val DATABASE_NAME = "ahmed_glass_db"
+        private const val APPROVED_CARTONS_ASSET = "cartons_inventory-v2.json"
+        private const val EXPECTED_MODEL_ENTRIES = 1148
+        private const val EXPECTED_GROUPS = 60
+        private const val SEED_PREFERENCES = "ahmed_glass_seed_state"
+        private const val KEY_APPROVED_CARTONS_IMPORTED = "cartons_inventory_v2_imported"
+        private const val TAG = "AhmedGlassDatabase"
 
         /**
          * Explicit migration framework ready for future schema upgrades
