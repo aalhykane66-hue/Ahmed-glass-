@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 314,
-  "pending_image_count": 264,
+  "verified_image_count": 321,
+  "pending_image_count": 257,
   "models": [
     {
       "model": "HONOR X70",
@@ -2624,34 +2624,34 @@
     {
       "model": "INFINIX NOTE 30 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.eraspace.com/media/catalog/product/i/n/infinix_note_30_pro_magic_black_1.jpg",
+      "source_page": "https://eraspace.com/artikel/post/spesifikasi-infinix-note-30-pro-hp-3-jutaan-performa-ngebut",
+      "source_name": "Eraspace",
+      "status": "verified"
     },
     {
       "model": "ONEPLUS 10T",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.beebom.com/mobile/2024/07/OnePlus-10T.png",
+      "source_page": "https://gadgets.beebom.com/mobile/oneplus-10t-5g",
+      "source_name": "Beebom Gadgets",
+      "status": "verified"
     },
     {
       "model": "OPPO RENO 12F 4G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://dam.elcorteingles.es/producto/www-001054757002701-00.jpg",
+      "source_page": "https://www.elcorteingles.es/electronica/A201983876-2102703304008-pr-oppo-reno-12f-4g-8gb-256-gb-movil-libre-reacondicionado-grado-a-gris-256-gb-8-gb-ram/",
+      "source_name": "El Corte Inglés",
+      "status": "verified"
     },
     {
       "model": "OPPO RENO 13F 4G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.mobileana.com/wp-content/uploads/2025/01/Oppo-Reno13-F-4G-Blue.webp",
+      "source_page": "https://www.mobileana.com/oppo-reno13-f-4g/",
+      "source_name": "MobileAna",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A21",
@@ -2664,18 +2664,18 @@
     {
       "model": "SAMSUNG A21S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.eberry.cz/skycms/public/images/339/223/large/samsma217fzkueue.jpg",
+      "source_page": "https://www.eberry.cz/mobilni-telefon-samsung-galaxy-a21s-128-gb-cerny",
+      "source_name": "eBerry",
+      "status": "verified"
     },
     {
       "model": "VIVO Y200",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://st.bigc-cs.com/cdn-cgi/image/format%3Dwebp%2Cquality%3D90/public/media/catalog/product/39/20/2000008316439/2000008316439_1-20250327134041-.jpg",
+      "source_page": "https://www.bigc.co.th/product/vivo-smartphone-model-y200-8-256-5g-color-dreamy-violet.9396628",
+      "source_name": "Big C",
+      "status": "verified"
     },
     {
       "model": "HONOR X7D",
@@ -2704,10 +2704,10 @@
     {
       "model": "MO G75 (Motorola)",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.techspecs.info/_next/image/?q=75&url=https%3A%2F%2Fwww.techspecs.info%2Fuploads%2FMotorola_Moto_G75_5_G_aaf6be4f98.png&w=3840",
+      "source_page": "https://www.techspecs.info/motorola-moto-g75/",
+      "source_name": "TechSpecs",
+      "status": "verified"
     },
     {
       "model": "TECNO CAMON 30",
