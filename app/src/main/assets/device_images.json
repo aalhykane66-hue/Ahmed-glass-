@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 15,
-  "pending_image_count": 563,
+  "verified_image_count": 18,
+  "pending_image_count": 560,
   "models": [
     {
       "model": "HONOR X70",
@@ -40,10 +40,10 @@
     {
       "model": "HUAWEI Y9 PRIME 2019",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://ak-asset.jarir.com/akeneo-prod/asset/m1/delta/559298.jpg",
+      "source_page": "https://www.jarir.com/sa-en/huawei-y9-prime-2019-smartphones-559298.html",
+      "source_name": "Jarir Bookstore",
+      "status": "verified"
     },
     {
       "model": "HONOR 9X",
@@ -64,10 +64,10 @@
     {
       "model": "HUAWEI P SMART Z",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://object.pscloud.io/cms/cms/Photo/img_0_77_1959_0_6.webp",
+      "source_page": "https://www.sulpak.kg/g/smartfon_huawei_p_smart_z_midnight_black_stk_lx1_77_1959",
+      "source_name": "Sulpak product listing",
+      "status": "verified"
     },
     {
       "model": "INFINIX SPARK 30",
@@ -184,10 +184,10 @@
     {
       "model": "INFINIX HOT 60I",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://abulife.az/assets/tenant/uploads/media-uploader/life/058495-11757051771.webp",
+      "source_page": "https://abulife.az/product/telefon-ve-aksesuarlar/mobil-telefon/infinix/mobil-telefon-infinix-hot-60i-8gb44128gb-sleek-black-58495",
+      "source_name": "Abulife product listing",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A35",
