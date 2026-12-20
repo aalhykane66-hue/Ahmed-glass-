@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 490,
-  "pending_image_count": 88,
+  "verified_image_count": 495,
+  "pending_image_count": 83,
   "models": [
     {
       "model": "HONOR X70",
@@ -4088,10 +4088,10 @@
     {
       "model": "REALME NARZO N53",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.triveniworld.com/cdn/shop/files/refurbished-realme-narzo-n53-feather-gold-6gb-128gb-33w-segment-fastest-charging-or-slimmest-phone-in-segment-or-90-hz-smooth-display-triveni-world-1.jpg?v=1736294979&width=1946",
+      "source_page": "https://www.triveniworld.com/products/refurbished-realme-narzo-n53-feather-gold-6gb-128gb-33w-segment-fastest-charging-slimmest-phone-in-segment-90-hz-smooth-display",
+      "source_name": "Triveni World",
+      "status": "verified"
     },
     {
       "model": "REALME 13C",
@@ -4136,10 +4136,10 @@
     {
       "model": "TECNO SPARK GO 3",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://suprememobiles.in/cdn/shop/files/2_9e2c5858-3cf2-4952-95f3-a56893371bf2.webp?v=1769154097",
+      "source_page": "https://suprememobiles.in/products/tecno-spark-go-3-mobile-phone",
+      "source_name": "Supreme Mobiles",
+      "status": "verified"
     },
     {
       "model": "TECNO SPARK 40 5G",
@@ -4168,10 +4168,10 @@
     {
       "model": "VIVO Y19E",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.navinmart.com/cdn/shop/files/71tqCUlv-xL._SL1500.jpg?v=1751543220",
+      "source_page": "https://www.navinmart.com/products/vivo-y19e-4g-smartphone-titanium-silver-4gb-ram-64gb-rom",
+      "source_name": "Navin Mart",
+      "status": "verified"
     },
     {
       "model": "VIVO Y29S",
@@ -4192,18 +4192,18 @@
     {
       "model": "ITEL CITY 100",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.techspecs.info/_next/image/?q=75&url=https%3A%2F%2Fwww.techspecs.info%2Fuploads%2Fitel_City_100_5_G_b05c2045a9.png&w=1920",
+      "source_page": "https://www.techspecs.info/itel-city-100/",
+      "source_name": "TechSpecs",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO C65",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.atacadoconnect.com/produtos/1138269/smartphone-xiaomi-poco-c65-global-128gb-6gb-ram-dual-sim-tela-6-74-roxo-1138269-89276.webp",
+      "source_page": "https://atacadoconnect.com/produto/smartphones/smartphone-xiaomi-poco-c65-global-128gb-6gb-ram-dual-sim-tela-674-roxo/1138269",
+      "source_name": "Atacado Connect",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO M6 5G",
