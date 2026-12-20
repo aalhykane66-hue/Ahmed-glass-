@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 249,
-  "pending_image_count": 329,
+  "verified_image_count": 255,
+  "pending_image_count": 323,
   "models": [
     {
       "model": "HONOR X70",
@@ -1976,18 +1976,18 @@
     {
       "model": "SAMSUNG A80",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.idealo.com/folder/Product/6533/3/6533322/s1_produktbild_max/samsung-galaxy-a80-phantom-black.jpg",
+      "source_page": "https://www.idealo.de/preisvergleich/OffersOfProduct/6533322_-galaxy-a80-phantom-black-samsung.html",
+      "source_name": "Idealo",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A90",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://api.priceinkenya.com/media/121843/conversions/samsung-galaxy-a90-5g-6gb128gb-RCOGUOscky-original.webp",
+      "source_page": "https://www.priceinkenya.com/product/samsung-galaxy-a90-5g-6gb128gb",
+      "source_name": "Price in Kenya",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG M52 5G",
@@ -2032,10 +2032,10 @@
     {
       "model": "VIVO V40 SE",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://eu-exstatic-vivofs.vivo.com/8Xa6evfY85lu15Pb/1709088922735/6c889b4172e2281ce06ff010dd59c690.png",
+      "source_page": "https://www.vivo.com/cz/products/param/v40se-5g",
+      "source_name": "vivo Czech official",
+      "status": "verified"
     },
     {
       "model": "VIVO V50 LITE",
@@ -2048,10 +2048,10 @@
     {
       "model": "VIVO Y100 (IDN)",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://asia-exshopstatic-vivofs.vivo.com/KuCZNhz3cVxH4yrP/id/1704697005240/4ae8453a4cbf1a368dd5a7952a7c3b63.jpg",
+      "source_page": "https://mshop.vivo.com/id/product/2111",
+      "source_name": "vivo Indonesia official",
+      "status": "verified"
     },
     {
       "model": "VIVO Y100 4G",
@@ -2064,18 +2064,18 @@
     {
       "model": "VIVO Y200E",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.3dnews.ru/assets/external/illustrations/2024/02/22/1100634/187.jpg",
+      "source_page": "https://3dnews.ru/1100634/predstavlen-smartfon-vivo-y200e-chip-snapdragon-4-gen-2-amoleddispley-120-gts-i-kamera-50-mp-za-240",
+      "source_name": "3DNews",
+      "status": "verified"
     },
     {
       "model": "VIVO Y300",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://wwwstatic.vivo.com.cn/vivoportal/files/image/detail/20241202/bd2e1f7703cb57b79f55220c39a2c680.png",
+      "source_page": "https://www.vivo.com.cn/vivo/param/y300",
+      "source_name": "vivo China official",
+      "status": "verified"
     },
     {
       "model": "VIVO IQOO Z9 5G",
