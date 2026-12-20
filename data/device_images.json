@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 193,
-  "pending_image_count": 385,
+  "verified_image_count": 199,
+  "pending_image_count": 379,
   "models": [
     {
       "model": "HONOR X70",
@@ -1120,10 +1120,10 @@
     {
       "model": "UMIDIGI G100X",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.overseaselectronics.com/images/stories/virtuemart/product/UmidigiG100x2.jpg",
+      "source_page": "https://www.overseaselectronics.com/shop/gsm-phones/umidigi-g100x-sand-green-128gb-4gb-ram-gsm-unlocked-phone-mediatek-helio-g81-32mp-detail",
+      "source_name": "Overseas Electronics",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A56",
@@ -1264,10 +1264,10 @@
     {
       "model": "HUAWEI Y8S 2019",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://fonefox.de/cdn/shop/products/Huawei_Y8s_black.png?v=1656489897",
+      "source_page": "https://fonefox.de/products/y8s",
+      "source_name": "FoneFox",
+      "status": "verified"
     },
     {
       "model": "HUAWEI Y9",
@@ -1392,10 +1392,10 @@
     {
       "model": "SAMSUNG F55",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.beebom.com/mobile/2024/04/Samsung-Galaxy-F55.png",
+      "source_page": "https://gadgets.beebom.com/mobile/samsung-galaxy-f55-5g",
+      "source_name": "Beebom Gadgets",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG F62",
@@ -1608,18 +1608,18 @@
     {
       "model": "SAM A27",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://shop.samsung.com/ie/images/products/30566/39233/600x600/SM-A276BZKBEUB.png",
+      "source_page": "https://shop.samsung.com/ie/galaxy-a27-black-128gb",
+      "source_name": "Samsung Ireland official",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 15 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://de2kqc9pq55cj.cloudfront.net/_img_productos/xiaomi-redmi-note-15-pro-8gb-256gb-titanium-foto1.jpg",
+      "source_page": "https://loi.com.uy/celulares-y-tablets/smartphones-y-tablets/celulares/xiaomi-redmi-note-15-pro-8gb-256gb-titanium",
+      "source_name": "LOi",
+      "status": "verified"
     },
     {
       "model": "OPPO RENO 14 PRO 5G",
@@ -1640,10 +1640,10 @@
     {
       "model": "NOTHING 4A",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://media.falabella.com/falabellaCL/152220220_01/w%3D1500%2Ch%3D1500%2Cfit%3Dcover",
+      "source_page": "https://www.falabella.com/falabella-cl/product/152220219/nothing-phone-4a-5g-8gb-128gb-negro-a069/152220220",
+      "source_name": "Falabella",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO F7",
