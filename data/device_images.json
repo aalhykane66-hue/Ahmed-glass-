@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 343,
-  "pending_image_count": 235,
+  "verified_image_count": 350,
+  "pending_image_count": 228,
   "models": [
     {
       "model": "HONOR X70",
@@ -2656,10 +2656,10 @@
     {
       "model": "SAMSUNG A21",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn5.coppel.com/mkp/42901331-1.jpg",
+      "source_page": "https://www.coppel.com/pdp/reacondicionado-smartphone-samsung-galaxy-a21-32gb-65-camara-cuadruple-negra-venta-internacional-mkp-42901331",
+      "source_name": "Coppel",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A21S",
@@ -2696,10 +2696,10 @@
     {
       "model": "HONOR 400 SMART",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.notebookcheck.biz/fileadmin/Notebooks/Honor/Honor-400-Smart.JPG",
+      "source_page": "https://www.notebookcheck.biz/Honor-400-Smart.1175164.0.html",
+      "source_name": "Notebookcheck",
+      "status": "verified"
     },
     {
       "model": "MO G75 (Motorola)",
@@ -2864,26 +2864,26 @@
     {
       "model": "INFINIX HOT 20",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://lofficielshop.tn/fr/7888-large_default/smartphone-infinix-hot-20-4go-128go.jpg",
+      "source_page": "https://lofficielshop.tn/fr/smartphones-objets-connectes/1166-smartphone-infinix-hot-20-4go-128go-4895180758928.html",
+      "source_name": "Lofficielshop",
+      "status": "verified"
     },
     {
       "model": "INFINIX HOT 20 PLAY",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn2.cellphones.com.vn/x/media/catalog/product/i/n/infinix-hot-20-play_1_.png",
+      "source_page": "https://cellphones.com.vn/infinix-hot-20-play.html",
+      "source_name": "CellphoneS",
+      "status": "verified"
     },
     {
       "model": "INFINIX HOT 20S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.graiet.tn/media/catalog/product/cache/fb4fbd9d41acbe50a1e96292a8b8604b/i/n/infinix_smartphone_hot_20s_1.png",
+      "source_page": "https://www.graiet.tn/infinix-smartphone-hot-20s-8-128go.html",
+      "source_name": "Graiet",
+      "status": "verified"
     },
     {
       "model": "INFINIX HOT 30",
@@ -2968,18 +2968,18 @@
     {
       "model": "HONOR 400",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://mobilochka.ae/image/cache/b2c8beaac5606e56e4662a4ed2cc33d4.png",
+      "source_page": "https://mobilochka.ae/honor-400-8-256gb-midnight-black",
+      "source_name": "Mobilochka",
+      "status": "verified"
     },
     {
       "model": "HONOR 400 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://api-rayashop.freetls.fastly.net/media/catalog/product/cache/4e49ac3a70c0b98a165f3fa6633ffee1/h/o/honor-400-pro-midnight-black-1_uuvctrsxyswnnmc6.png?format=webp&width=700",
+      "source_page": "https://www.rayashop.com/en/honor-400-pro-dual-sim-512gb-12gb-ram-5g-midnight-black-2",
+      "source_name": "RayaShop",
+      "status": "verified"
     },
     {
       "model": "APPLE IPHONE 17 PRO MAX",
