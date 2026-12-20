@@ -299,7 +299,8 @@ class DataTransferManager(
 
     suspend fun commitImport(
         preview: ImportPreview,
-        duplicateStrategy: DuplicateStrategy
+        duplicateStrategy: DuplicateStrategy,
+        replaceExisting: Boolean = false
     ): Result<ImportExecutionResult> = withContext(Dispatchers.IO) {
         try {
             var inserted = 0
@@ -308,6 +309,9 @@ class DataTransferManager(
             var createdGroups = 0
 
             database.withTransaction {
+                if (replaceExisting) {
+                    dao.clearAllData()
+                }
                 val now = System.currentTimeMillis()
                 val existingGroups = dao.getAllGroupsOnce()
                     .associateBy { it.normalizedCode }
@@ -363,7 +367,14 @@ class DataTransferManager(
                     )
                 }
 
-                for (item in preview.newModels) {
+                val modelsToInsert = if (replaceExisting) {
+                    preview.newModels + preview.duplicateExistingModels
+                } else {
+                    preview.newModels
+                }
+
+                val entitiesToInsert = ArrayList<PhoneModelEntity>(modelsToInsert.size)
+                for (item in modelsToInsert) {
                     val groupId = ensureGroup(
                         code = item.groupCode,
                         name = item.groupName,
@@ -372,26 +383,30 @@ class DataTransferManager(
                         glassShape = item.glassShape,
                         notes = ""
                     )
-                    val entity = PhoneModelEntity(
-                        brand = item.brand,
-                        normalizedBrand = SearchNormalizer.normalizeSpaced(item.brand),
-                        modelName = item.modelName,
-                        normalizedModel = SearchNormalizer.normalizeSpaced(item.modelName),
-                        aliases = item.aliases,
-                        identityKey = SearchNormalizer.buildIdentityKey(item.brand, item.modelName),
-                        searchBlob = SearchNormalizer.buildSearchBlob(item.brand, item.modelName, item.aliases),
-                        groupId = groupId,
-                        isVerified = if (groupId != null) item.isVerified else false,
-                        verificationNote = item.verificationNote,
-                        isDemo = false,
-                        createdAt = now,
-                        updatedAt = now
+                    entitiesToInsert.add(
+                        PhoneModelEntity(
+                            brand = item.brand,
+                            normalizedBrand = SearchNormalizer.normalizeSpaced(item.brand),
+                            modelName = item.modelName,
+                            normalizedModel = SearchNormalizer.normalizeSpaced(item.modelName),
+                            aliases = item.aliases,
+                            identityKey = SearchNormalizer.buildIdentityKey(item.brand, item.modelName),
+                            searchBlob = SearchNormalizer.buildSearchBlob(item.brand, item.modelName, item.aliases),
+                            groupId = groupId,
+                            isVerified = if (groupId != null) item.isVerified else false,
+                            verificationNote = item.verificationNote,
+                            isDemo = false,
+                            createdAt = now,
+                            updatedAt = now
+                        )
                     )
-                    dao.insertPhone(entity)
-                    inserted++
+                }
+                if (entitiesToInsert.isNotEmpty()) {
+                    dao.insertPhonesReplace(entitiesToInsert)
+                    inserted += entitiesToInsert.size
                 }
 
-                if (duplicateStrategy == DuplicateStrategy.UPDATE) {
+                if (duplicateStrategy == DuplicateStrategy.UPDATE && !replaceExisting) {
                     for (item in preview.duplicateExistingModels) {
                         val key = SearchNormalizer.buildIdentityKey(item.brand, item.modelName)
                         val groupId = if (item.groupCode.isNotEmpty()) {
@@ -428,7 +443,7 @@ class DataTransferManager(
                         )
                         updated++
                     }
-                } else {
+                } else if (!replaceExisting) {
                     skipped += preview.duplicateExistingModels.size
                 }
             }

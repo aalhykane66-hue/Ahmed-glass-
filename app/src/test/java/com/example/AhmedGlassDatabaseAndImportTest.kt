@@ -55,6 +55,10 @@ class AhmedGlassDatabaseAndImportTest {
             SearchNormalizer.normalizeCompact("أحمد جلاس ١٢"),
             SearchNormalizer.normalizeCompact("احمد جلاس 12")
         )
+        assertTrue(
+            SearchNormalizer.buildIdentityKey("XIAOMI", "REDMI K40 PRO") !=
+                SearchNormalizer.buildIdentityKey("XIAOMI", "REDMI K40 PRO+")
+        )
     }
 
     @Test
@@ -177,6 +181,83 @@ class AhmedGlassDatabaseAndImportTest {
             setOf("C1-A", "C1-B", "C2-ALL"),
             matches.mapNotNull { it.group?.code }.toSet()
         )
+    }
+
+
+    @Test
+    fun `approved 44-carton inventory replaces old data and isolates groups`() = runBlocking {
+        val oldGroupId = repository.saveGroup(
+            existingId = null,
+            code = "OLD-GROUP",
+            name = "مجموعة قديمة",
+            screenSizeInch = "",
+            dimensionsMm = "",
+            glassShape = "",
+            notes = ""
+        ).getOrThrow()
+        repository.savePhone(
+            existingId = null,
+            brand = "OLD",
+            modelName = "CUSTOM MODEL",
+            aliases = "",
+            groupId = oldGroupId,
+            isVerified = true,
+            verificationNote = ""
+        ).getOrThrow()
+
+        val existingBaseGroupId = repository.saveGroup(
+            existingId = null,
+            code = "C1-ALL",
+            name = "مجموعة موجودة مسبقاً",
+            screenSizeInch = "",
+            dimensionsMm = "",
+            glassShape = "",
+            notes = ""
+        ).getOrThrow()
+        repository.savePhone(
+            existingId = null,
+            brand = "HONOR",
+            modelName = "X70",
+            aliases = "",
+            groupId = existingBaseGroupId,
+            isVerified = true,
+            verificationNote = ""
+        ).getOrThrow()
+
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val preview = context.assets.open("cartons_inventory-v2.json").use { input ->
+            transferManager.parseAndValidateJson(input).getOrThrow()
+        }
+
+        assertEquals(1148, preview.totalRowsRead)
+        assertEquals(0, preview.invalidRows.size)
+        assertEquals(60, preview.standaloneGroups.size)
+        assertEquals(1142, preview.newModels.size)
+        assertEquals(1, preview.duplicateExistingModels.size)
+        assertEquals(5, preview.duplicateInFileCount)
+
+        val execution = transferManager.commitImport(
+            preview,
+            DuplicateStrategy.SKIP,
+            replaceExisting = true
+        ).getOrThrow()
+        assertEquals(1143, execution.insertedModels)
+        assertEquals(5, execution.skippedDuplicates)
+        assertEquals(60, execution.createdGroups)
+        assertEquals(0, execution.invalidCount)
+
+        val stats = repository.observeStats().first()
+        assertEquals(578, stats.totalModels)
+        assertEquals(60, stats.totalGroups)
+        assertEquals(578, stats.verifiedModels)
+        assertTrue(repository.searchPhones("OLD CUSTOM MODEL").first().isEmpty())
+        assertEquals(1, repository.searchPhones("HONOR X70").first().size)
+
+        // HONOR X7B is intentionally present in two separate cartons/groups.
+        val repeatedModel = repository.searchPhones("HONOR X7B").first()
+        assertEquals(2, repeatedModel.size)
+        assertEquals(1, repeatedModel.groupBy { it.phone.identityKey }.size)
+        assertEquals(setOf("C11-A", "C23-B"), repeatedModel.mapNotNull { it.group?.code }.toSet())
     }
 
 }

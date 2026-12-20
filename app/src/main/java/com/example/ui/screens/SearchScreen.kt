@@ -31,6 +31,7 @@ import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
@@ -71,6 +72,13 @@ fun SearchScreen(
     modifier: Modifier = Modifier,
     isAdmin: Boolean = true
 ) {
+    val uniqueResults = remember(results) {
+        results.groupBy { it.phone.identityKey }.values.map { matchingEntries ->
+            val preferred = matchingEntries.firstOrNull { it.group != null } ?: matchingEntries.first()
+            preferred to matchingEntries.mapNotNull { it.group?.code }.distinct().sorted()
+        }
+    }
+
     BoxWithConstraints(modifier = modifier.fillMaxSize()) {
         val isTwoPane = maxWidth >= 780.dp
 
@@ -188,8 +196,8 @@ fun SearchScreen(
                     verticalAlignment = Alignment.CenterVertically
                 ) {
                     Text(
-                        text = if (query.isBlank()) "نتائج قاعدة البيانات (${results.size})"
-                        else "النتائج المطابقة (${results.size})",
+                        text = if (query.isBlank()) "نتائج قاعدة البيانات (${uniqueResults.size})"
+                        else "النتائج المطابقة (${uniqueResults.size})",
                         style = MaterialTheme.typography.labelLarge,
                         color = GlassTextSecondary
                     )
@@ -230,10 +238,11 @@ fun SearchScreen(
                         contentPadding = PaddingValues(bottom = 24.dp),
                         verticalArrangement = Arrangement.spacedBy(10.dp)
                     ) {
-                        items(results, key = { it.phone.id }) { item ->
+                        items(uniqueResults, key = { it.first.phone.identityKey }) { (item, locations) ->
                             PhoneResultCard(
                                 item = item,
-                                isSelected = isTwoPane && selectedPhoneDetail?.phone?.id == item.phone.id,
+                                groupLocations = locations,
+                                isSelected = isTwoPane && selectedPhoneDetail?.phone?.identityKey == item.phone.identityKey,
                                 onClick = { onPhoneClick(item.phone.id, isTwoPane) }
                             )
                         }
