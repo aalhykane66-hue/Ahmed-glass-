@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 148,
-  "pending_image_count": 430,
+  "verified_image_count": 155,
+  "pending_image_count": 423,
   "models": [
     {
       "model": "HONOR X70",
@@ -1400,26 +1400,26 @@
     {
       "model": "SAMSUNG F62",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.digitalstore.co.ke/cdn/shop/products/Samsung-Galaxy-F62_800x.jpg?v=1649493586",
+      "source_page": "https://www.digitalstore.co.ke/collections/phones-tablets",
+      "source_name": "Digital Store",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG NOTE 10 LITE",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://m.phonegg.com/130/13025b-1.jpg",
+      "source_page": "https://www.phonegg.com/phone/13025-Samsung-Galaxy-Note10-Lite-SM-N770F/DS-8GB-RAM-Dual-SIM",
+      "source_name": "Phonegg",
+      "status": "verified"
     },
     {
       "model": "VIVO Y27S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.beebom.com/mobile/2024/01/Vivo-Y27s-black.png",
+      "source_page": "https://gadgets.beebom.com/mobile/vivo-y27s",
+      "source_name": "Beebom Gadgets",
+      "status": "verified"
     },
     {
       "model": "VIVO Y36 4G",
@@ -1432,10 +1432,10 @@
     {
       "model": "VIVO Y36 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://asia-exshopstatic-vivofs.vivo.com/KuCZNhz3cVxH4yrP/my/1708657170651/776db3152e018e722bef14df83d4066a.png_w860-h860.webp",
+      "source_page": "https://mshop.vivo.com/my/product/2290?skuId=8877",
+      "source_name": "vivo Malaysia official",
+      "status": "verified"
     },
     {
       "model": "VIVO Y77T 5G",
@@ -1448,26 +1448,26 @@
     {
       "model": "VIVO Y78T 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.beebom.com/mobile/2024/01/Vivo-Y78t-Black.png",
+      "source_page": "https://gadgets.beebom.com/mobile/vivo-y78t",
+      "source_name": "Beebom Gadgets",
+      "status": "verified"
     },
     {
       "model": "VIVO Y100",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://asia-exshopstatic-vivofs.vivo.com/KuCZNhz3cVxH4yrP/ph/1716454269444/5fbc23904459b3b11c2b7d778b68a421.jpg",
+      "source_page": "https://mshop.vivo.com/ph/product/2071?skuId=8218",
+      "source_name": "vivo Philippines official",
+      "status": "verified"
     },
     {
       "model": "VIVO Y100T 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://gagadget.com/media/uploads/vivoy100t2.jpg",
+      "source_page": "https://gagadget.com/en/vivo-y100t-5g/404123-vivo-y100t-unveiled-iqoo-z8-clone-with-dimensity-8200-processor-high-capacity-battery-and-120w-charging-for/",
+      "source_name": "Gagadget",
+      "status": "verified"
     },
     {
       "model": "VIVO T1 5G CHINA",
