@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 126,
-  "pending_image_count": 452,
+  "verified_image_count": 134,
+  "pending_image_count": 444,
   "models": [
     {
       "model": "HONOR X70",
@@ -1104,18 +1104,18 @@
     {
       "model": "XIAOMI POCO C71",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://xstore.md/images/product/2025/08/xiaomi-poco-c71-black-xstore-md-78.jpg",
+      "source_page": "https://xstore.md/telefoane/smartphone/xiaomi-poco-c7-14-gb-128-gb-power-black",
+      "source_name": "Xstore",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO C75",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://innwa.com.mm/storage/product/2223/20250817101401JVY422GH81GVWYEAYC0B7KPW.webp",
+      "source_page": "https://innwa.com.mm/product-detail/poco-c75-8256gb-2223",
+      "source_name": "Innwa",
+      "status": "verified"
     },
     {
       "model": "UMIDIGI G100X",
@@ -1136,10 +1136,10 @@
     {
       "model": "SAMSUNG M56",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://mobilekidukaan.in/refubished/01750864154.png",
+      "source_page": "https://mobilekidukaan.in/buy-mobile-phones-samsung/samsung-m56-5g",
+      "source_name": "Mobile Ki Dukaan",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG F56",
@@ -1168,18 +1168,18 @@
     {
       "model": "SAMSUNG A37",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://i.turkiyegazetesi.com.tr/images/2026/4/7/turkiyede-satisa-sunuldu-iste-samsung-galaxy-a37nin-fiyati-1782318_202604070937_20260407093746_1.jpg",
+      "source_page": "https://www.turkiyegazetesi.com.tr/teknoloji/turkiyede-satisa-sunuldu-iste-samsung-galaxy-a37nin-fiyati-1782318",
+      "source_name": "Türkiye Gazetesi",
+      "status": "verified"
     },
     {
       "model": "INFINIX HOT 50 PRO 4G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.tanzaniatech.one/bei/wp-content/uploads/2024/10/Infinix-Hot-50-Pro-pic.jpg",
+      "source_page": "https://www.tanzaniatech.one/bei/infinix-hot-50-pro-4g",
+      "source_name": "Tanzania Tech",
+      "status": "verified"
     },
     {
       "model": "HONOR X7B",
@@ -1192,10 +1192,10 @@
     {
       "model": "HONOR X7C",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://object.pscloud.io/cms/cms/Photo/img_0_77_6178_0_1_b92JbE.jpg",
+      "source_page": "https://www.sulpak.kz/g/smartfoniy-honor-honor-x7c-8-256-moonlight-white",
+      "source_name": "Sulpak",
+      "status": "verified"
     },
     {
       "model": "HONOR X9",
@@ -1232,10 +1232,10 @@
     {
       "model": "RM NOTE 12 PRO PLUS",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mobilecity.vn/mobilecity-vn/images/2022/10/xiaomi-redmi-note-12-pro-plus-mau-trang.jpg",
+      "source_page": "https://mobilecity.vn/dien-thoai/xiaomi-redmi-note-12-pro-plus.html",
+      "source_name": "MobileCity",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO X8 PRO",
@@ -3032,10 +3032,10 @@
     {
       "model": "XIAOMI REDMI NOTE 12 PRO PLUS",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mobilecity.vn/mobilecity-vn/images/2022/10/xiaomi-redmi-note-12-pro-plus-mau-trang.jpg",
+      "source_page": "https://mobilecity.vn/dien-thoai/xiaomi-redmi-note-12-pro-plus.html",
+      "source_name": "MobileCity",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 12 PRO 5G",
