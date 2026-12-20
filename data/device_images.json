@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 31,
-  "pending_image_count": 547,
+  "verified_image_count": 38,
+  "pending_image_count": 540,
   "models": [
     {
       "model": "HONOR X70",
@@ -312,18 +312,18 @@
     {
       "model": "SAM M31",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://devicehd.com/img_dir/smartphones/samsung-galaxy-m31-2.png",
+      "source_page": "https://devicehd.com/smartphones/ru/product/63e96260ff7af4b68a3049bf/",
+      "source_name": "DeviceHD",
+      "status": "verified"
     },
     {
       "model": "SAM M31 PRIME",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://files.gsmchoice.com/news/14315/samsung-m31-iceberg-blue-front-back-3000x2000-47491.jpg",
+      "source_page": "https://www.gsmchoice.com/en/news/6366/",
+      "source_name": "GSMchoice",
+      "status": "verified"
     },
     {
       "model": "SAM M50",
@@ -360,34 +360,34 @@
     {
       "model": "SAMSUNG A51",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://storage.micromagma.ma/micromagma/5cf1fa897c8bc56b2242c50b467b3a11.jpg",
+      "source_page": "https://micromagma.ma/smartphones/item/19586",
+      "source_name": "Micromagma",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A52",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://digitelpro.co.za/wp-content/uploads/2025/02/A52.webp",
+      "source_page": "https://digitelpro.co.za/product/samsung-galaxy-a52/",
+      "source_name": "Digitel Pro",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A53",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.resetdigitale.it/128621-thickbox_default/smartphone-samsung-galaxy-a53-128gb-nero.jpg",
+      "source_page": "https://www.resetdigitale.it/smartphone-samsung-galaxy-a53-128gb-nero-p92270.html",
+      "source_name": "Reset Digitale",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG S20 FE",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://img.techload.com.br/2026/samsung-galaxy-s20-fe-0.jpg",
+      "source_page": "https://techload.com.br/samsung-galaxy-s20-fe/",
+      "source_name": "Techload",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG S20 LITE",
@@ -400,10 +400,10 @@
     {
       "model": "SAMSUNG M31S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.x-kom.pl/i/setup/images/prod/big/product-new-big%2C%2C2020/8/pr_2020_8_11_11_11_46_468_00.jpg",
+      "source_page": "https://www.x-kom.pl/p/583692-smartfon-telefon-samsung-galaxy-m31s-sm-m317f-blue.html",
+      "source_name": "x-kom",
+      "status": "verified"
     },
     {
       "model": "VI Y 93",
