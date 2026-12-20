@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 520,
-  "pending_image_count": 58,
+  "verified_image_count": 523,
+  "pending_image_count": 55,
   "models": [
     {
       "model": "HONOR X70",
@@ -4424,26 +4424,26 @@
     {
       "model": "HONOR PLAY 10",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn2.fptshop.com.vn/unsafe/honor_play_10_xanh_1_a9d4a8e30e.png",
+      "source_page": "https://fptshop.com.vn/dien-thoai/honor-play-10-4gb",
+      "source_name": "FPT Shop",
+      "status": "verified"
     },
     {
       "model": "HONOR PLAY 10A",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://pccentro.net.ve/img/s/8/0/3/6/4/80364-large_default.webp",
+      "source_page": "https://pcactual.net/producto/celulares-y-telefonia/celulares/celular-honor-play-10a-ela-lx3-3-64-azul-oceano",
+      "source_name": "PC Actual",
+      "status": "verified"
     },
     {
       "model": "OPPO A55",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.oppo.com/content/dam/oppo/ru/mkt/newsroom/press/a55-press-release/a55bluefrontback-800x768.jpg",
+      "source_page": "https://www.oppo.com/ru/newsroom/press/a55-press-release/",
+      "source_name": "OPPO official",
+      "status": "verified"
     },
     {
       "model": "INFINIX HOT 9C",
