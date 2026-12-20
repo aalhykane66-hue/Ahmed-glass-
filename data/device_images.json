@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 350,
-  "pending_image_count": 228,
+  "verified_image_count": 356,
+  "pending_image_count": 222,
   "models": [
     {
       "model": "HONOR X70",
@@ -2608,10 +2608,10 @@
     {
       "model": "INFINIX NOTE 10 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://welectronics.com/images/stories/virtuemart/product/InfinixNote10ProNordicSecret58.jpg",
+      "source_page": "https://welectronics.com/shop/gsm-phones/infinix-note-10-pro-x695d-nordic-secret-256gb-8gb-ram-gsm-unlocked-phone-mediatek-helio-g95-64mp-1-detail",
+      "source_name": "Welectronics",
+      "status": "verified"
     },
     {
       "model": "HUAWEI Y9A",
@@ -2688,10 +2688,10 @@
     {
       "model": "HONOR 200 SMART",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://media.karousell.com/media/photos/products/2025/3/21/honor_200_smart_forest_green_2_1742536246_12ca740d.jpg",
+      "source_page": "https://www.carousell.com.my/p/honor-200-smart-forest-green-256gb-1359531669/",
+      "source_name": "Carousell",
+      "status": "verified"
     },
     {
       "model": "HONOR 400 SMART",
@@ -2784,10 +2784,10 @@
     {
       "model": "TECNO CAMON 16",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://welectronics.com/images/stories/virtuemart/product/TecnoCamon16grey9.jpg",
+      "source_page": "https://welectronics.com/shop/gsm-phones/tecno-camon-16-ce7-128gb-6gb-ram-gsm-unlocked-phone-mediatek-helio-g70-64mp-detail",
+      "source_name": "Welectronics",
+      "status": "verified"
     },
     {
       "model": "TECNO CAMON 17 PRO",
@@ -2840,10 +2840,10 @@
     {
       "model": "INFINIX HOT 11S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://a-static.mlcdn.com.br/1500x1500/smartphone-infinix-hot-11s-128gb-verde-4g-6gb-ram-678-cam-tripla-selfie-8mp/magazineluiza/236163600/5ff7a771b38acaab02e13a09439aeb79.jpg",
+      "source_page": "https://www.esfera.com.vc/p/smartphone-infinix-hot-11s-128gb-verde-4g-6gb-ram-678-cam-tripla-selfie-8mp/e101265077",
+      "source_name": "Esfera",
+      "status": "verified"
     },
     {
       "model": "INFINIX HOT 11S NFC",
@@ -2984,10 +2984,10 @@
     {
       "model": "APPLE IPHONE 17 PRO MAX",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.nieuwemobiel.nl/media/apple/apple-iphone-17-pro-max-1x1-29df16ef.webp",
+      "source_page": "https://www.nieuwemobiel.nl/telefoons/apple/iphone-17-pro-max/los",
+      "source_name": "NieuweMobiel",
+      "status": "verified"
     },
     {
       "model": "APPLE IPHONE 18 PRO MAX",
@@ -3000,10 +3000,10 @@
     {
       "model": "APPLE IPHONE 16 PRO MAX",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.nieuwemobiel.nl/media/apple/apple-iphone-16-pro-max-1x1-c1cd86ba.webp",
+      "source_page": "https://www.nieuwemobiel.nl/telefoons/apple/iphone-16-pro-max/zonder-bkr/odido",
+      "source_name": "NieuweMobiel",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI K40 GAMING",
