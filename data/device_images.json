@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 3,
-  "pending_image_count": 575,
+  "verified_image_count": 8,
+  "pending_image_count": 570,
   "models": [
     {
       "model": "HONOR X70",
@@ -32,10 +32,10 @@
     {
       "model": "HUAWEI Y9S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://bluearm.ph/cdn/shop/products/5_b9ee24e2-a9e1-48c5-9632-4dc9b703b552_1024x1024.jpg?v=1621489359",
+      "source_page": "https://bluearm.ph/products/huawei-y9s-6gb-128gb-mobile-phone-midnight-black-breathing-crystal",
+      "source_name": "BlueArm Computer Store",
+      "status": "verified"
     },
     {
       "model": "HUAWEI Y9 PRIME 2019",
@@ -48,10 +48,10 @@
     {
       "model": "HONOR 9X",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://consumer.huawei.com/content/dam/honor/tr/product-list/smartphone/honor-9x/honor9x-listimage-blue.png",
+      "source_page": "https://consumer.huawei.com/honor/tr/support/phones/honor9x/",
+      "source_name": "HONOR official support",
+      "status": "verified"
     },
     {
       "model": "HONOR 9X PRO",
@@ -112,10 +112,10 @@
     {
       "model": "INFINIX HOT 50",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://img-cdn.heureka.group/v1/f07437a7-be02-4f1f-80ee-dbb505029199.jpg?height=400&width=400",
+      "source_page": "https://mobilni-telefony.heureka.cz/infinix-hot-50-8gb-128gb-titanium-grey/",
+      "source_name": "Heureka product listing",
+      "status": "verified"
     },
     {
       "model": "INFINIX SPARK GO 1",
@@ -192,18 +192,18 @@
     {
       "model": "SAMSUNG A35",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.allphones.com.au/media/catalog/product/s/a/samsung-galaxy-a35-navy-5.jpg?image-type=image&store=allphones",
+      "source_page": "https://www.allphones.com.au/samsung-galaxy-a35-5g-navy",
+      "source_name": "Allphones product listing",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A55",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.pbtech.co.nz/imgprod/M/P/MPHSAM0355603__1.jpg",
+      "source_page": "https://www.pbtech.co.nz/product/MPHSAM0355603/Samsung-Galaxy-A55-5G-2024-Dual-SIM-Smartphone---8",
+      "source_name": "PB Tech product listing",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG M55",
