@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 440,
-  "pending_image_count": 138,
+  "verified_image_count": 443,
+  "pending_image_count": 135,
   "models": [
     {
       "model": "HONOR X70",
@@ -3624,10 +3624,10 @@
     {
       "model": "OPPO A3X",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://spacenet.tn/281371-large_default/smartphone-oppo-a3x-4go-128go-rouge.jpg",
+      "source_page": "https://spacenet.tn/oppo-smartphones/89069-smartphone-oppo-a3x-4go-128go-rouge.html",
+      "source_name": "SpaceNet",
+      "status": "verified"
     },
     {
       "model": "OPPO A40",
@@ -3656,10 +3656,10 @@
     {
       "model": "OPPO A58 4G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://static.labeb.com/test/images/catalogs/182933/x5ri2oxrp3b-w500.png",
+      "source_page": "https://sa.labeb.com/en/pc/oppo-a58-4g-smartphone-128gb-storage-182933",
+      "source_name": "Labeb",
+      "status": "verified"
     },
     {
       "model": "OPPO A5I",
@@ -3688,10 +3688,10 @@
     {
       "model": "OPPO A79",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://d15k2d11r6t6rl.cloudfront.net/public/users/Integrators/a0a42ab5-3cb9-4912-84b7-3c6e47330d5c/smart-pr-1032/00_OPPO-A79%205G-MysteryBlack-FrontBack_2500x2500.png",
+      "source_page": "https://www.manoeuvre.be/technologie/oppo-a79-5g/",
+      "source_name": "Manoeuvre",
+      "status": "verified"
     },
     {
       "model": "OPPO A80",
