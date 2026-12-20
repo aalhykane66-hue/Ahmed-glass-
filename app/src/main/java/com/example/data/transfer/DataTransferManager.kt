@@ -367,7 +367,13 @@ class DataTransferManager(
                     )
                 }
 
-                for (item in preview.newModels) {
+                val modelsToInsert = if (replaceExisting) {
+                    preview.newModels + preview.duplicateExistingModels
+                } else {
+                    preview.newModels
+                }
+
+                for (item in modelsToInsert) {
                     val groupId = ensureGroup(
                         code = item.groupCode,
                         name = item.groupName,
@@ -395,7 +401,7 @@ class DataTransferManager(
                     inserted++
                 }
 
-                if (duplicateStrategy == DuplicateStrategy.UPDATE) {
+                if (duplicateStrategy == DuplicateStrategy.UPDATE && !replaceExisting) {
                     for (item in preview.duplicateExistingModels) {
                         val key = SearchNormalizer.buildIdentityKey(item.brand, item.modelName)
                         val groupId = if (item.groupCode.isNotEmpty()) {
@@ -432,7 +438,7 @@ class DataTransferManager(
                         )
                         updated++
                     }
-                } else {
+                } else if (!replaceExisting) {
                     skipped += preview.duplicateExistingModels.size
                 }
             }
