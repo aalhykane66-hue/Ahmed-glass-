@@ -421,10 +421,27 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                                 selected = selected,
                                 onClick = { navigateTopLevel(dest.route) },
                                 icon = {
-                                    Icon(
-                                        imageVector = if (selected) dest.selectedIcon else dest.unselectedIcon,
-                                        contentDescription = dest.label
-                                    )
+                                    if (dest.route == AppRoutes.ASSISTANT) {
+                                        Surface(
+                                            modifier = Modifier.size(38.dp),
+                                            shape = CircleShape,
+                                            color = if (selected) GlassBlueContainer else GlassBgDeep
+                                        ) {
+                                            Box(contentAlignment = Alignment.Center) {
+                                                Icon(
+                                                    imageVector = if (selected) dest.selectedIcon else dest.unselectedIcon,
+                                                    contentDescription = dest.label,
+                                                    tint = if (selected) GlassBluePrimary else GlassTextSecondary,
+                                                    modifier = Modifier.size(21.dp)
+                                                )
+                                            }
+                                        }
+                                    } else {
+                                        Icon(
+                                            imageVector = if (selected) dest.selectedIcon else dest.unselectedIcon,
+                                            contentDescription = dest.label
+                                        )
+                                    }
                                 },
                                 label = { Text(dest.label, style = MaterialTheme.typography.labelSmall) },
                                 colors = NavigationRailItemDefaults.colors(
