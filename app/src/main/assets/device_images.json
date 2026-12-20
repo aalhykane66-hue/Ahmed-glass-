@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 356,
-  "pending_image_count": 222,
+  "verified_image_count": 364,
+  "pending_image_count": 214,
   "models": [
     {
       "model": "HONOR X70",
@@ -3040,10 +3040,10 @@
     {
       "model": "XIAOMI REDMI NOTE 12 PRO 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://digitall.sk/media/catalog/product/cache/ef284b70bc6a70312db590fd5538921e/2/2/2215900129_tt_36_146_1.png",
+      "source_page": "https://digitall.sk/xiaomi-redmi-note-12-pro-5g-6gb-128gb-midnight-black-novy-z-vykupu-1687661784",
+      "source_name": "Digitall",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 12 EXPLORER",
@@ -3088,34 +3088,34 @@
     {
       "model": "TECNO CAMON 20 PRO 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.techspecs.info/uploads/Tecno_Camon_20_Pro_5_G_fdd1b5182b.jpg",
+      "source_page": "https://www.techspecs.info/tecno-camon-20-pro-5g/",
+      "source_name": "TechSpecs",
+      "status": "verified"
     },
     {
       "model": "TECNO CAMON 20S PRO 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://img-prd-pim.poorvika.com/product/Tecno-camon-20s-pro-5g-serenity-blue-128gb-8gb-ram-Front-Back-View.png",
+      "source_page": "https://www.poorvika.com/tecno-camon-20s-pro-5g-serenity-blue-128gb-8gb-ram/p",
+      "source_name": "Poorvika",
+      "status": "verified"
     },
     {
       "model": "TECNO CAMON 30 PREMIER 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://nelooq.com/liveimages/nelooq_cms_products/4384662751.jpg",
+      "source_page": "https://nelooq.com/Product-Details/Tecno-Camon-30-Premier-5G-12GB-RAM-512GB-Storage-677-Inch-LT/7234.html",
+      "source_name": "Nelooq",
+      "status": "verified"
     },
     {
       "model": "TECNO CAMON 30 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mobilecity.vn/mobilecity-vn/images/2024/04/tecno-camon-30-pro-5g-den.jpg",
+      "source_page": "https://mobilecity.vn/dien-thoai/tecno-camon-30-pro-5g-man-amoled-144hz.html",
+      "source_name": "MobileCity",
+      "status": "verified"
     },
     {
       "model": "XIAOMI MI F4 GT 5G",
@@ -3152,26 +3152,26 @@
     {
       "model": "XIAOMI POCO M6 PRO 4G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.mobile-store.co.ke/images/xiaomi_poco_m6_pro_4g_azul_01_l_og.jpg",
+      "source_page": "https://www.mobile-store.co.ke/product/?xiaomi-poco-m6-pro-4g--12gb-512gb--smartphone",
+      "source_name": "Mobile Store Kenya",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO X6 NEO 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mobilecity.vn/mobilecity-vn/images/2024/03/xiaomi-poco-x6-neo-5g-den.jpg",
+      "source_page": "https://mobilecity.vn/dien-thoai/xiaomi-poco-x6-neo-5g.html",
+      "source_name": "MobileCity",
+      "status": "verified"
     },
     {
       "model": "INFINIX NOTE 30 VIP",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://d25-a.sdn.cz/d_25/c_img_gS_CK/CDIF9p.png",
+      "source_page": "https://www.zbozi.cz/vyrobek/infinix-note-30-vip/",
+      "source_name": "Zbozi.cz",
+      "status": "verified"
     },
     {
       "model": "INFINIX GT 10 PRO",
