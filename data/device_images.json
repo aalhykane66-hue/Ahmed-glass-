@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 475,
-  "pending_image_count": 103,
+  "verified_image_count": 483,
+  "pending_image_count": 95,
   "models": [
     {
       "model": "HONOR X70",
@@ -4000,66 +4000,66 @@
     {
       "model": "SAMSUNG M17E",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.akurat.co/_next/image?q=100&url=https%3A%2F%2Fakurat.sgp1.cdn.digitaloceanspaces.com%2Fimages%2F20260321-19200947682-0-img-20260321-wa0025.jpg&w=3840",
+      "source_page": "https://www.akurat.co/gadget/842727/samsung-galaxy-m17e-5g-resmi-meluncur-bawa-baterai-6-000-mah-dan-kamera-50-mp",
+      "source_name": "Akurat",
+      "status": "verified"
     },
     {
       "model": "REALME C51",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://media.tatacroma.com/Croma%20Assets/Communication/Mobiles/Images/300534_0_zca54w.png",
+      "source_page": "https://www.croma.com/realme-c51-4gb-ram-64gb-mint-green-/p/300534",
+      "source_name": "Croma",
+      "status": "verified"
     },
     {
       "model": "REALME C51 4G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://media.tatacroma.com/Croma%20Assets/Communication/Mobiles/Images/300534_0_zca54w.png",
+      "source_page": "https://www.croma.com/realme-c51-4gb-ram-64gb-mint-green-/p/300534",
+      "source_name": "Croma",
+      "status": "verified"
     },
     {
       "model": "REALME C53",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://st.bigc-cs.com/cdn-cgi/image/format%3Dwebp%2Cquality%3D90/public/media/catalog/product/38/20/2000007834538/2000007834538_1-20230908115113-.jpg",
+      "source_page": "https://www.bigc.co.th/product/realme-smartphone-model-c53-6-128gb-rmx3760-color-mighty-black.3186010",
+      "source_name": "Big C",
+      "status": "verified"
     },
     {
       "model": "REALME C61",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://img.drz.lazcdn.com/static/pk/p/9aa8ff400387135b4ab540c57ab5a5ef.jpg_720x720q80.jpg",
+      "source_page": "https://www.daraz.pk/products/realme-c61-6gb12gb-dynamic-ram-128gb-rom674-eye-comfort-display-90hz5000-mah-fast-charging-15w-i583340128.html",
+      "source_name": "Daraz",
+      "status": "verified"
     },
     {
       "model": "REALME C63",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.cimri.io/image/1000x1000/realme-c63-128gb-6gb-ram_928609550.jpg",
+      "source_page": "https://www.cimri.com/cep-telefonlari/en-ucuz-realme-c63-128gb-6gb-ram-fiyatlari%2Ca2408031952",
+      "source_name": "Cimri",
+      "status": "verified"
     },
     {
       "model": "INFINIX NOTE 50",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://microteltrading.com/cdn/shop/files/Untitleddesign-2025-07-16T053926.508.png?v=1763207368&width=1445",
+      "source_page": "https://microteltrading.com/products/infinix-note-50-8-256",
+      "source_name": "Microtel Trading",
+      "status": "verified"
     },
     {
       "model": "INFINIX NOTE 60",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://wo.ua/upload/resize_cache/iblock/0cf/790_790_1/rmyztcryxnct2l9muz6tfbqu393sq07v.jpg",
+      "source_page": "https://wo.ua/ua/smartfon-infinix-note-60-x6879-8-256gb-midnight-black.html",
+      "source_name": "WO",
+      "status": "verified"
     },
     {
       "model": "INFINIX NOTE 60X",
