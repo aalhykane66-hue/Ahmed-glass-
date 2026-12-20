@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 449,
-  "pending_image_count": 129,
+  "verified_image_count": 457,
+  "pending_image_count": 121,
   "models": [
     {
       "model": "HONOR X70",
@@ -3784,18 +3784,18 @@
     {
       "model": "XIAOMI POCO C81",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.mobiledokan.com.bd/images/products/Xiaomi-Poco-C81.jpg",
+      "source_page": "https://www.mobiledokan.com.bd/xiaomi-poco-c81/",
+      "source_name": "MobileDokan",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO C81X",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.superplanshet.ru/images/POCO_C81x_pc7e144.jpg",
+      "source_page": "https://www.superplanshet.ru/xiaomi/predstavleny-biudzhetnye-smartfony-poco-c81-i-poco-c81x",
+      "source_name": "Superplanshet",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO C81 PRO",
@@ -3808,26 +3808,26 @@
     {
       "model": "XIAOMI POCO C85",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://assets.shpresa.al/shop/2025/10/e884b9c8-cel2113-b-8.jpg",
+      "source_page": "https://shpresa.al/product/xiaomi-poco-c85/",
+      "source_name": "Shpresa",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI A7 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.adntienda.com/web/image/product.product/221125/image_1024/%5BINN012727%5D%20Celular%20Xiaomi%20Redmi%20A7%20Pro%20LTE%20128GB%204GB-RAM%20Azul%2074477?unique=8580976",
+      "source_page": "https://www.adntienda.com/shop/inn012727-celular-xiaomi-redmi-a7-pro-lte-128gb-4gb-ram-azul-74477-169796",
+      "source_name": "ADN Tienda",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI A7",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://rimage.ripley.com.pe/home.ripley/Attachment/MKP/3588/PMP20001499474/full_image-1.jpeg",
+      "source_page": "https://simple.ripley.com.pe/redmi-a7-3gb-ram-64gb-rom-color-azul-cielo-pmp20001499474",
+      "source_name": "Ripley",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI 15A",
@@ -3840,18 +3840,18 @@
     {
       "model": "XIAOMI REDMI 15C 4G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://i.ebayimg.com/images/g/yG0AAeSwyWVokzMi/s-l1600.jpg",
+      "source_page": "https://www.ebay.de/itm/388810439730",
+      "source_name": "eBay",
+      "status": "verified"
     },
     {
       "model": "INFINIX NOTE 7",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.mobiledokan.co/wp-content/uploads/2020/04/Infinix-Note-7-Forest-Green.jpg",
+      "source_page": "https://www.mobiledokan.co/product/infinix-note-7/",
+      "source_name": "MobileDokan",
+      "status": "verified"
     },
     {
       "model": "INFINIX NOTE 8",
@@ -3872,10 +3872,10 @@
     {
       "model": "INFINIX NOTE 11 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://storage.micromagma.ma/micromagma/88414e0a90ec48a149027665df02f4f3.jpg",
+      "source_page": "https://micromagma.ma/smartphones/item/24212-infinix-note-11-pro",
+      "source_name": "Micromagma",
+      "status": "verified"
     },
     {
       "model": "INFINIX NOTE 11S",
