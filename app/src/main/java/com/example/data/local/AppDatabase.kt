@@ -1,6 +1,7 @@
 package com.example.data.local
 
 import android.content.Context
+import android.util.Log
 import androidx.room.Database
 import androidx.room.Room
 import androidx.room.RoomDatabase
@@ -8,7 +9,9 @@ import androidx.room.migration.Migration
 import androidx.sqlite.db.SupportSQLiteDatabase
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
+import com.example.data.transfer.DataTransferManager
 
 @Database(
     entities = [CompatibilityGroupEntity::class, PhoneModelEntity::class],
@@ -52,13 +55,36 @@ abstract class AppDatabase : RoomDatabase() {
                 .setJournalMode(JournalMode.WRITE_AHEAD_LOGGING)
                 .addMigrations(MIGRATION_1_2)
                 .addCallback(object : Callback() {
-                    override fun onCreate(db: SupportSQLiteDatabase) {
-                        super.onCreate(db)
-                        CoroutineScope(Dispatchers.IO).launch {
-                            val dao = dbInstance.glassCompatibilityDao()
-                            val now = System.currentTimeMillis()
-                            dao.insertGroupsReplace(DemoDataset.createDemoGroups(now))
-                            dao.insertPhonesReplace(DemoDataset.createDemoPhones(now))
+                    override fun onOpen(db: SupportSQLiteDatabase) {
+                        super.onOpen(db)
+                        CoroutineScope(SupervisorJob() + Dispatchers.IO).launch {
+                            val preferences = appContext.getSharedPreferences(SEED_PREFERENCES, Context.MODE_PRIVATE)
+                            if (preferences.getBoolean(KEY_APPROVED_CARTONS_IMPORTED, false)) return@launch
+
+                            try {
+                                val transferManager = DataTransferManager(dbInstance)
+                                val preview = appContext.assets.open(APPROVED_CARTONS_ASSET).use { input ->
+                                    transferManager.parseAndValidateJson(input).getOrThrow()
+                                }
+                                require(preview.invalidRows.isEmpty()) {
+                                    "Approved cartons JSON contains ${preview.invalidRows.size} invalid rows."
+                                }
+                                require(preview.totalRowsRead == EXPECTED_MODEL_ENTRIES) {
+                                    "Expected $EXPECTED_MODEL_ENTRIES model entries, found ${preview.totalRowsRead}."
+                                }
+                                require(preview.standaloneGroups.size == EXPECTED_GROUPS) {
+                                    "Expected $EXPECTED_GROUPS compatibility groups, found ${preview.standaloneGroups.size}."
+                                }
+
+                                // Remove only built-in demo records. Keep any real user data and merge safely.
+                                dbInstance.glassCompatibilityDao().clearDemoData()
+                                val result = transferManager.commitImport(preview, DuplicateStrategy.SKIP).getOrThrow()
+                                require(result.invalidCount == 0) { "Import reported ${result.invalidCount} invalid rows." }
+                                preferences.edit().putBoolean(KEY_APPROVED_CARTONS_IMPORTED, true).apply()
+                                Log.i(TAG, "Approved cartons imported: ${result.insertedModels} added, ${result.skippedDuplicates} already present, ${result.createdGroups} groups created.")
+                            } catch (error: Exception) {
+                                Log.e(TAG, "Could not import approved cartons inventory. The import flag remains unset so it can retry on next launch.", error)
+                            }
                         }
                     }
                 })
