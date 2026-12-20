@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 92,
-  "pending_image_count": 486,
+  "verified_image_count": 99,
+  "pending_image_count": 479,
   "models": [
     {
       "model": "HONOR X70",
@@ -344,10 +344,10 @@
     {
       "model": "VI T1 PRO 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://in-exstatic-vivofs.vivo.com/gdHFRinHEMrj3yPG/1650440283152/f3a503ac50d6ab45b27bf96f926b18c8.png",
+      "source_page": "https://www.vivo.com/in/product/productSpecification?id=387",
+      "source_name": "vivo India official",
+      "status": "verified"
     },
     {
       "model": "TEC PHANTOM 9",
@@ -904,10 +904,10 @@
     {
       "model": "INFINIX HOT 9",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.phoneplacekenya.com/wp-content/uploads/2020/03/Infinix-Hot-9.jpg",
+      "source_page": "https://www.phoneplacekenya.com/product/infinix-hot-9/",
+      "source_name": "Phone Place Kenya",
+      "status": "verified"
     },
     {
       "model": "INFINIX HOT 40I",
@@ -936,18 +936,18 @@
     {
       "model": "ZTE AXON 60 LITE",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.beebom.com/mobile/zte-axon-60-lite-front-back.png",
+      "source_page": "https://gadgets.beebom.com/mobile/zte-axon-60-lite",
+      "source_name": "Beebom Gadgets",
+      "status": "verified"
     },
     {
       "model": "ONEPLUS ACE RACING",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://api.2droida.ru/storage/products/14e2f2c0e5fcd93bf0f13776c331b406/2054/oneplus-ace-racing-edition-12-256gb-black--chernyy--cn-86584.png",
+      "source_page": "https://2droida.ru/product/oneplus-ace-racing-edition-12256gb-black-chernyy-cn",
+      "source_name": "2DROIDA",
+      "status": "verified"
     },
     {
       "model": "ONEPLUS NORD CE 2 LITE 5G",
@@ -1000,26 +1000,26 @@
     {
       "model": "INFINIX NOTE 11",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://tejarra-media.s3.amazonaws.com/87509/conversions/infinix-note-11-shot-mobelat-medium.jpg",
+      "source_page": "https://tejarra.com/en/product/Infinix-Note-11-6GB-Ram-128GB-Black",
+      "source_name": "Tejarra",
+      "status": "verified"
     },
     {
       "model": "INFINIX NOTE 12",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.hallogsm.com/wp-content/uploads/2022/05/Infinix-Note-12-600x600.jpg",
+      "source_page": "https://www.hallogsm.com/harga-hp/infinix-note-12/",
+      "source_name": "Hallo GSM",
+      "status": "verified"
     },
     {
       "model": "INFINIX NOTE 12 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://p1.akcdn.net/full/1035435489.infinix-note-12-pro-256gb-8gb-ram-dual.jpg",
+      "source_page": "https://www.arukereso.hu/mobiltelefon-c3277/infinix/note-12-pro-256gb-8gb-ram-dual-p861388398/",
+      "source_name": "Arukereso",
+      "status": "verified"
     },
     {
       "model": "INFINIX NOTE 30I",
