@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 206,
-  "pending_image_count": 372,
+  "verified_image_count": 214,
+  "pending_image_count": 364,
   "models": [
     {
       "model": "HONOR X70",
@@ -1808,10 +1808,10 @@
     {
       "model": "XIAOMI REDMI K30 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.giztop.com/media/catalog/product/cache/97cc1143d2e20f2b0c8ea91aaa12053c/r/e/redmi_k30_pro_silver.jpg",
+      "source_page": "https://www.giztop.com/xiaomi-redmi-k30-pro.html",
+      "source_name": "Giztop",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI K30 ULTRA",
@@ -1824,18 +1824,18 @@
     {
       "model": "XIAOMI REDMI K30S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.tgdd.vn/Products/Images/42/230132/xiaomi-redmi-k30s-203720-113715-600x600.jpg",
+      "source_page": "https://www.thegioididong.com/dtdd/xiaomi-redmi-k30s",
+      "source_name": "The Gioi Di Dong",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI K40",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.smartphonesbd.com/images/phones/xiaomi-redmi-k40.jpg",
+      "source_page": "https://www.smartphonesbd.com/xiaomi-redmi-k40/",
+      "source_name": "SmartphonesBD",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI K40 PRO",
@@ -1848,42 +1848,42 @@
     {
       "model": "XIAOMI REDMI K40 PRO+",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.giztop.com/media/catalog/product/cache/97cc1143d2e20f2b0c8ea91aaa12053c/k/4/k40-pro-black.jpg",
+      "source_page": "https://www.giztop.com/xiaomi-redmi-k40-pro-plus-black-12gb-256gb.html",
+      "source_name": "Giztop",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI K40S 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.4gltemall.com/media/catalog/product/cache/1/image/650x650/9df78eab33525d08d6e5fb8d27136e95/x/i/xiaomi_redmi_k40s_4_.jpg",
+      "source_page": "https://www.4gltemall.com/xiaomi-redmi-k40s.html",
+      "source_name": "4GLTEMALL",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI K50",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mobilecity.vn/mobilecity-vn/images/2022/03/redmi-k50-01.jpg.webp",
+      "source_page": "https://mobilecity.vn/xiaomi/xiaomi-redmi-k50.html",
+      "source_name": "MobileCity",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI K50 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.nextbuying.com/media/catalog/product/cache/207e23213cf636ccdef205098cf3c8a3/p/0/p000862-02.jpg",
+      "source_page": "https://www.nextbuying.com/redmi-k50-pro-p000862.html",
+      "source_name": "Nextbuying",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 10 LITE",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://acdn-us.mitiendanube.com/stores/001/860/672/products/smartphone-xiaomi-redmi-note-10-lite-aurora-blue1-ecb0d0ba161df4fe8316470124433217-1024-1024.webp",
+      "source_page": "https://www.xiaomilimeira.com.br/produtos/smartphone-xiaomi-redmi-note-10-lite-dual-sim-128gb-4gb-ram-6-67-48-8-5-2mp-16mp-os-10-aurora-blue/",
+      "source_name": "Xiaomi Limeira",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 10 PRO",
