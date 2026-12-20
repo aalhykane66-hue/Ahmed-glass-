@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 214,
-  "pending_image_count": 364,
+  "verified_image_count": 220,
+  "pending_image_count": 358,
   "models": [
     {
       "model": "HONOR X70",
@@ -1840,10 +1840,10 @@
     {
       "model": "XIAOMI REDMI K40 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.giztop.com/media/catalog/product/cache/97cc1143d2e20f2b0c8ea91aaa12053c/k/4/k40-pro-black_1_1.jpg",
+      "source_page": "https://www.giztop.com/xiaomi-redmi-k40-pro-black-8gb-128gb.html",
+      "source_name": "Giztop",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI K40 PRO+",
@@ -1888,10 +1888,10 @@
     {
       "model": "XIAOMI REDMI NOTE 10 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://mi-home.pl/cdn/shop/products/7437_redmi-note-10-pro-blue-1600px-1.png?v=1681426892&width=1946",
+      "source_page": "https://mi-home.pl/products/redmi-note-10-pro?variant=46456099733852",
+      "source_name": "Mi-Home",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 10 PRO MAX",
@@ -2360,18 +2360,18 @@
     {
       "model": "XIAOMI POCO X3 NFC",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.tunisianet.com.tn/185902-large/telephone-portable-xiaomi-poco-x3-nfc-4g-bleu-cobalt.jpg",
+      "source_page": "https://www.tunisianet.com.tn/smartphone-tunisie/46240-telephone-portable-xiaomi-poco-x3-nfc-4g-bleu-cobalt.html",
+      "source_name": "Tunisianet",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO X3 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://media2.nbb-cdn.de/images/products/POCO_X3-Pro_Blue_Front-Back_56e5.jpg",
+      "source_page": "https://www.notebooksbilliger.de/xiaomi%2Bpoco%2Bx3%2Bpro%2B256gb%2Bfrost%2Bblue%2Beu%2B709835",
+      "source_name": "NBB",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO X4",
@@ -2560,10 +2560,10 @@
     {
       "model": "XIAOMI REDMI NOTE 11 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://gzhls.at/pix/f0/41/f0410bd7ce74f877-n.webp",
+      "source_page": "https://geizhals.de/xiaomi-redmi-note-11-pro-v94021.html",
+      "source_name": "Geizhals",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 14",
@@ -3008,10 +3008,10 @@
     {
       "model": "XIAOMI REDMI K40 GAMING",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://a-smart.vn/public/product/d32d8a24-a20f-49b8-a7c1-ba6da98700f1.jpg",
+      "source_page": "https://a-smart.vn/dien-thoai/xiaomi-redmi-k40-gaming-12gb-128gb-likenew-fullbox",
+      "source_name": "A-Smart",
+      "status": "verified"
     },
     {
       "model": "XIAOMI POCO K50 GAMING",
