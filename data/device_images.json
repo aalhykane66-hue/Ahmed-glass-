@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 296,
-  "pending_image_count": 282,
+  "verified_image_count": 304,
+  "pending_image_count": 274,
   "models": [
     {
       "model": "HONOR X70",
@@ -2432,10 +2432,10 @@
     {
       "model": "HUAWEI Y7A",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://i.allo.ua/media/catalog/product/cache/3/image/710x600/602f0fa2c1f0d1ba5e241f914e856ff9/p/e/peppa_passport_midnight_112.webp",
+      "source_page": "https://consumer.huawei.com/ae-en/community/details/topicId-120767/",
+      "source_name": "Huawei official community",
+      "status": "verified"
     },
     {
       "model": "LG K42",
@@ -2488,58 +2488,58 @@
     {
       "model": "ONEPLUS 3",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.nieuwemobiel.nl/media/oneplus/oneplus-3-1x1-21ca6bcc.webp",
+      "source_page": "https://www.nieuwemobiel.nl/OnePlus-3",
+      "source_name": "NieuweMobiel",
+      "status": "verified"
     },
     {
       "model": "ONEPLUS ACE 2",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.beebom.com/mobile/2023/12/OnePlus-Ace-2.png",
+      "source_page": "https://gadgets.beebom.com/mobile/oneplus-ace-2",
+      "source_name": "Beebom Gadgets",
+      "status": "verified"
     },
     {
       "model": "ONEPLUS NORD 3",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://media-ik.croma.com/Croma%20Assets/Communication/Mobiles/Images/274673_vmfyd3.png?tr=w-1000",
+      "source_page": "https://www.croma.com/oneplus-nord-3-5g-8gb-ram-128gb-tempest-gray-/p/274673",
+      "source_name": "Croma",
+      "status": "verified"
     },
     {
       "model": "ONEPLUS NORD 4",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.vexio.ro/images/products/img_202407240952/2729488/full/smartphone-generic-oneplus-nord-4-5g-dual-sim-12gb-ram-256gb-obsidian-midnight-5765293.png",
+      "source_page": "https://www.vexio.ro/smartphone/oneplus/2729488-nord-4-256gb-12gb-ram-5g-dual-sim-obsidian-midnight/",
+      "source_name": "Vexio",
+      "status": "verified"
     },
     {
       "model": "ONEPLUS NORD CE 3",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mobilecity.vn/mobilecity-vn/images/2023/07/oneplus-nord-ce3-xanh.jpg.webp",
+      "source_page": "https://mobilecity.vn/dien-thoai/oneplus-nord-ce-3-snapdragon-782g.html",
+      "source_name": "MobileCity",
+      "status": "verified"
     },
     {
       "model": "ONEPLUS NORD CE 4 LITE",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://bbpcdn.pstatic.gr/bpimg31/aNeTZ/1SYzV1_SX1024Y1024/1728492731/oneplus-nord-ce-4-lite-8gb-256gb.jpg",
+      "source_page": "https://www.bestprice.gr/item/2159718717/oneplus-nord-ce-4-lite-8gb-256gb.html",
+      "source_name": "BestPrice",
+      "status": "verified"
     },
     {
       "model": "ONEPLUS NORD CE4",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.welectronics.com/images/stories/virtuemart/product/OnePlusNordCE4crome6.jpg",
+      "source_page": "https://welectronics.com/shop/gsm-phones/oneplus-nord-ce4-5g-cph2613-256gb-8gb-ram-gsm-unlocked-phone-qualcomm-snapdragon-7-gen-3-50mp-detail",
+      "source_name": "Welectronics",
+      "status": "verified"
     },
     {
       "model": "TECNO CAMON 20",
