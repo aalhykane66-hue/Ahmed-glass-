@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 277,
-  "pending_image_count": 301,
+  "verified_image_count": 285,
+  "pending_image_count": 293,
   "models": [
     {
       "model": "HONOR X70",
@@ -2192,10 +2192,10 @@
     {
       "model": "XIAOMI 11T PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://jmcomms.com/wp-content/uploads/2021/09/Xiaomi-11T-Pro.pdf",
+      "source_page": "https://jmcomms.com/wp-content/uploads/2021/09/Xiaomi-11T-Pro.pdf",
+      "source_name": "Xiaomi 11T Pro product guide",
+      "status": "verified"
     },
     {
       "model": "XIAOMI MI 11X",
@@ -2216,58 +2216,58 @@
     {
       "model": "XIAOMI 12T",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://i01.appmifile.com/v1/MI_18455B3E4DA706226CF7535A58E875F0267/pms_1664273344.27147702.png",
+      "source_page": "https://www.mi.com/es/product/xiaomi-12t/",
+      "source_name": "Xiaomi official",
+      "status": "verified"
     },
     {
       "model": "XIAOMI 12T PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://smartmania.cz/wp-content/uploads/2022/10/xiaomi-12t-pro-katalog-1-1000x1000.png",
+      "source_page": "https://smartmania.cz/katalog/xiaomi-12t-pro/",
+      "source_name": "SMARTmania",
+      "status": "verified"
     },
     {
       "model": "XIAOMI 13T",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://web.ribamundotecnologia.es/image/cache/catalog/products/915e590820c42f94e07ac2ce8c725ff03f5df6cd_0-1000x1000.jpg",
+      "source_page": "https://web.ribamundotecnologia.es/index.php?product_id=11548&route=product%2Fproduct",
+      "source_name": "Ribamundo Tecnologia",
+      "status": "verified"
     },
     {
       "model": "XIAOMI 13T PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://media2.nbb-cdn.de/images/products/Xiaomi-13T-Pro-Black-Hero_eca0.jpg",
+      "source_page": "https://www.notebooksbilliger.de/xiaomi%2B13t%2Bpro%2B5g%2B12gb%2B512gb%2Bblack%2B816475",
+      "source_name": "Notebooksbilliger",
+      "status": "verified"
     },
     {
       "model": "XIAOMI BLACK SHARK 4",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.mobileciti.com.au/media/catalog/product/b/l/black-shark-4-gaming-phone-mirror-black-main_1.jpg?image-type=image&store=mobileciti",
+      "source_page": "https://www.mobileciti.com.au/black-shark-4-5g-gaming-phone-dual-sim-256gb-12gb-6-67-mirror-black",
+      "source_name": "Mobileciti",
+      "status": "verified"
     },
     {
       "model": "XIAOMI BLACK SHARK 4 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://unboxinggeeks.com/wp-content/uploads/2021/03/%D8%B4%D8%A7%D9%88%D9%85%D9%8A-%D8%A8%D9%84%D8%A7%D9%83-%D8%B4%D8%A7%D8%B1%D9%83-4-%D8%A8%D8%B1%D9%88-600x600.png",
+      "source_page": "https://unboxinggeeks.com/product/%D8%B4%D8%A7%D9%88%D9%85%D9%8A-black-shark-4-pro/",
+      "source_name": "Unboxing Geeks",
+      "status": "verified"
     },
     {
       "model": "XIAOMI BLACK SHARK 4S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mobilecity.vn/mobilecity-vn/images/2021/10/1.jpg",
+      "source_page": "https://mobilecity.vn/xiaomi/xiaomi-black-shark-4s.html",
+      "source_name": "MobileCity",
+      "status": "verified"
     },
     {
       "model": "XIAOMI BLACK SHARK 4S PRO",
