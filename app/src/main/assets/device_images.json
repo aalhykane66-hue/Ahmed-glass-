@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 222,
-  "pending_image_count": 356,
+  "verified_image_count": 226,
+  "pending_image_count": 352,
   "models": [
     {
       "model": "HONOR X70",
@@ -1920,10 +1920,10 @@
     {
       "model": "XIAOMI REDMI NOTE 11 PRO PLUS",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://media.materiel.net/r900/products/MN0005945936.jpg",
+      "source_page": "https://www.materiel.net/produit/202203220041.html",
+      "source_name": "Materiel.net",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 11E PRO",
@@ -1944,10 +1944,10 @@
     {
       "model": "XIAOMI REDMI NOTE 12 PRO 4G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://connecteddevices.co.za/cdn/shop/files/xiaomi_redmi_note_12_pro_4g_negro_01_l_4c25570b-34e4-423b-8ec2-3e09bfde7a0d_700x700.jpg?v=1710507748",
+      "source_page": "https://connecteddevices.co.za/products/xiaomi-redmi-note-12-pro-4g-6-2128gb-dual-sim-grey-special-import",
+      "source_name": "Connected Devices",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 9 PRO",
@@ -3024,10 +3024,10 @@
     {
       "model": "XIAOMI REDMI NOTE 12 TURBO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://sota.store/image/cache/catalog/Xiaomi-3/xiaomi-redmi-note-12-turbo-02-1600x1600.webp",
+      "source_page": "https://sota.store/ru/xiaomi-redmi-note-12-turbo-8-256gb-black-138631.html",
+      "source_name": "Sota Store",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 12 PRO PLUS",
@@ -3048,10 +3048,10 @@
     {
       "model": "XIAOMI REDMI NOTE 12 EXPLORER",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.deepspecs.com/wp-content/uploads/2022/10/1-xiaomi-redmi-note-12-explorer-deepspecs-com.jpg",
+      "source_page": "https://www.deepspecs.com/item/xiaomi-redmi-note-12-explorer/",
+      "source_name": "Deep Specs",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 12 DISCOVERY",
