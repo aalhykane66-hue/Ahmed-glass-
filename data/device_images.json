@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 389,
-  "pending_image_count": 189,
+  "verified_image_count": 396,
+  "pending_image_count": 182,
   "models": [
     {
       "model": "HONOR X70",
@@ -3280,10 +3280,10 @@
     {
       "model": "SAMSUNG A04",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://media.tatacroma.com/Croma%20Assets/Communication/Mobiles/Images/266999_0_d939zq.png",
+      "source_page": "https://www.croma.com/samsung-galaxy-a04-4gb-ram-64gb-black-/p/266999",
+      "source_name": "Croma",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A04S",
@@ -3304,10 +3304,10 @@
     {
       "model": "REALME 5",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://mimelon.com/uploads/catalog/Product/realme5_2_%281%29.jpg",
+      "source_page": "https://mimelon.com/realme-5-dual-sim-4gb-ram-128gb-4g-lte-crystal-purple",
+      "source_name": "Mimelon",
+      "status": "verified"
     },
     {
       "model": "REALME C11 2021",
@@ -3352,42 +3352,42 @@
     {
       "model": "VIVO Y20I",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://img-prd-pim.poorvika.com/product/Vivo-y20i-nebula-blue-64gb-3gb-ram-Front-Back-View.png",
+      "source_page": "https://www.poorvika.com/vivo-y20i-nebula-blue-64gb-3gb-ram/p",
+      "source_name": "Poorvika",
+      "status": "verified"
     },
     {
       "model": "HONOR X6B",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mafrservices.com/pim-content/SAU/media/product/739451/1725988803/739451_main.jpg",
+      "source_page": "https://www.carrefourksa.com/mafsau/en/smartphones/honor-x6b-256gb-6gb-4g-for-grn/p/739451",
+      "source_name": "Carrefour KSA",
+      "status": "verified"
     },
     {
       "model": "HONOR X5B",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.alkomprar.com/medias/6936520855520-001-1400Wx1400H?context=bWFzdGVyfGltYWdlc3wxMTE0MjR8aW1hZ2Uvd2VicHxhREE0TDJneFppOHhORGt5TlRNM09UY3pNVFE0Tmk4Mk9UTTJOVEl3T0RVMU5USXdYekF3TVY4eE5EQXdWM2d4TkRBd1NBfGZiODU2ODFiNmZiYjk3Mjc3YWE2NDY0OWZmM2U3ZGZlZjA5MDdkMDRkZDU0YTdiODMyZjEyNWJjNjg4OWE1MjU",
+      "source_page": "https://www.alkomprar.com/celular-honor-x5b-128gb-4g-negro/p/6936520855520",
+      "source_name": "Alkomprar",
+      "status": "verified"
     },
     {
       "model": "INFINIX HOT 8",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.tunisianet.com.tn/148354-large/infinix-hot-8-noir.jpg",
+      "source_page": "https://www.tunisianet.com.tn/smartphone-tunisie/39156-infinix-hot-8-noir.html",
+      "source_name": "Tunisianet",
+      "status": "verified"
     },
     {
       "model": "INFINIX SMART 4",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.mobiledokan.com/media/infinix-smart-4-quetzal-cyan-official-image.webp",
+      "source_page": "https://www.mobiledokan.com/mobile/infinix-smart-4",
+      "source_name": "MobileDokan",
+      "status": "verified"
     },
     {
       "model": "INFINIX SMART 5",
