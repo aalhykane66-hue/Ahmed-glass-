@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 495,
-  "pending_image_count": 83,
+  "verified_image_count": 504,
+  "pending_image_count": 74,
   "models": [
     {
       "model": "HONOR X70",
@@ -776,10 +776,10 @@
     {
       "model": "SAMSUNG A53 4G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.beebom.com/mobile/2022/03/Samsung-Galaxy-A53-5G.png",
+      "source_page": "https://gadgets.beebom.com/mobile/samsung-galaxy-a53-5g",
+      "source_name": "Beebom Gadgets",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A53 5G",
@@ -792,18 +792,18 @@
     {
       "model": "SAMSUNG A54 4G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.virginmegastore.ae/medias/86469-main.jpg?context=bWFzdGVyfHJvb3R8NzkxMzh8aW1hZ2UvanBlZ3xhRGd5TDJoa1pTOHhNREk1TVRRMk9UazNOVFU0TWk4NE5qUTJPVjlmYldGcGJpNXFjR2N8Y2ZiN2M0N2M1NzdhNzU1ZGU5MjcxZWUxYmJhNTBhZjUzOGI3MjlhZmJhZjJjODUzYzA2ZmE1NjdhNmRkMjYzMg",
+      "source_page": "https://www.virginmegastore.ae/en/electronics-accessories/mobiles-accessories/mobile-phones/smartphones/samsung-galaxy-a54-5g-smartphone-8gb-256gb-dual-sim---awesome-graphite/p/86469",
+      "source_name": "Virgin Megastore",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A55 4G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.pbtech.co.nz/imgprod/M/P/MPHSAM0355603__1.jpg",
+      "source_page": "https://www.pbtech.co.nz/product/MPHSAM0355603/Samsung-Galaxy-A55-5G-2024-Dual-SIM-Smartphone---8",
+      "source_name": "PB Tech",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG F52 5G",
@@ -960,10 +960,10 @@
     {
       "model": "SAMSUNG A42 4G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn11.bigcommerce.com/s-ambay5ilhw/images/stencil/1280x1280/products/430/502/samsung-a42__26287.1752513954.jpg?c=1",
+      "source_page": "https://icwholesale.com/products/samsung-galaxy-a42.html",
+      "source_name": "IC Wholesale",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A42 5G",
@@ -4208,42 +4208,42 @@
     {
       "model": "XIAOMI POCO M6 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.techspecs.info/uploads/Xiaomi_Poco_M6_edb7fd4b1b.jpg",
+      "source_page": "https://www.techspecs.info/poco-m6/",
+      "source_name": "TechSpecs",
+      "status": "verified"
     },
     {
       "model": "NOKIA C31",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.mafrservices.com/sys-master-root/ha2/h3b/49228581077022/191929_main.jpg",
+      "source_page": "https://www.carrefour.ke/mafken/en/smartphones/nokia-c31-4-64gb-charcoal/p/191929",
+      "source_name": "Carrefour Kenya",
+      "status": "verified"
     },
     {
       "model": "TCL 40 SE",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.technolife.com/image/color_image_TLP-30448_b030b0_f95b7975-97b6-4e6e-ad7f-47066c212a16.png",
+      "source_page": "https://www.technolife.com/product-30448",
+      "source_name": "Technolife",
+      "status": "verified"
     },
     {
       "model": "HUAWEI NOVA Y70",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.courtsmammouth.mu/82515-large_default/huawei-nova-y70-blue.jpg",
+      "source_page": "https://www.courtsmammouth.mu/product/huawei-nova-y70-blue.html",
+      "source_name": "Courts Mammouth",
+      "status": "verified"
     },
     {
       "model": "HUAWEI NOVA Y70 PLUS",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.courtsmammouth.mu/82515-large_default/huawei-nova-y70-blue.jpg",
+      "source_page": "https://www.courtsmammouth.mu/product/huawei-nova-y70-blue.html",
+      "source_name": "Courts Mammouth",
+      "status": "verified"
     },
     {
       "model": "HUAWEI NOVA Y71",
