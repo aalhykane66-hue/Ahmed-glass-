@@ -179,4 +179,34 @@ class AhmedGlassDatabaseAndImportTest {
         )
     }
 
+
+    @Test
+    fun `approved 44-carton inventory imports every model and isolates groups`() = runBlocking {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val preview = context.assets.open("cartons_inventory-v2.json").use { input ->
+            transferManager.parseAndValidateJson(input).getOrThrow()
+        }
+
+        assertEquals(1148, preview.totalRowsRead)
+        assertEquals(0, preview.invalidRows.size)
+        assertEquals(60, preview.standaloneGroups.size)
+        assertEquals(1148, preview.newModels.size)
+        assertEquals(0, preview.duplicateInFileCount)
+
+        val execution = transferManager.commitImport(preview, DuplicateStrategy.SKIP).getOrThrow()
+        assertEquals(1148, execution.insertedModels)
+        assertEquals(60, execution.createdGroups)
+        assertEquals(0, execution.invalidCount)
+
+        val stats = repository.observeStats().first()
+        assertEquals(1148, stats.totalModels)
+        assertEquals(60, stats.totalGroups)
+        assertEquals(1148, stats.verifiedModels)
+
+        // HONOR X7B is intentionally present in two separate cartons/groups.
+        val repeatedModel = repository.searchPhones("HONOR X7B").first()
+        assertEquals(2, repeatedModel.size)
+        assertEquals(setOf("C11-A", "C23-B"), repeatedModel.mapNotNull { it.group?.code }.toSet())
+    }
+
 }
