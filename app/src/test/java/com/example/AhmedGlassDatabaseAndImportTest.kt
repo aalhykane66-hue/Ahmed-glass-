@@ -55,6 +55,10 @@ class AhmedGlassDatabaseAndImportTest {
             SearchNormalizer.normalizeCompact("أحمد جلاس ١٢"),
             SearchNormalizer.normalizeCompact("احمد جلاس 12")
         )
+        assertTrue(
+            SearchNormalizer.buildIdentityKey("XIAOMI", "REDMI K40 PRO") !=
+                SearchNormalizer.buildIdentityKey("XIAOMI", "REDMI K40 PRO+")
+        )
     }
 
     @Test
