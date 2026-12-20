@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 523,
-  "pending_image_count": 55,
+  "verified_image_count": 529,
+  "pending_image_count": 49,
   "models": [
     {
       "model": "HONOR X70",
@@ -328,10 +328,10 @@
     {
       "model": "SAM M50",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.mobilepoint.com.bd/wp-content/uploads/2022/11/samsung-M50-smartphone.jpg",
+      "source_page": "https://www.mobilepoint.com.bd/p/samsung-galaxy-m50-6gb-ram-128gb-rom/",
+      "source_name": "Mobile Point BD",
+      "status": "verified"
     },
     {
       "model": "SAM F41",
@@ -752,10 +752,10 @@
     {
       "model": "SAMSUNG A33 2020",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://images.fravega.com/f1000/f8c32beb3495e1148d461349020607fe.jpg",
+      "source_page": "https://www.fravega.com/p/celular-samsung-galaxy-a33-5g-awesome-black-128gb-rom-6gb-ram-sm-a336mzkfaro-20057746/",
+      "source_name": "Frávega",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A36",
@@ -768,10 +768,10 @@
     {
       "model": "SAMSUNG A53 2020",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://upfrica-production.s3.eu-west-2.amazonaws.com/7b165f4iee6j7l20f5g31wjgdt3h",
+      "source_page": "https://www.upfrica.com/products/samsung-galaxy-a53-128gb-black-6-5-5g-unlocked",
+      "source_name": "Upfrica",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A53 4G",
@@ -2952,18 +2952,18 @@
     {
       "model": "SAM 71",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.nguyenkimmall.com/images/detailed/629/10044940-dien-thoai-samsung-sm-a715f-ds-128gb-den-1_kgp8-rq.jpg",
+      "source_page": "https://www.nguyenkim.com/samsung-galaxy-a71-den.html",
+      "source_name": "Nguyen Kim",
+      "status": "verified"
     },
     {
       "model": "SAM 72",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://media.power-cdn.net/images/h-e6f49df7efd6160d8925e4446aafc2a4/products/1138358/1138358_9_600x600_t_g.webp",
+      "source_page": "https://www.power.fi/puhelimet-ja-kamerat/puhelimet/samsung-galaxy-a72-4g-128-gt-awesome-black/p-1138358/",
+      "source_name": "Power",
+      "status": "verified"
     },
     {
       "model": "HONOR 400",
@@ -2992,10 +2992,10 @@
     {
       "model": "APPLE IPHONE 18 PRO MAX",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://kontakt.az/media/catalog/product/cache/0a8af3db36f01f2d8dc4ea3efada0763/t/m/tm-dg-sbp-1105-sm-4380_1.png",
+      "source_page": "https://kontakt.az/iphone-18-pro-max-512-gb-black",
+      "source_name": "Kontakt",
+      "status": "verified"
     },
     {
       "model": "APPLE IPHONE 16 PRO MAX",
