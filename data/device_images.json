@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 18,
-  "pending_image_count": 560,
+  "verified_image_count": 23,
+  "pending_image_count": 555,
   "models": [
     {
       "model": "HONOR X70",
@@ -56,10 +56,10 @@
     {
       "model": "HONOR 9X PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.teltarif.de/img/arch/2019/kw30/honor-9x-pro-pop-up-kamera-neuvorstellung-1l.jpg",
+      "source_page": "https://www.teltarif.de/honor-9x-pro-pop-up-kamera-neuvorstellung/news/77385.html",
+      "source_name": "teltarif product launch image",
+      "status": "verified"
     },
     {
       "model": "HUAWEI P SMART Z",
@@ -176,10 +176,10 @@
     {
       "model": "INFINIX HOT 60",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.mobiledokanprice.com/wp-content/uploads/2025/07/infinix-hot-60-sleek-black-official-image.webp",
+      "source_page": "https://www.mobiledokanprice.com/brand/infinix/",
+      "source_name": "MobileDokanPrice product image",
+      "status": "verified"
     },
     {
       "model": "INFINIX HOT 60I",
@@ -208,26 +208,26 @@
     {
       "model": "SAMSUNG M55",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://assets.kenzz.com/products/29849/001_ZG760.jpeg",
+      "source_page": "https://kenzz.com/product/ZSXA5AM63A8U/",
+      "source_name": "Kenzz product listing",
+      "status": "verified"
     },
     {
       "model": "SAM A20",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.beebom.com/mobile/samsung-galaxy-a20-front-and-back-1.png",
+      "source_page": "https://gadgets.beebom.com/mobile/samsung-galaxy-a20",
+      "source_name": "Beebom Gadgets",
+      "status": "verified"
     },
     {
       "model": "SAM A30",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn.phonemore.com/content/2019/jpg/11420.jpg",
+      "source_page": "https://www.maiscelular.com.br/noticias/samsung-galaxy-a30-vem-com-tela-infinity-u-de-64-e-camera-traseira-dupla/3139",
+      "source_name": "MaisCelular product image",
+      "status": "verified"
     },
     {
       "model": "SAM A50",
