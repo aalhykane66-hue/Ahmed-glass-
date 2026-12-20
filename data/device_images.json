@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 226,
-  "pending_image_count": 352,
+  "verified_image_count": 232,
+  "pending_image_count": 346,
   "models": [
     {
       "model": "HONOR X70",
@@ -1904,18 +1904,18 @@
     {
       "model": "XIAOMI REDMI NOTE 11 5G CHINA",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.welectronics.com/images/stories/virtuemart/product/XiaomiRedmiNote11Chinablk82.jpg",
+      "source_page": "https://welectronics.com/shop/gsm-phones/xiaomi-redmi-note-11-china-mysterious-black-256gb-8gb-ram-gsm-unlocked-phone-mediatek-dimensity-810-5g-50mp-detail",
+      "source_name": "Welectronics",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 11 PRO 4G/5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://smartconcept.cl/wp-content/uploads/2022/06/16.jpg",
+      "source_page": "https://smartconcept.cl/producto/redmi-note-11-pro-4g-eu-6gb128gb-blanca/",
+      "source_name": "Smart Concept",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 11 PRO PLUS",
@@ -1928,18 +1928,18 @@
     {
       "model": "XIAOMI REDMI NOTE 11E PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://olcha.uz/image/700x700/products/pi19fdSwJUvjRmWjF0TgYcD8IMFb0wHDbi2dhGH0WC66lkAp9p3QkPHmsoLH.jpg",
+      "source_page": "https://olcha.uz/oz/product/view/xiaomi-redmi-note-11e-pro-asia-version-seryi-8128-gb",
+      "source_name": "Olcha",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 11T 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://cdn2.cellphones.com.vn/x/media/catalog/product/t/_/t_i_xu_ng_1__3_3.png",
+      "source_page": "https://cellphones.com.vn/xiaomi-redmi-note-11t.html",
+      "source_name": "CellphoneS",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 12 PRO 4G",
@@ -1952,10 +1952,10 @@
     {
       "model": "XIAOMI REDMI NOTE 9 PRO",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://shop4deal.in/uploads/products/1631011966.6137447e0ec27.jpg",
+      "source_page": "https://shop4deal.in/product/redmi-note-9-pro-glacier-white-128-gb-6-gb-ram-1",
+      "source_name": "Shop4Deal",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI NOTE 9 PRO MAX",
@@ -1968,10 +1968,10 @@
     {
       "model": "XIAOMI REDMI NOTE 9S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://i01.appmifile.com/webfile/globalimg/nl/J6A-Grey-800.png",
+      "source_page": "https://www.mi.com/nl/redmi-note-9s/",
+      "source_name": "Xiaomi official",
+      "status": "verified"
     },
     {
       "model": "SAMSUNG A80",
