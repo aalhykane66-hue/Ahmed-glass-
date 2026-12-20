@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 483,
-  "pending_image_count": 95,
+  "verified_image_count": 490,
+  "pending_image_count": 88,
   "models": [
     {
       "model": "HONOR X70",
@@ -3832,10 +3832,10 @@
     {
       "model": "XIAOMI REDMI 15A",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.adntienda.com/web/image/product.product/221125/image_1024/%5BINN012727%5D%20Celular%20Xiaomi%20Redmi%20A7%20Pro%20LTE%20128GB%204GB-RAM%20Azul%2074477?unique=8580976",
+      "source_page": "https://www.mi.com/in/product/redmi-15a-5g/buy/",
+      "source_name": "Xiaomi official",
+      "status": "verified"
     },
     {
       "model": "XIAOMI REDMI 15C 4G",
@@ -4128,10 +4128,10 @@
     {
       "model": "TECNO POP 20",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.mascomintl.com/themes/images/mascom/Tecno%20Pop%2020%20Titanium%20Grey%20Mascom%20International.webp",
+      "source_page": "https://www.mascomintl.com/Tecno-Pop-20-128GB-4GB-6-75-HD-120Hz-13MP-5000mAh-4G-KN3-Generous-storage-phone-with-adaptive-120Hz-screen-offline-calling-and-IP64-durability-Galaxy-Blue-Aurora-Purple-Titanium-Grey-Ink-Black-mRTpSLtGTdqqB6bX",
+      "source_name": "Mascom International",
+      "status": "verified"
     },
     {
       "model": "TECNO SPARK GO 3",
@@ -4144,26 +4144,26 @@
     {
       "model": "TECNO SPARK 40 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.mobiledokan.co/wp-content/uploads/2025/10/Tecno-Spark-40-5G-Ink-Black.webp",
+      "source_page": "https://www.mobiledokan.co/tecno-spark-40-5g-officially-launched-in-bangladesh-with-8gb-ram/",
+      "source_name": "MobileDokan",
+      "status": "verified"
     },
     {
       "model": "VIVO Y04",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1748247864212/2a3889be5778b0e9c604c6b10329bfdf.png",
+      "source_page": "https://www.vivo.com/hk/zh/products/param/y04",
+      "source_name": "vivo official",
+      "status": "verified"
     },
     {
       "model": "VIVO Y05",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://asia-exstatic-vivofs.vivo.com/PSee2l50xoirPK7y/1774949979845/49cb1ffb8fbc2a146379dd39f933539e.png",
+      "source_page": "https://www.vivo.com/ae/en/products/param/y05",
+      "source_name": "vivo official",
+      "status": "verified"
     },
     {
       "model": "VIVO Y19E",
@@ -4176,18 +4176,18 @@
     {
       "model": "VIVO Y29S",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://img.pchome.com.tw/cs/items/DYAY35A900IUO92/000001_1747983495.jpg",
+      "source_page": "https://24h.pchome.com.tw/prod/DYAY35-A900IUO92",
+      "source_name": "PChome 24h",
+      "status": "verified"
     },
     {
       "model": "INFINIX HOT 60I 5G",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://media.falabella.com/falabellaCO/148566372_01/w%3D1500%2Ch%3D1500%2Cfit%3Dcover",
+      "source_page": "https://www.falabella.com.co/falabella-co/product/148566371/Celular-Infinix-Hot-60i-5G-256GB-8GB-Ampliable-a-16GB-Verde/148566372",
+      "source_name": "Falabella",
+      "status": "verified"
     },
     {
       "model": "ITEL CITY 100",
