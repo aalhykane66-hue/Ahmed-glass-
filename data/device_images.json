@@ -2,8 +2,8 @@
   "schema_version": 1,
   "description": "One combined front-and-back product image per exact model. Only entries marked verified have a checked matching pair image; pending entries are intentionally not guessed.",
   "total_unique_models": 578,
-  "verified_image_count": 185,
-  "pending_image_count": 393,
+  "verified_image_count": 193,
+  "pending_image_count": 385,
   "models": [
     {
       "model": "HONOR X70",
@@ -1656,10 +1656,10 @@
     {
       "model": "HONOR X8B",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://movicenter.com.pa/wp-content/uploads/2024/01/6936520835515-001-1400Wx1400H.webp",
+      "source_page": "https://movicenter.com.pa/product/honor-x8b-512gb/",
+      "source_name": "Movicenter",
+      "status": "verified"
     },
     {
       "model": "HONOR 8C",
@@ -1672,42 +1672,42 @@
     {
       "model": "HONOR 400 LIGHTE",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://imgstore.alta.ge/images/9ec14c01-6a1f-4dce-a372-c477fa93831f_Thumb.jpeg",
+      "source_page": "https://alta.ge/en/mobile-phones/honor-400-lite-8gb-256gb-dual-sim-velvet-grey-p43912",
+      "source_name": "Alta",
+      "status": "verified"
     },
     {
       "model": "HONOR 200 LIGHTE",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://j7store.co.uk/cdn/shop/files/HONOR_200_Lite_Midnight_Black_Android_Smartphone_256GB.png?v=1770288857",
+      "source_page": "https://j7store.co.uk/products/honor-200-lite-8gb-256gb-midnight-black-dual-card",
+      "source_name": "J7 Store",
+      "status": "verified"
     },
     {
       "model": "APPLE IPHONE 13 PRO MAX",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://pimcdn.sharafdg.com/cdn-cgi/image/width%3D1000%2Cheight%3D1000%2Cfit%3Dpad/images/IPHONE13PROMAX_graphite_1?1703669428%3Fg=0",
+      "source_page": "https://egypt.sharafdg.com/product/iphone-13-pro-max-256gb-graphite-with-facetime-middle-east-version/",
+      "source_name": "Sharaf DG",
+      "status": "verified"
     },
     {
       "model": "APPLE IPHONE 14 PLUS",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://mobilochka.ae/image/cache/3955bc3d877a15b410983b4a244cafc2.jpg",
+      "source_page": "https://mobilochka.ae/apple-iphone-14-plus-128gb-starlight",
+      "source_name": "Mobilochka",
+      "status": "verified"
     },
     {
       "model": "APPLE IPHONE 12 PRO MAX",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://i.simpalsmedia.com/marketplace/products/original/d12ec1b84d0c7ae90144b67ee576387f.jpg",
+      "source_page": "https://maximum.md/ro/6556603/",
+      "source_name": "Maximum",
+      "status": "verified"
     },
     {
       "model": "APPLE IPHONE XS MAX",
@@ -1720,18 +1720,18 @@
     {
       "model": "APPLE IPHONE 11 PRO MAX",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://store.gorecell.ca/cdn/shop/files/b97f2706493244458b86246c722b43f5.jpg?v=1726494243&width=1500",
+      "source_page": "https://store.gorecell.ca/products/apple-iphone-11-pro-max",
+      "source_name": "Gorecell",
+      "status": "verified"
     },
     {
       "model": "HONOR X6C",
       "image_type": "front_back_pair",
-      "image_url": null,
-      "source_page": null,
-      "source_name": null,
-      "status": "pending"
+      "image_url": "https://www.multimax.net/cdn/shop/files/x6c_1200x.webp?v=1751128898",
+      "source_page": "https://www.multimax.net/products/honor-x6c-6-61",
+      "source_name": "Multimax",
+      "status": "verified"
     },
     {
       "model": "INFINIX SMART 20",
