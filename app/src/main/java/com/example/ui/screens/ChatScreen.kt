@@ -72,13 +72,14 @@ fun ChatScreen(chatViewModel: ChatViewModel = viewModel()) {
                 Surface(
                     modifier = Modifier.size(42.dp),
                     shape = CircleShape,
-                    color = MaterialTheme.colorScheme.primaryContainer
+                    color = androidx.compose.ui.graphics.Color(0xFF39FF14),
+                    shadowElevation = 10.dp
                 ) {
                     Box(contentAlignment = Alignment.Center) {
                         Icon(
                             Icons.Filled.AutoAwesome,
                             contentDescription = null,
-                            tint = MaterialTheme.colorScheme.primary,
+                            tint = androidx.compose.ui.graphics.Color(0xFF073B08),
                             modifier = Modifier.size(23.dp)
                         )
                     }
