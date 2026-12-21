@@ -387,14 +387,15 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                                         Surface(
                                             modifier = Modifier.size(38.dp),
                                             shape = CircleShape,
-                                            color = if (selected) GlassBlueContainer else GlassBgDeep
+                                            color = androidx.compose.ui.graphics.Color(0xFF39FF14),
+                                            shadowElevation = 8.dp
                                         ) {
                                             Box(contentAlignment = Alignment.Center) {
                                                 Icon(
                                                     imageVector = if (selected) dest.selectedIcon else dest.unselectedIcon,
                                                     contentDescription = dest.label,
-                                                    tint = if (selected) GlassBluePrimary else GlassTextSecondary,
-                                                    modifier = Modifier.size(21.dp)
+                                                    tint = androidx.compose.ui.graphics.Color(0xFF073B08),
+                                                    modifier = Modifier.size(22.dp)
                                                 )
                                             }
                                         }
@@ -442,14 +443,15 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                                         Surface(
                                             modifier = Modifier.size(38.dp),
                                             shape = CircleShape,
-                                            color = if (selected) GlassBlueContainer else GlassBgDeep
+                                            color = androidx.compose.ui.graphics.Color(0xFF39FF14),
+                                            shadowElevation = 8.dp
                                         ) {
                                             Box(contentAlignment = Alignment.Center) {
                                                 Icon(
                                                     imageVector = if (selected) dest.selectedIcon else dest.unselectedIcon,
                                                     contentDescription = dest.label,
-                                                    tint = if (selected) GlassBluePrimary else GlassTextSecondary,
-                                                    modifier = Modifier.size(21.dp)
+                                                    tint = androidx.compose.ui.graphics.Color(0xFF073B08),
+                                                    modifier = Modifier.size(22.dp)
                                                 )
                                             }
                                         }
