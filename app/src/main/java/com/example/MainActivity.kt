@@ -133,6 +133,17 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
+        CrashReporter.readAndClear(this)?.let { report ->
+            AlertDialog.Builder(this)
+                .setTitle("تم رصد سبب إغلاق التطبيق")
+                .setMessage(report.take(12000))
+                .setPositiveButton("نسخ التقرير") { _, _ ->
+                    val clipboard = getSystemService(CLIPBOARD_SERVICE) as android.content.ClipboardManager
+                    clipboard.setPrimaryClip(android.content.ClipData.newPlainText("AHMED GLASS crash report", report))
+                }
+                .setNegativeButton("إغلاق", null)
+                .show()
+        }
         setContent {
             CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl) {
                 AhmedGlassTheme {
