@@ -141,6 +141,14 @@ fun ChatScreen(chatViewModel: ChatViewModel = viewModel()) {
                                 Text("  جاري تجهيز الذكاء الاصطناعي...")
                             }
                         }
+                        state.modelDownloaded -> {
+                            Button(
+                                onClick = chatViewModel::loadModel,
+                                modifier = Modifier.fillMaxWidth()
+                            ) {
+                                Text("تشغيل المساعد الذكي")
+                            }
+                        }
                         else -> {
                             Button(
                                 onClick = chatViewModel::downloadModel,
