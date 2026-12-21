@@ -34,6 +34,7 @@ class AhmedGlassApplication : Application() {
 
     override fun onCreate() {
         super.onCreate()
+        CrashReporter.install(this)
         applicationScope.launch {
             try {
                 FirestoreCatalogSync(database).downloadPublishedCatalog()
