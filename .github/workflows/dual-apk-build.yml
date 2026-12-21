@@ -6,6 +6,7 @@ on:
     branches:
       - main
       - secure-admin-uid
+      - feature/ahmed-ai-local-gemma
     paths:
       - 'app/**'
       - 'gradle/**'

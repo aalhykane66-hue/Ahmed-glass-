@@ -10,8 +10,10 @@ import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.viewModels
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
@@ -22,10 +24,14 @@ import androidx.compose.material.icons.filled.Build
 import androidx.compose.material.icons.filled.Layers
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Storage
+import androidx.compose.material.icons.filled.SmartToy
 import androidx.compose.material.icons.outlined.Build
 import androidx.compose.material.icons.outlined.Layers
 import androidx.compose.material.icons.outlined.Search
 import androidx.compose.material.icons.outlined.Storage
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.ui.Alignment
+import androidx.compose.material3.Surface
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
@@ -75,6 +81,7 @@ import com.example.ui.screens.ManagementScreen
 import com.example.ui.screens.ReverseSearchScreen
 import com.example.ui.screens.SearchScreen
 import com.example.ui.screens.PhoneImageSearchDialog
+import com.example.ui.screens.ChatScreen
 import com.example.ui.screens.SplashScreen
 import com.example.ui.theme.AhmedGlassTheme
 import com.example.ui.theme.GlassBgDeep
@@ -103,6 +110,7 @@ private object AppRoutes {
     const val GROUP_DETAIL = "group_detail"
     const val MANAGE = "manage"
     const val DATA = "data"
+    const val ASSISTANT = "assistant"
 }
 
 private data class TopLevelDestination(
@@ -136,49 +144,66 @@ class MainActivity : ComponentActivity() {
 
     override fun onResume() {
         super.onResume()
-        val app = application as AhmedGlassApplication
+
+        // Cloud sync and update checks are optional. Never let Firebase setup/network
+        // failures prevent the local catalog and UI from opening.
         lifecycleScope.launch(Dispatchers.IO) {
-            FirestoreCatalogSync(app.database).downloadPublishedCatalog()
+            try {
+                val app = application as AhmedGlassApplication
+                FirestoreCatalogSync(app.database).downloadPublishedCatalog()
+            } catch (error: Exception) {
+                android.util.Log.w(
+                    "AHMED_GLASS_SYNC",
+                    "Cloud sync unavailable; the app will continue with local data.",
+                    error
+                )
+            }
         }
 
-        // Automatic update notice for the customer edition only.
         if (!BuildConfig.IS_ADMIN) {
-            FirebaseFirestore.getInstance()
-                .collection("app_updates")
-                .document("customer")
-                .get()
-                .addOnSuccessListener { document ->
-                    val latestCode = document.getLong("version_code") ?: return@addOnSuccessListener
-                    val apkUrl = document.getString("apk_url") ?: return@addOnSuccessListener
-                    val latestName = document.getString("version_name") ?: "إصدار جديد"
-                    val notes = document.getString("release_notes") ?: "يتوفر تحديث جديد للتطبيق."
-                    val installedCode = try {
-                        @Suppress("DEPRECATION")
-                        packageManager.getPackageInfo(packageName, 0).versionCode.toLong()
-                    } catch (_: Exception) {
-                        return@addOnSuccessListener
-                    }
+            try {
+                FirebaseFirestore.getInstance()
+                    .collection("app_updates")
+                    .document("customer")
+                    .get()
+                    .addOnSuccessListener { document ->
+                        val latestCode = document.getLong("version_code") ?: return@addOnSuccessListener
+                        val apkUrl = document.getString("apk_url") ?: return@addOnSuccessListener
+                        val latestName = document.getString("version_name") ?: "إصدار جديد"
+                        val notes = document.getString("release_notes") ?: "يتوفر تحديث جديد للتطبيق."
+                        val installedCode = try {
+                            @Suppress("DEPRECATION")
+                            packageManager.getPackageInfo(packageName, 0).versionCode.toLong()
+                        } catch (_: Exception) {
+                            return@addOnSuccessListener
+                        }
 
-                    if (latestCode > installedCode && latestCode > promptedUpdateCode && !isFinishing) {
-                        promptedUpdateCode = latestCode
-                        AlertDialog.Builder(this)
-                            .setTitle("يتوفر تحديث جديد لـ AHMED GLASS")
-                            .setMessage("$latestName\n\n$notes")
-                            .setCancelable(true)
-                            .setNegativeButton("لاحقاً", null)
-                            .setPositiveButton("تحديث الآن") { _, _ ->
-                                try {
-                                    startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(apkUrl)))
-                                } catch (_: Exception) {
-                                    AlertDialog.Builder(this)
-                                        .setMessage("تعذر فتح رابط التحديث.")
-                                        .setPositiveButton("حسناً", null)
-                                        .show()
+                        if (latestCode > installedCode && latestCode > promptedUpdateCode && !isFinishing) {
+                            promptedUpdateCode = latestCode
+                            AlertDialog.Builder(this)
+                                .setTitle("يتوفر تحديث جديد لـ AHMED GLASS")
+                                .setMessage("$latestName\\n\\n$notes")
+                                .setCancelable(true)
+                                .setNegativeButton("لاحقاً", null)
+                                .setPositiveButton("تحديث الآن") { _, _ ->
+                                    try {
+                                        startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(apkUrl)))
+                                    } catch (_: Exception) {
+                                        AlertDialog.Builder(this)
+                                            .setMessage("تعذر فتح رابط التحديث.")
+                                            .setPositiveButton("حسناً", null)
+                                            .show()
+                                    }
                                 }
-                            }
-                            .show()
+                                .show()
+                        }
                     }
-                }
+                    .addOnFailureListener { error ->
+                        android.util.Log.w("AHMED_GLASS_UPDATE", "Update check unavailable.", error)
+                    }
+            } catch (error: Exception) {
+                android.util.Log.w("AHMED_GLASS_UPDATE", "Firebase is not ready; skipping update check.", error)
+            }
         }
     }
 }
@@ -289,6 +314,13 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                 testTag = "nav_groups"
             ),
             TopLevelDestination(
+                route = AppRoutes.ASSISTANT,
+                label = "المساعد الذكي",
+                selectedIcon = Icons.Filled.SmartToy,
+                unselectedIcon = Icons.Filled.SmartToy,
+                testTag = "nav_assistant"
+            ),
+            TopLevelDestination(
                 route = AppRoutes.MANAGE,
                 label = "الإدارة",
                 selectedIcon = Icons.Filled.Build,
@@ -351,10 +383,27 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                                 selected = selected,
                                 onClick = { navigateTopLevel(dest.route) },
                                 icon = {
-                                    Icon(
-                                        imageVector = if (selected) dest.selectedIcon else dest.unselectedIcon,
-                                        contentDescription = dest.label
-                                    )
+                                    if (dest.route == AppRoutes.ASSISTANT) {
+                                        Surface(
+                                            modifier = Modifier.size(38.dp),
+                                            shape = CircleShape,
+                                            color = if (selected) GlassBlueContainer else GlassBgDeep
+                                        ) {
+                                            Box(contentAlignment = Alignment.Center) {
+                                                Icon(
+                                                    imageVector = if (selected) dest.selectedIcon else dest.unselectedIcon,
+                                                    contentDescription = dest.label,
+                                                    tint = if (selected) GlassBluePrimary else GlassTextSecondary,
+                                                    modifier = Modifier.size(21.dp)
+                                                )
+                                            }
+                                        }
+                                    } else {
+                                        Icon(
+                                            imageVector = if (selected) dest.selectedIcon else dest.unselectedIcon,
+                                            contentDescription = dest.label
+                                        )
+                                    }
                                 },
                                 label = { Text(dest.label, style = MaterialTheme.typography.labelSmall) },
                                 colors = NavigationBarItemDefaults.colors(
@@ -389,10 +438,27 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                                 selected = selected,
                                 onClick = { navigateTopLevel(dest.route) },
                                 icon = {
-                                    Icon(
-                                        imageVector = if (selected) dest.selectedIcon else dest.unselectedIcon,
-                                        contentDescription = dest.label
-                                    )
+                                    if (dest.route == AppRoutes.ASSISTANT) {
+                                        Surface(
+                                            modifier = Modifier.size(38.dp),
+                                            shape = CircleShape,
+                                            color = if (selected) GlassBlueContainer else GlassBgDeep
+                                        ) {
+                                            Box(contentAlignment = Alignment.Center) {
+                                                Icon(
+                                                    imageVector = if (selected) dest.selectedIcon else dest.unselectedIcon,
+                                                    contentDescription = dest.label,
+                                                    tint = if (selected) GlassBluePrimary else GlassTextSecondary,
+                                                    modifier = Modifier.size(21.dp)
+                                                )
+                                            }
+                                        }
+                                    } else {
+                                        Icon(
+                                            imageVector = if (selected) dest.selectedIcon else dest.unselectedIcon,
+                                            contentDescription = dest.label
+                                        )
+                                    }
                                 },
                                 label = { Text(dest.label, style = MaterialTheme.typography.labelSmall) },
                                 colors = NavigationRailItemDefaults.colors(
@@ -520,6 +586,10 @@ fun AhmedGlassApp(viewModel: MainViewModel) {
                                 navController.navigate(AppRoutes.PHONE_DETAIL)
                             }
                         )
+                    }
+
+                    composable(AppRoutes.ASSISTANT) {
+                        ChatScreen()
                     }
 
                     composable(AppRoutes.MANAGE) {
