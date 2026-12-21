@@ -37,6 +37,7 @@ data class AssistantMessage(val role: String, val text: String)
 data class AssistantUiState(
     val messages: List<AssistantMessage> = emptyList(),
     val modelReady: Boolean = false,
+    val modelDownloaded: Boolean = false,
     val loadingModel: Boolean = false,
     val downloading: Boolean = false,
     val downloadProgress: Int = 0,
@@ -75,7 +76,11 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
     val state: StateFlow<AssistantUiState> = _state.asStateFlow()
 
     init {
-        if (modelFile.exists() && modelFile.length() > 1_000_000_000L) loadModel()
+        // Do not initialize the native LiteRT engine during app startup.
+        // Native GPU delegate initialization can terminate the process on some devices.
+        // Loading is now an explicit action from the assistant screen.
+        val downloaded = modelFile.exists() && modelFile.length() > 1_000_000_000L
+        _state.update { it.copy(modelDownloaded = downloaded) }
     }
 
     fun downloadModel() {
@@ -130,8 +135,9 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
                 if (!target.exists() || target.length() < 1_000_000_000L) {
                     throw IllegalStateException("ملف النموذج غير مكتمل. أعد المحاولة عبر Wi-Fi.")
                 }
-                _state.update { it.copy(downloading = false, downloadProgress = 100) }
-                loadModel()
+                _state.update {
+                    it.copy(downloading = false, downloadProgress = 100, modelDownloaded = true)
+                }
             } catch (error: Exception) {
                 _state.update {
                     it.copy(downloading = false, error = error.message ?: "تعذر تنزيل النموذج.")
@@ -142,6 +148,10 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
 
     fun loadModel() {
         if (_state.value.loadingModel || _state.value.modelReady) return
+        if (!modelFile.exists() || modelFile.length() < 1_000_000_000L) {
+            _state.update { it.copy(error = "ملف النموذج غير موجود أو غير مكتمل. نزّله أولاً.") }
+            return
+        }
         engineScope.launch {
             _state.update { it.copy(loadingModel = true, error = null) }
             try {
